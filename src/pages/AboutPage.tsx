@@ -73,7 +73,7 @@ const AboutPage = () => {
             ))}
 
             <div className="reveal reveal-d4" style={{ display: "flex", gap: 16, flexWrap: "wrap", marginTop: 32 }}>
-              <a href="/curriculo.pdf" download target="_blank" rel="noopener noreferrer" className="font-body text-[0.82rem] font-semibold text-foreground no-underline inline-flex items-center gap-2" style={{
+              <a href="/assets/Ana Letícia - Currículo atualizado.docx.pdf" download target="_blank" rel="noopener noreferrer" className="font-body text-[0.82rem] font-semibold text-foreground no-underline inline-flex items-center gap-2" style={{
                 padding: "13px 28px", borderRadius: 50, border: "1.5px solid currentColor", background: "transparent",
               }}>
                 📄 &nbsp;Baixar Currículo
