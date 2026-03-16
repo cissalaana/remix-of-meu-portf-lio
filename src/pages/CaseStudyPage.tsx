@@ -359,6 +359,40 @@ const CaseStudyPage = () => {
                   );
                 }
 
+                if (section.type === "table") {
+                  return (
+                    <div key={secIdx} className="reveal">
+                      {section.title && (
+                        <h3 className="font-display text-[1.2rem] font-semibold text-foreground mb-5">{section.title}</h3>
+                      )}
+                      <div style={{ overflowX: "auto", borderRadius: 12, border: "1px solid rgba(44,24,16,0.1)" }}>
+                        <table style={{ width: "100%", borderCollapse: "collapse" }}>
+                          <thead>
+                            <tr style={{ background: "rgba(44,24,16,0.05)" }}>
+                              {section.tableHeaders?.map((header, hIdx) => (
+                                <th key={hIdx} className="font-body text-[0.8rem] font-semibold text-foreground" style={{ padding: "14px 16px", textAlign: "left", borderBottom: "1px solid rgba(44,24,16,0.1)" }}>
+                                  {header}
+                                </th>
+                              ))}
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {section.tableRows?.map((row, rIdx) => (
+                              <tr key={rIdx} style={{ borderBottom: rIdx < (section.tableRows?.length ?? 0) - 1 ? "1px solid rgba(44,24,16,0.07)" : "none" }}>
+                                {row.map((cell, cIdx) => (
+                                  <td key={cIdx} className="font-body text-[0.82rem] leading-[1.6] font-light" style={{ padding: "14px 16px", color: cIdx === 0 ? "#2C1810" : "#5A4A44", fontWeight: cIdx === 0 ? 500 : 300 }}>
+                                    {cell}
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  );
+                }
+
                 if (section.type === "quote") {
                   return (
                     <div key={secIdx} className="reveal" style={{
