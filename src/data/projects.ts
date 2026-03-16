@@ -173,11 +173,14 @@ export const PROJECTS: Project[] = [
           ]},
           { type: "image", image: "", imageCaption: "Visualização das principais descobertas da pesquisa" },
           { type: "image", image: "/assets/AreaGuardia3.jpeg", imageCaption: "Área do CFCH identificada como zona crítica de insegurança" },
-          { type: "cards", title: "Análise de Concorrentes", cards: [
-            { icon: "📱", title: "bSafe", desc: "App de segurança pessoal com botão de pânico, rastreamento GPS e alertas para contatos de emergência. Interface pouco intuitiva e descontinuado em alguns mercados." },
-            { icon: "📱", title: "Noonlight", desc: "Permite acionar serviços de emergência com um toque. Integração com smart devices, mas limitado a regiões dos EUA." },
-            { icon: "📍", title: "Safetipin", desc: "Mapeamento colaborativo de segurança urbana com auditorias de segurança. Foco em dados coletivos, sem funcionalidade de emergência individual." },
-            { icon: "⌚", title: "Revolar / Invisawear", desc: "Dispositivos vestíveis com botão de pânico discreto. Referência para o conceito do produto físico, porém voltados ao público geral." },
+          { type: "table", title: "Análise de Concorrentes — Produto Digital", tableHeaders: ["Produto", "Descrição", "Pontos Fortes", "Limitações"], tableRows: [
+            ["bSafe", "App de segurança pessoal com botão de pânico e rastreamento GPS", "Alertas para contatos de emergência, rastreamento em tempo real", "Interface pouco intuitiva, descontinuado em alguns mercados"],
+            ["Noonlight", "Acionamento de serviços de emergência com um toque", "Integração com smart devices, resposta rápida", "Limitado a regiões dos EUA"],
+            ["Safetipin", "Mapeamento colaborativo de segurança urbana", "Dados coletivos, auditorias de segurança", "Sem funcionalidade de emergência individual"],
+          ]},
+          { type: "table", title: "Análise de Concorrentes — Produto Físico", tableHeaders: ["Produto", "Descrição", "Pontos Fortes", "Limitações"], tableRows: [
+            ["Revolar", "Dispositivo vestível com botão de pânico discreto", "Design discreto, fácil acionamento", "Voltado ao público geral, não específico para contexto universitário"],
+            ["Invisawear", "Joia/acessório com botão de emergência integrado", "Estética discreta, envio de localização", "Dependência de smartphone por perto, custo elevado"],
           ]},
           { type: "cards", title: "Referências do Projeto", cards: [
             { icon: "💻", title: "Desk Research", desc: "Pesquisas relatando o tema da segurança feminina no Brasil e no campus UFPE foram feitas para entender o contexto." },
