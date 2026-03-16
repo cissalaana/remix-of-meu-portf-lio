@@ -12,7 +12,7 @@ export interface Metric {
 }
 
 export interface SprintContent {
-  type: "text" | "bullets" | "image" | "images" | "cards" | "quote" | "metrics" | "personas";
+  type: "text" | "bullets" | "image" | "images" | "cards" | "quote" | "metrics" | "personas" | "table";
   title?: string;
   text?: string;
   items?: string[];
@@ -22,6 +22,8 @@ export interface SprintContent {
   cards?: { icon?: string; title: string; desc: string }[];
   metrics?: Metric[];
   personas?: { name: string; age: string; role: string; desc: string; photo?: string; journeyImage?: string }[];
+  tableHeaders?: string[];
+  tableRows?: string[][];
 }
 
 export interface Sprint {
