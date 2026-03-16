@@ -154,6 +154,7 @@ export const PROJECTS: Project[] = [
         sections: [
           { type: "text", title: "Desk Research & Benchmarking", text: "Iniciamos o projeto com uma desk research para mapear dados sobre violência de gênero em campus universitários no Brasil e identificamos que 73% das mulheres já mudaram seus hábitos após sofrerem violência durante deslocamentos pela cidade; além disso, uma matéria da Folha de Pernambuco (2023) relata que estudantes da UFPE apontam falta de segurança no campus, enquanto dados do Instituto Patrícia Galvão indicam que 81% das mulheres já sofreram algum tipo de violência em seus deslocamentos urbanos; paralelamente realizamos benchmarking com apps de segurança pessoal e dispositivos vestíveis para identificar referências e oportunidades de diferenciação e observamos que muitas soluções digitais possuem interfaces pouco intuitivas ou foram descontinuadas, enquanto os produtos físicos existentes costumam ser voltados ao público idoso, mas a existência de dispositivos de localização semelhantes reforça a viabilidade técnica da proposta e evidencia uma oportunidade de desenvolver uma solução mais adequada ao contexto e às necessidades de estudantes universitárias." },
           { type: "text", title: "Pesquisa Quantitativa", text: "Aplicamos um questionário online com 74 respostas de estudantes de diferentes cursos da UFPE para compreender perfil demográfico, frequência no campus, meios de locomoção, percepção de segurança e satisfação com as medidas existentes.\n\nOs dados mostraram que 97,3% das participantes se deslocam majoritariamente a pé dentro do campus e caminham sozinhas e acompanhadas em proporções semelhantes. A sensação de vulnerabilidade está mais associada aos deslocamentos entre os centros do que aos edifícios em si, especialmente em áreas com pouca movimentação ou iluminação." },
+          { type: "image", image: "", imageCaption: "Dados da pesquisa quantitativa" },
           { type: "text", title: "Pesquisa Qualitativa", text: "Além dos dados quantitativos, incluímos perguntas abertas para captar percepções qualitativas sobre a rotina das usuárias, já que o tempo do projeto não permitiu entrevistas aprofundadas.\n\nA análise revelou que, ao transitarem por locais considerados perigosos, muitas mulheres adotam estratégias informais de proteção, principalmente avisar para alguém para onde estão indo (25 respostas) e compartilhar a localização em tempo real (19 respostas).\n\nIsso indica que a segurança frequentemente depende de redes de apoio pessoais e que a solução deveria se integrar a esses hábitos já existentes, direcionando o projeto para apoiar a segurança durante trajetos dentro do campus." },
           { type: "metrics", title: "Métricas da Pesquisa", metrics: [
             { value: "74", label: "Respondentes", sub: "estudantes de diferentes cursos" },
@@ -168,11 +169,17 @@ export const PROJECTS: Project[] = [
             "Elas já adotam estratégias informais de proteçào como avisar para onde estão indo e compartilhar localização.",
             "43,2% apontaram o CFCH como o local menos seguro do campus",
           ]},
+          { type: "image", image: "", imageCaption: "Visualização das principais descobertas da pesquisa" },
           { type: "image", image: "/assets/AreaGuardia3.jpeg", imageCaption: "Área do CFCH identificada como zona crítica de insegurança" },
-          { type: "cards", title: "Referências Analisadas", cards: [
+          { type: "cards", title: "Análise de Concorrentes", cards: [
+            { icon: "📱", title: "bSafe", desc: "App de segurança pessoal com botão de pânico, rastreamento GPS e alertas para contatos de emergência. Interface pouco intuitiva e descontinuado em alguns mercados." },
+            { icon: "📱", title: "Noonlight", desc: "Permite acionar serviços de emergência com um toque. Integração com smart devices, mas limitado a regiões dos EUA." },
+            { icon: "📍", title: "Safetipin", desc: "Mapeamento colaborativo de segurança urbana com auditorias de segurança. Foco em dados coletivos, sem funcionalidade de emergência individual." },
+            { icon: "⌚", title: "Revolar / Invisawear", desc: "Dispositivos vestíveis com botão de pânico discreto. Referência para o conceito do produto físico, porém voltados ao público geral." },
+          ]},
+          { type: "cards", title: "Referências do Projeto", cards: [
             { icon: "💻", title: "Desk Research", desc: "Pesquisas relatando o tema da segurança feminina no Brasil e no campus UFPE foram feitas para entender o contexto." },
             { icon: "💬", title: "Pesquisa via Google Forms", desc: "Realizamos uma pesquisa com usuárias da UFPE, sobre suas percepções e experiências com segurança no ambiente universitário." },
-            { icon: "💬", title: "Análise de Concorrentes", desc: "Realizamos uma pesquisa com usuárias da UFPE, sobre suas percepções e experiências com segurança no ambiente universitário." },
           ]},
         ],
       },
