@@ -165,8 +165,8 @@ export const PROJECTS: Project[] = [
             { value: "CFCH", label: "Centro de Filosofia e Ciências Humanas", sub: "Local crítico de insegurança" },
           ]},
           { type: "bullets", title: "Principais Descobertas", items: [
-            "Apesar de que maior parte das usuárias não tenham presenciado algum caso de assédio ou violência dentro do campus (87,8%), cerca de 85,1% delas não se sente segura com a medidas de segurança do local;",
-            "50% das questionadas consideram medianos o acolhimento e segurança no ambiente universitário, enquanto nenhuma considera o ideal.",
+            "Apesar de que maior parte das usuárias não tenham presenciado algum caso de assédio ou violência dentro do campus, cerca de 85,1% delas não se sente segura com a medidas de segurança do local;",
+            "Metade das questionadas consideram medianos o acolhimento e segurança no ambiente universitário, enquanto nenhuma considera o ideal.",
             "50% das situações de vulnerabilidade acontecem fora dos centros acadêmicos",
             "Elas já adotam estratégias informais de proteçào como avisar para onde estão indo e compartilhar localização.",
             "43,2% apontaram o CFCH como o local menos seguro do campus",
