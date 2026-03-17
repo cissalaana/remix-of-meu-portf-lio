@@ -182,6 +182,7 @@ export const PROJECTS: Project[] = [
             ["Revolar", "Dispositivo vestível com botão de pânico discreto", "Design discreto, fácil acionamento", "Voltado ao público geral, não específico para contexto universitário"],
             ["Invisawear", "Joia/acessório com botão de emergência integrado", "Estética discreta, envio de localização", "Dependência de smartphone por perto, custo elevado"],
           ]},
+          { type: "text", title: "Conclusões da Análise de Concorrentes", description: "Insira aqui o texto sobre as conclusões das análises de concorrentes." },
           { type: "cards", title: "Referências do Projeto", cards: [
             { icon: "💻", title: "Desk Research", desc: "Pesquisas relatando o tema da segurança feminina no Brasil e no campus UFPE foram feitas para entender o contexto." },
             { icon: "💬", title: "Pesquisa via Google Forms", desc: "Realizamos uma pesquisa com usuárias da UFPE, sobre suas percepções e experiências com segurança no ambiente universitário." },
