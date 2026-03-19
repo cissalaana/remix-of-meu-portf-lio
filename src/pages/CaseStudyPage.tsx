@@ -1,7 +1,7 @@
 import { useState, Fragment } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { useReveal } from "@/hooks/useReveal";
-import { PROJECTS } from "@/data/projects";
+import { PROJECTS, BrandColors } from "@/data/projects";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 
 // Returns true if a hex color is dark
@@ -11,6 +11,68 @@ const isDarkColor = (hex: string) => {
   const g = parseInt(c.substring(2, 4), 16);
   const b = parseInt(c.substring(4, 6), 16);
   return (r * 299 + g * 587 + b * 114) / 1000 < 128;
+};
+
+// Convert hex to rgba
+const hexToRgba = (hex: string, alpha: number) => {
+  const c = hex.replace("#", "");
+  const r = parseInt(c.substring(0, 2), 16);
+  const g = parseInt(c.substring(2, 4), 16);
+  const b = parseInt(c.substring(4, 6), 16);
+  return `rgba(${r},${g},${b},${alpha})`;
+};
+
+// Derive a full theme palette from brandColors or fallback to defaults
+const getThemePalette = (brandColors?: BrandColors, fallbackColor?: string) => {
+  const primary = brandColors?.primary || fallbackColor || "#EBA5A5";
+  const secondary = brandColors?.secondary || "#A4BDA8";
+  const accent = brandColors?.accent || primary;
+
+  return {
+    primary,
+    secondary,
+    accent,
+    // For text labels (like section labels)
+    labelColor: primary,
+    // For bullet dots, step numbers
+    dotColor: primary,
+    // For light backgrounds (cards, highlights)
+    primaryBg: hexToRgba(primary, 0.08),
+    primaryBgStrong: hexToRgba(primary, 0.18),
+    primaryBorder: hexToRgba(primary, 0.2),
+    primaryBorderStrong: hexToRgba(primary, 0.25),
+    // For secondary card (solution)
+    secondaryBg: hexToRgba(secondary, 0.1),
+    secondaryBorder: hexToRgba(secondary, 0.25),
+    secondaryText: secondary,
+    // For metric values
+    metricColor: primary,
+    // Quote border
+    quoteBorder: primary,
+    // Persona accent
+    personaAccentBg: hexToRgba(primary, 0.06),
+    personaAccentBorder: hexToRgba(primary, 0.25),
+    personaTagBg: hexToRgba(primary, 0.18),
+    personaTagColor: primary,
+    // Design principles circle bg
+    principleCircleBg: hexToRgba(primary, 0.12),
+    // Stakeholder dot
+    stakeholderDot: primary,
+    // Learnings dots alternate
+    learningDot1: primary,
+    learningDot2: secondary,
+    // Table header
+    tableHeaderBg: hexToRgba(primary, 0.06),
+  };
+};
+
+// Lighten a hex color for text usage on light backgrounds
+const darkenForText = (hex: string) => {
+  const c = hex.replace("#", "");
+  const r = Math.max(0, Math.floor(parseInt(c.substring(0, 2), 16) * 0.7));
+  const g = Math.max(0, Math.floor(parseInt(c.substring(2, 4), 16) * 0.7));
+  const b = Math.max(0, Math.floor(parseInt(c.substring(4, 6), 16) * 0.7));
+  return `rgb(${r},${g},${b})`;
 };
 
 const CaseStudyPage = () => {
@@ -33,6 +95,9 @@ const CaseStudyPage = () => {
 
   const currentIdx = PROJECTS.findIndex((p) => p.id === id);
   const nextProject = PROJECTS[(currentIdx + 1) % PROJECTS.length];
+  const palette = getThemePalette(project.brandColors, project.color);
+  const problemLabelColor = darkenForText(palette.primary);
+  const solutionLabelColor = darkenForText(palette.secondary);
 
   return (
     <div className="page-enter">
@@ -97,26 +162,26 @@ const CaseStudyPage = () => {
       {/* Overview */}
       <section className="section-pad bg-background" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 900, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[18px]">Overview</p>
+          <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.labelColor }}>Overview</p>
           <p className="reveal reveal-d1 font-body text-[1.15rem] leading-[1.85] font-light mb-16" style={{ color: "#5A4A44" }}>
             {project.overview}
           </p>
 
           <div className="cs-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 28 }}>
-            <div className="reveal reveal-d1" style={{ padding: "40px 36px", borderRadius: 12, background: "rgba(235,165,165,0.08)", border: "1px solid rgba(235,165,165,0.2)" }}>
+            <div className="reveal reveal-d1" style={{ padding: "40px 36px", borderRadius: 12, background: palette.primaryBg, border: `1px solid ${palette.primaryBorder}` }}>
               <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 20 }}>
-                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "#EBA5A5", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1rem" }}>🎯</div>
-                <p className="font-body text-[0.7rem] font-semibold tracking-[0.18em] uppercase" style={{ color: "#C47878" }}>Problema</p>
+                <div style={{ width: 36, height: 36, borderRadius: "50%", background: palette.primary, display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1rem" }}>🎯</div>
+                <p className="font-body text-[0.7rem] font-semibold tracking-[0.18em] uppercase" style={{ color: problemLabelColor }}>Problema</p>
               </div>
               <p className="font-body text-[0.95rem] leading-[1.8] font-light" style={{ color: "#5A4A44" }}>
                 {project.problem}
               </p>
             </div>
 
-            <div className="reveal reveal-d2" style={{ padding: "40px 36px", borderRadius: 12, background: "rgba(164,189,168,0.1)", border: "1px solid rgba(164,189,168,0.25)" }}>
+            <div className="reveal reveal-d2" style={{ padding: "40px 36px", borderRadius: 12, background: palette.secondaryBg, border: `1px solid ${palette.secondaryBorder}` }}>
               <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 20 }}>
-                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "#A4BDA8", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1rem" }}>💡</div>
-                <p className="font-body text-[0.7rem] font-semibold tracking-[0.18em] uppercase" style={{ color: "#6A9470" }}>Solução</p>
+                <div style={{ width: 36, height: 36, borderRadius: "50%", background: palette.secondary, display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1rem" }}>💡</div>
+                <p className="font-body text-[0.7rem] font-semibold tracking-[0.18em] uppercase" style={{ color: solutionLabelColor }}>Solução</p>
               </div>
               <p className="font-body text-[0.95rem] leading-[1.8] font-light" style={{ color: "#5A4A44" }}>
                 {project.solution}
@@ -190,7 +255,7 @@ const CaseStudyPage = () => {
             {/* Processo */}
       <section className="section-pad bg-background" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[18px]">
+          <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.labelColor }}>
             Processo de Design
           </p>
           <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-14" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
@@ -203,7 +268,7 @@ const CaseStudyPage = () => {
                 background: "#fff", border: "1px solid rgba(44,24,16,0.07)",
               }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 16 }}>
-                  <span className="font-display text-[1.1rem] font-semibold text-rose opacity-60">{step.step}</span>
+                  <span className="font-display text-[1.1rem] font-semibold opacity-60" style={{ color: palette.primary }}>{step.step}</span>
                   <span style={{ fontSize: "1.4rem" }}>{step.icon}</span>
                 </div>
                 <h3 className="font-display text-[1.3rem] font-semibold text-foreground mb-3">{step.title}</h3>
@@ -225,7 +290,7 @@ const CaseStudyPage = () => {
           }}
         >
           <div style={{ maxWidth: 900, margin: "0 auto" }}>
-            <p className="reveal font-body text-[0.72rem] font-semibold text-rose tracking-[0.2em] uppercase mb-4">
+            <p className="reveal font-body text-[0.72rem] font-semibold tracking-[0.2em] uppercase mb-4" style={{ color: palette.labelColor }}>
               {sprint.label}
             </p>
             <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-3" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
@@ -268,7 +333,7 @@ const CaseStudyPage = () => {
                             <li key={itemIdx} style={{ display: "flex", gap: 14, alignItems: "flex-start" }}>
                               <span style={{
                                 width: 8, height: 8, borderRadius: "50%", marginTop: 8, flexShrink: 0,
-                                background: "hsl(var(--rose))",
+                                background: palette.dotColor,
                               }} />
                               <span className="font-body text-[0.92rem] leading-[1.75] font-light" style={{ color: "#5A4A44" }}>
                                 {hasBoldPrefix ? (
@@ -368,7 +433,7 @@ const CaseStudyPage = () => {
                       <div style={{ overflowX: "auto", borderRadius: 12, border: "1px solid rgba(44,24,16,0.1)" }}>
                         <table style={{ width: "100%", borderCollapse: "collapse" }}>
                           <thead>
-                            <tr style={{ background: "rgba(44,24,16,0.05)" }}>
+                            <tr style={{ background: palette.tableHeaderBg }}>
                               {section.tableHeaders?.map((header, hIdx) => (
                                 <th key={hIdx} className="font-body text-[0.8rem] font-semibold text-foreground" style={{ padding: "14px 16px", textAlign: "left", borderBottom: "1px solid rgba(44,24,16,0.1)" }}>
                                   {header}
@@ -396,7 +461,7 @@ const CaseStudyPage = () => {
                 if (section.type === "quote") {
                   return (
                     <div key={secIdx} className="reveal" style={{
-                      borderLeft: "3px solid hsl(var(--rose))",
+                      borderLeft: `3px solid ${palette.quoteBorder}`,
                       paddingLeft: 28, paddingTop: 8, paddingBottom: 8,
                     }}>
                       {section.text?.split("\n\n").map((paragraph, pIdx) => (
@@ -421,7 +486,7 @@ const CaseStudyPage = () => {
                             background: sprintIdx % 2 === 0 ? "#fff" : "rgba(247,240,234,0.5)",
                             border: "1px solid rgba(44,24,16,0.07)",
                           }}>
-                            <p className="font-display text-[2.2rem] font-semibold text-rose leading-none mb-2">{m.value}</p>
+                            <p className="font-display text-[2.2rem] font-semibold leading-none mb-2" style={{ color: palette.metricColor }}>{m.value}</p>
                             <p className="font-body text-[0.82rem] font-semibold text-foreground mb-1">{m.label}</p>
                             <p className="font-body text-[0.7rem] font-light" style={{ color: "#9A8A82" }}>{m.sub}</p>
                           </div>
@@ -441,14 +506,14 @@ const CaseStudyPage = () => {
                         {section.personas?.map((persona, pIdx) => (
                           <div key={pIdx} style={{
                             padding: "28px 24px", borderRadius: 12,
-                            background: pIdx === 0 ? "rgba(235,165,165,0.06)" : (sprintIdx % 2 === 0 ? "#fff" : "rgba(247,240,234,0.5)"),
-                            border: pIdx === 0 ? "1.5px solid rgba(235,165,165,0.25)" : "1px solid rgba(44,24,16,0.07)",
+                            background: pIdx === 0 ? palette.personaAccentBg : (sprintIdx % 2 === 0 ? "#fff" : "rgba(247,240,234,0.5)"),
+                            border: pIdx === 0 ? `1.5px solid ${palette.personaAccentBorder}` : "1px solid rgba(44,24,16,0.07)",
                           }}>
                             <div style={{ display: "flex", gap: 20, alignItems: "flex-start" }}>
                               {persona.photo ? (
                                 <img src={persona.photo} alt={persona.name} style={{ width: 72, height: 72, borderRadius: "50%", objectFit: "cover", flexShrink: 0, cursor: "zoom-in" }} onClick={() => setZoomedImage(persona.photo!)} />
                               ) : (
-                                <div style={{ width: 72, height: 72, borderRadius: "50%", background: "rgba(235,165,165,0.12)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontSize: "1.5rem" }}>
+                                <div style={{ width: 72, height: 72, borderRadius: "50%", background: palette.principleCircleBg, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontSize: "1.5rem" }}>
                                   👤
                                 </div>
                               )}
@@ -458,8 +523,8 @@ const CaseStudyPage = () => {
                                   <span className="font-body text-[0.75rem] font-medium" style={{ color: "#9A8A82" }}>{persona.age}</span>
                                   <span style={{
                                     padding: "4px 14px", borderRadius: 50, fontSize: "0.72rem", fontWeight: 600,
-                                    background: pIdx === 0 ? "rgba(235,165,165,0.18)" : "rgba(164,189,168,0.15)",
-                                    color: pIdx === 0 ? "#C47878" : "#6A9470",
+                                    background: pIdx === 0 ? palette.personaTagBg : hexToRgba(palette.secondary, 0.15),
+                                    color: pIdx === 0 ? problemLabelColor : solutionLabelColor,
                                   }}>{persona.role}</span>
                                 </div>
                                 <p className="font-body text-[0.9rem] leading-[1.75] font-light" style={{ color: "#5A4A44" }}>{persona.desc}</p>
@@ -488,7 +553,7 @@ const CaseStudyPage = () => {
         {sprintIdx === 0 && project.stakeholders && project.stakeholders.length > 0 && (
           <section className="section-pad bg-background" style={{ padding: "96px 48px" }}>
             <div style={{ maxWidth: 900, margin: "0 auto" }}>
-              <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-6">
+              <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-6" style={{ color: palette.labelColor }}>
                 Stakeholders Envolvidos
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
@@ -498,7 +563,7 @@ const CaseStudyPage = () => {
                     padding: "16px 20px", background: "#fff",
                     border: "1px solid rgba(44,24,16,0.07)", borderRadius: 8,
                   }}>
-                    <div style={{ width: 8, height: 8, borderRadius: "50%", background: "#EBA5A5", flexShrink: 0 }}/>
+                    <div style={{ width: 8, height: 8, borderRadius: "50%", background: palette.stakeholderDot, flexShrink: 0 }}/>
                     <span className="font-body text-[0.88rem] font-normal" style={{ color: "#5A4A44" }}>{s}</span>
                   </div>
                 ))}
@@ -513,17 +578,17 @@ const CaseStudyPage = () => {
       {/* Metodologias */}
       <section className="section-pad bg-background" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 900, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium text-meadow tracking-[0.2em] uppercase mb-6">
+          <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-6" style={{ color: palette.secondary }}>
             Metodologias Aplicadas
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
             {project.methodologies.map((m, i) => (
               <span key={m} className={`reveal reveal-d${(i % 4) + 1}`} style={{
                 padding: "10px 20px",
-                border: "1.5px solid rgba(164,189,168,0.4)",
+                border: `1.5px solid ${hexToRgba(palette.secondary, 0.4)}`,
                 borderRadius: 50, fontSize: "0.82rem",
-                fontWeight: 500, color: "#6A9470",
-                background: "rgba(164,189,168,0.08)",
+                fontWeight: 500, color: solutionLabelColor,
+                background: hexToRgba(palette.secondary, 0.08),
               }}>{m}</span>
             ))}
           </div>
@@ -533,7 +598,7 @@ const CaseStudyPage = () => {
       {/* Galeria */}
       <section className="section-pad" style={{ padding: "96px 48px", background: "#F7F0EA" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[18px]">Galeria</p>
+          <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.labelColor }}>Galeria</p>
           <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-12" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
             Telas & Mockups
           </h2>
@@ -592,7 +657,7 @@ const CaseStudyPage = () => {
       {project.designPrinciples && project.designPrinciples.length > 0 && (
         <section className="section-pad bg-background" style={{ padding: "96px 48px" }}>
           <div style={{ maxWidth: 900, margin: "0 auto" }}>
-            <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[18px]">Princípios</p>
+            <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.labelColor }}>Princípios</p>
             <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-6" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
               Diretrizes de design aplicadas
             </h2>
@@ -605,9 +670,9 @@ const CaseStudyPage = () => {
                 }}>
                   <div style={{
                     width: 40, height: 40, borderRadius: "50%", flexShrink: 0,
-                    background: "rgba(235,165,165,0.12)", display: "flex", alignItems: "center", justifyContent: "center",
+                    background: palette.principleCircleBg, display: "flex", alignItems: "center", justifyContent: "center",
                   }}>
-                    <span className="font-display text-[0.82rem] font-bold text-rose">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="font-display text-[0.82rem] font-bold" style={{ color: palette.primary }}>{String(i + 1).padStart(2, "0")}</span>
                   </div>
                   <div>
                     <h4 className="font-display text-[1.05rem] font-semibold text-foreground mb-1">{p.title}</h4>
@@ -624,7 +689,7 @@ const CaseStudyPage = () => {
       {project.learnings && project.learnings.length > 0 && (
         <section className="section-pad" style={{ padding: "96px 48px", background: "#F7F0EA" }}>
           <div style={{ maxWidth: 900, margin: "0 auto" }}>
-            <p className="reveal font-body text-[0.72rem] font-medium text-meadow tracking-[0.2em] uppercase mb-[18px]">Reflexões</p>
+            <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.secondary }}>Reflexões</p>
             <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-10" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
               Aprendizados do projeto
             </h2>
@@ -635,7 +700,7 @@ const CaseStudyPage = () => {
                 }}>
                   <span style={{
                     width: 10, height: 10, borderRadius: "50%", marginTop: 8, flexShrink: 0,
-                    background: i % 2 === 0 ? "#EBA5A5" : "#A4BDA8",
+                    background: i % 2 === 0 ? palette.learningDot1 : palette.learningDot2,
                   }} />
                   <p className="font-body text-[1rem] leading-[1.8] font-light" style={{ color: "#5A4A44" }}>{l}</p>
                 </div>
