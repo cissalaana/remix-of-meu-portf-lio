@@ -71,7 +71,7 @@ export const PROJECTS: Project[] = [
     desc: "Solução híbrida com app móvel e dispositivo vestível projetados para aumentar a segurança de mulheres no campus da UFPE, permitindo acionamento de emergência em menos de 2 segundos.",
     tags: ["UX/UI", "Mobile", "IoT", "Produto Físico", "Service Design"],
     category: "Mobile",
-    color: "#EBA5A5",
+    color: "#891315",
     emoji: "🔥",
     year: "2024",
     role: "Product Designer",
