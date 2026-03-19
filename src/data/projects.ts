@@ -79,6 +79,11 @@ export const PROJECTS: Project[] = [
     tags: ["UX/UI", "Mobile", "IoT", "Produto Físico", "Service Design"],
     category: "Mobile",
     color: "#891315",
+    brandColors: {
+      primary: "#891315",
+      secondary: "#D4A84B",
+      accent: "#F2D9A0",
+    },
     emoji: "🔥",
     year: "2024",
     role: "Product Designer",
