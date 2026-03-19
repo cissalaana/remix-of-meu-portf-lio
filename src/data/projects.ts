@@ -33,6 +33,12 @@ export interface Sprint {
   sections: SprintContent[];
 }
 
+export interface BrandColors {
+  primary: string;       // Cor principal do projeto (hex)
+  secondary?: string;    // Cor secundária (hex)
+  accent?: string;       // Cor de destaque/acento (hex)
+}
+
 export interface Project {
   id: string;
   title: string;
@@ -41,6 +47,7 @@ export interface Project {
   tags: string[];
   category: string;
   color: string;
+  brandColors?: BrandColors;
   emoji: string;
   year: string;
   role: string;
