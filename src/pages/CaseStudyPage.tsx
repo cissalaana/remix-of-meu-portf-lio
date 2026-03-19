@@ -252,7 +252,7 @@ const CaseStudyPage = () => {
         </div>
       </section>
 
-            {/* Processo */}
+            {/* Processo - Timeline */}
       <section className="section-pad bg-background" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
           <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.labelColor }}>
@@ -261,20 +261,69 @@ const CaseStudyPage = () => {
           <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-14" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
             Como chegamos lá
           </h2>
-          <div className="process-grid" style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 20 }}>
-            {project.process.map((step, i) => (
-              <div key={step.step} className={`reveal reveal-d${(i % 3) + 1} process-step`} style={{
-                padding: "32px 28px", borderRadius: 12,
-                background: "#fff", border: "1px solid rgba(44,24,16,0.07)",
-              }}>
-                <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 16 }}>
-                  <span className="font-display text-[1.1rem] font-semibold opacity-60" style={{ color: palette.primary }}>{step.step}</span>
-                  <span style={{ fontSize: "1.4rem" }}>{step.icon}</span>
+
+          {/* Timeline */}
+          <div className="reveal reveal-d1" style={{ position: "relative" }}>
+            {/* Horizontal line */}
+            <div style={{
+              position: "absolute",
+              top: 8,
+              left: 0,
+              right: 0,
+              height: 2,
+              background: palette.primary,
+              zIndex: 0,
+            }} />
+
+            {/* Week labels + dots */}
+            <div style={{
+              display: "grid",
+              gridTemplateColumns: `repeat(${project.process.length}, 1fr)`,
+              position: "relative",
+              zIndex: 1,
+            }}>
+              {project.process.map((step, i) => (
+                <div key={step.step} className={`reveal reveal-d${(i % 4) + 1}`} style={{ display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
+                  {/* Dot + step label row */}
+                  <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 20 }}>
+                    <div style={{
+                      width: 14,
+                      height: 14,
+                      borderRadius: "50%",
+                      background: palette.primary,
+                      border: `3px solid ${palette.primary}`,
+                      boxShadow: `0 0 0 3px ${hexToRgba(palette.primary, 0.2)}`,
+                      flexShrink: 0,
+                    }} />
+                    <span className="font-body text-[0.72rem] font-semibold tracking-[0.12em] uppercase" style={{ color: "#5A4A44" }}>
+                      {step.step}
+                    </span>
+                  </div>
+
+                  {/* Phase label */}
+                  <div style={{
+                    background: hexToRgba(palette.primary, 0.15),
+                    padding: "8px 20px",
+                    borderRadius: 6,
+                    marginBottom: 16,
+                    display: "inline-block",
+                  }}>
+                    <span className="font-display text-[0.82rem] font-bold tracking-[0.06em] uppercase" style={{ color: palette.primary }}>
+                      {step.title}
+                    </span>
+                  </div>
+
+                  {/* Description as bullet items */}
+                  <div style={{ display: "flex", flexDirection: "column", gap: 6, paddingLeft: 4 }}>
+                    {step.desc.split(/[.,;]/).filter(s => s.trim()).map((item, idx) => (
+                      <span key={idx} className="font-body text-[0.82rem] font-light leading-[1.6]" style={{ color: "#5A4A44" }}>
+                        {item.trim()}
+                      </span>
+                    ))}
+                  </div>
                 </div>
-                <h3 className="font-display text-[1.3rem] font-semibold text-foreground mb-3">{step.title}</h3>
-                <p className="font-body text-[0.85rem] text-muted-foreground leading-[1.7] font-light">{step.desc}</p>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </section>
