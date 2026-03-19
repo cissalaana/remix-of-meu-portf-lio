@@ -263,99 +263,95 @@ const CaseStudyPage = () => {
           </h2>
 
           {/* Timeline */}
-          <div className="reveal reveal-d1" style={{ position: "relative", overflowX: "auto", paddingBottom: 20 }}>
-            <div style={{ minWidth: project.process.length * 220, position: "relative" }}>
-              {/* Week labels above the line */}
+          <div className="reveal reveal-d1" style={{ position: "relative" }}>
+            {/* Week labels above the line */}
+            <div style={{
+              display: "grid",
+              gridTemplateColumns: `repeat(${project.process.length}, 1fr)`,
+              marginBottom: 12,
+            }}>
+              {project.process.map((step) => (
+                <div key={step.step} style={{ textAlign: "center" }}>
+                  <span className="font-body text-[0.72rem] font-semibold tracking-[0.14em] uppercase" style={{ color: "#5A4A44" }}>
+                    {step.step}
+                  </span>
+                </div>
+              ))}
+            </div>
+
+            {/* Horizontal line with dots */}
+            <div style={{ position: "relative", height: 16, marginBottom: 0 }}>
+              <div style={{
+                position: "absolute",
+                top: 7,
+                left: `${100 / project.process.length / 2}%`,
+                right: `${100 / project.process.length / 2}%`,
+                height: 2,
+                background: palette.primary,
+              }} />
               <div style={{
                 display: "grid",
                 gridTemplateColumns: `repeat(${project.process.length}, 1fr)`,
-                marginBottom: 12,
+                position: "relative",
               }}>
                 {project.process.map((step) => (
-                  <div key={step.step} style={{ textAlign: "center" }}>
-                    <span className="font-body text-[0.72rem] font-semibold tracking-[0.14em] uppercase" style={{ color: "#5A4A44" }}>
-                      {step.step}
-                    </span>
+                  <div key={step.step} style={{ display: "flex", justifyContent: "center" }}>
+                    <div style={{
+                      width: 12,
+                      height: 12,
+                      borderRadius: "50%",
+                      background: palette.primary,
+                      boxShadow: `0 0 0 3px ${hexToRgba(palette.primary, 0.18)}`,
+                    }} />
                   </div>
                 ))}
               </div>
+            </div>
 
-              {/* Horizontal line with dots */}
-              <div style={{ position: "relative", height: 16, marginBottom: 0 }}>
-                <div style={{
-                  position: "absolute",
-                  top: 7,
-                  left: 0,
-                  right: 0,
-                  height: 2,
-                  background: palette.primary,
-                }} />
-                <div style={{
-                  display: "grid",
-                  gridTemplateColumns: `repeat(${project.process.length}, 1fr)`,
-                  position: "relative",
-                }}>
-                  {project.process.map((step) => (
-                    <div key={step.step} style={{ display: "flex", justifyContent: "center" }}>
-                      <div style={{
-                        width: 12,
-                        height: 12,
-                        borderRadius: "50%",
-                        background: palette.primary,
-                        border: `2px solid ${palette.primary}`,
-                        boxShadow: `0 0 0 3px ${hexToRgba(palette.primary, 0.18)}`,
-                      }} />
+            {/* Staggered content below */}
+            <div style={{
+              display: "grid",
+              gridTemplateColumns: `repeat(${project.process.length}, 1fr)`,
+              position: "relative",
+            }}>
+              {project.process.map((step, i) => {
+                const cascadeOffset = i * 100;
+                return (
+                  <div key={step.step} style={{ position: "relative", paddingTop: cascadeOffset + 16 }}>
+                    {/* Dashed vertical connector */}
+                    <div style={{
+                      position: "absolute",
+                      top: 0,
+                      left: "50%",
+                      width: 0,
+                      height: cascadeOffset + 16,
+                      borderLeft: `1.5px dashed ${hexToRgba(palette.primary, 0.3)}`,
+                    }} />
+
+                    {/* Phase label */}
+                    <div style={{
+                      background: hexToRgba(palette.primary, 0.15),
+                      padding: "8px 18px",
+                      borderRadius: 6,
+                      marginBottom: 16,
+                      display: "inline-block",
+                    }}>
+                      <span className="font-display text-[0.75rem] font-bold tracking-[0.06em] uppercase" style={{ color: palette.primary }}>
+                        {step.title}
+                      </span>
                     </div>
-                  ))}
-                </div>
-              </div>
 
-              {/* Vertical dashed lines from dots down to staggered content */}
-              <div style={{ position: "relative" }}>
-                <div style={{
-                  display: "grid",
-                  gridTemplateColumns: `repeat(${project.process.length}, 1fr)`,
-                }}>
-                  {project.process.map((step, i) => {
-                    const cascadeOffset = i * 80;
-                    return (
-                      <div key={step.step} style={{ position: "relative", paddingTop: cascadeOffset }}>
-                        {/* Dashed vertical connector */}
-                        <div style={{
-                          position: "absolute",
-                          top: 0,
-                          left: "50%",
-                          width: 1,
-                          height: cascadeOffset + 8,
-                          borderLeft: `1.5px dashed ${hexToRgba(palette.primary, 0.3)}`,
-                        }} />
-
-                        {/* Phase label */}
-                        <div style={{
-                          background: hexToRgba(palette.primary, 0.15),
-                          padding: "8px 20px",
-                          borderRadius: 6,
-                          marginBottom: 14,
-                          display: "inline-block",
-                        }}>
-                          <span className="font-display text-[0.78rem] font-bold tracking-[0.06em] uppercase" style={{ color: palette.primary }}>
-                            {step.title}
-                          </span>
-                        </div>
-
-                        {/* Description items */}
-                        <div style={{ display: "flex", flexDirection: "column", gap: 4, paddingLeft: 2 }}>
-                          {step.desc.split(/[.,;]/).filter(s => s.trim()).map((item, idx) => (
-                            <span key={idx} className="font-body text-[0.78rem] font-light leading-[1.5]" style={{ color: "#5A4A44" }}>
-                              {item.trim()}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
+                    {/* Description items */}
+                    <div style={{ display: "flex", flexDirection: "column", gap: 8, paddingLeft: 2 }}>
+                      {step.desc.split(/[.,;]/).filter(s => s.trim()).map((item, idx) => (
+                        <span key={idx} className="font-body text-[0.78rem] font-light leading-[1.6]" style={{ color: "#5A4A44" }}>
+                          {item.trim()}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
