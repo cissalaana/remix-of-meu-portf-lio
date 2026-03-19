@@ -315,7 +315,7 @@ const CaseStudyPage = () => {
               position: "relative",
             }}>
               {project.process.map((step, i) => {
-                const cascadeOffset = i * 100;
+                const cascadeOffset = i * 160;
                 return (
                   <div key={step.step} style={{ position: "relative", paddingTop: cascadeOffset + 16 }}>
                     {/* Dashed vertical connector */}
