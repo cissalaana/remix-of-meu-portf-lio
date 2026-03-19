@@ -252,7 +252,7 @@ const CaseStudyPage = () => {
         </div>
       </section>
 
-            {/* Processo - Timeline */}
+            {/* Processo */}
       <section className="section-pad bg-background" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
           <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.labelColor }}>
@@ -262,98 +262,34 @@ const CaseStudyPage = () => {
             Como chegamos lá
           </h2>
 
-          {/* Timeline */}
-          <div className="reveal reveal-d1" style={{ position: "relative" }}>
-            {/* Week labels above the line */}
-            <div style={{
-              display: "grid",
-              gridTemplateColumns: `repeat(${project.process.length}, 1fr)`,
-              marginBottom: 12,
-            }}>
-              {project.process.map((step) => (
-                <div key={step.step} style={{ textAlign: "center" }}>
-                  <span className="font-body text-[0.72rem] font-semibold tracking-[0.14em] uppercase" style={{ color: "#5A4A44" }}>
-                    {step.step}
-                  </span>
-                </div>
-              ))}
+          {/* Process Image */}
+          {project.processImage ? (
+            <div className="reveal reveal-d2" style={{ borderRadius: 16, overflow: "hidden", cursor: "zoom-in" }} onClick={() => setZoomedImage(project.processImage!)}>
+              <img
+                src={project.processImage}
+                alt={`Processo de design — ${project.title}`}
+                style={{ width: "100%", height: "auto", objectFit: "contain", display: "block", borderRadius: 16 }}
+                loading="lazy"
+              />
             </div>
-
-            {/* Horizontal line with dots */}
-            <div style={{ position: "relative", height: 16, marginBottom: 0 }}>
-              <div style={{
-                position: "absolute",
-                top: 7,
-                left: `${100 / project.process.length / 2}%`,
-                right: `${100 / project.process.length / 2}%`,
-                height: 2,
-                background: palette.primary,
-              }} />
-              <div style={{
-                display: "grid",
-                gridTemplateColumns: `repeat(${project.process.length}, 1fr)`,
-                position: "relative",
-              }}>
-                {project.process.map((step) => (
-                  <div key={step.step} style={{ display: "flex", justifyContent: "center" }}>
-                    <div style={{
-                      width: 12,
-                      height: 12,
-                      borderRadius: "50%",
-                      background: palette.primary,
-                      boxShadow: `0 0 0 3px ${hexToRgba(palette.primary, 0.18)}`,
-                    }} />
-                  </div>
-                ))}
+          ) : (
+            <div className="reveal reveal-d2" style={{
+              borderRadius: 16, overflow: "hidden",
+              height: 320, background: `linear-gradient(135deg, ${project.color}15, ${project.color}30)`,
+              display: "flex", alignItems: "center", justifyContent: "center",
+              border: `2px dashed ${project.color}40`,
+            }}>
+              <div style={{ textAlign: "center" }}>
+                <span style={{ fontSize: "2rem", display: "block", marginBottom: 12, opacity: 0.5 }}>🗺️</span>
+                <p className="font-body text-[0.82rem] font-medium" style={{ color: "#9A8A82" }}>
+                  Adicione a imagem do processo
+                </p>
+                <p className="font-body text-[0.68rem] font-light mt-1" style={{ color: "#B8A8A0" }}>
+                  processImage no projects.ts
+                </p>
               </div>
             </div>
-
-            {/* Staggered content below */}
-            <div style={{
-              display: "grid",
-              gridTemplateColumns: `repeat(${project.process.length}, 1fr)`,
-              position: "relative",
-            }}>
-              {project.process.map((step, i) => {
-                const cascadeOffset = i * 160;
-                return (
-                  <div key={step.step} style={{ position: "relative", paddingTop: cascadeOffset + 16 }}>
-                    {/* Dashed vertical connector */}
-                    <div style={{
-                      position: "absolute",
-                      top: 0,
-                      left: "50%",
-                      width: 0,
-                      height: cascadeOffset + 16,
-                      borderLeft: `1.5px dashed ${hexToRgba(palette.primary, 0.3)}`,
-                    }} />
-
-                    {/* Phase label */}
-                    <div style={{
-                      background: hexToRgba(palette.primary, 0.15),
-                      padding: "8px 18px",
-                      borderRadius: 6,
-                      marginBottom: 16,
-                      display: "inline-block",
-                    }}>
-                      <span className="font-display text-[0.75rem] font-bold tracking-[0.06em] uppercase" style={{ color: palette.primary }}>
-                        {step.title}
-                      </span>
-                    </div>
-
-                    {/* Description items */}
-                    <div style={{ display: "flex", flexDirection: "column", gap: 8, paddingLeft: 2 }}>
-                      {step.desc.split(/[.,;]/).filter(s => s.trim()).map((item, idx) => (
-                        <span key={idx} className="font-body text-[0.78rem] font-light leading-[1.6]" style={{ color: "#5A4A44" }}>
-                          {item.trim()}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
+          )}
         </div>
       </section>
 
