@@ -187,12 +187,12 @@ export const PROJECTS: Project[] = [
           { type: "image", image: "", imageCaption: "Visualização das principais descobertas da pesquisa" },
           { type: "image", image: "/assets/AreaGuardia3.jpeg", imageCaption: "Área do CFCH identificada como zona crítica de insegurança" },
           { type: "table", title: "Análise de Concorrentes — Produto Digital", tableHeaders: ["Produto", "Descrição", "Pontos Fortes", "Limitações"], tableRows: [
-            ["bSafe", "App de segurança pessoal com botão de pânico e rastreamento GPS", "Alertas para contatos de emergência, rastreamento em tempo real", "Interface pouco intuitiva, descontinuado em alguns mercados"],
-            ["Noonlight", "Acionamento de serviços de emergência com um toque", "Integração com smart devices, resposta rápida", "Limitado a regiões dos EUA"],
-            ["Safetipin", "Mapeamento colaborativo de segurança urbana", "Dados coletivos, auditorias de segurança", "Sem funcionalidade de emergência individual"],
+            ["Todas por Uma", "App de segurança pessoal com botão de pânico e rastreamento GPS", "Alertas para contatos de emergência, rastreamento em tempo real", "Interface pouco intuitiva, descontinuado"],
+            ["ISA.bot", "Acionamento de serviços de emergência com um toque", "Integração com smart devices, resposta rápida", "Limitado a regiões dos EUA"],
+            ["Lady Drivers", "Aplicativo de transporte exclusivo para mulheres por motoristas, também, mulheres", "Dados coletivos, acompanhamento da rota em tempo real", "Alto preço e navegação travada"],
           ]},
           { type: "table", title: "Análise de Concorrentes — Produto Físico", tableHeaders: ["Produto", "Descrição", "Pontos Fortes", "Limitações"], tableRows: [
-            ["Revolar", "Dispositivo vestível com botão de pânico discreto", "Design discreto, fácil acionamento", "Voltado ao público geral, não específico para contexto universitário"],
+            ["Guarded Bus Stop", "Dispositivo vestível com botão de pânico discreto", "Design discreto, fácil acionamento", "Voltado ao público geral, não específico para contexto universitário"],
             ["Invisawear", "Joia/acessório com botão de emergência integrado", "Estética discreta, envio de localização", "Dependência de smartphone por perto, custo elevado"],
           ]},
           { type: "text", title: "Conclusões da Análise de Concorrentes", text: "Insira aqui o texto sobre as conclusões das análises de concorrentes." },
