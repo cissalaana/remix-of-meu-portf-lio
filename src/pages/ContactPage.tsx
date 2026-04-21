@@ -33,12 +33,12 @@ const ContactPage = () => {
 
   const inputStyle = (field: string): React.CSSProperties => ({
     padding: "16px 20px", width: "100%",
-    border: `1.5px solid ${errors[field] ? "#EBA5A5" : "rgba(44,24,16,0.12)"}`,
+    border: `1.5px solid ${errors[field] ? "hsl(var(--destructive))" : "hsl(var(--border))"}`,
     borderRadius: 8,
     fontFamily: "'Plus Jakarta Sans', sans-serif",
     fontSize: "0.9rem", fontWeight: 300,
-    background: "rgba(255,255,255,0.7)",
-    color: "#2C1810",
+    background: "hsl(var(--card))",
+    color: "hsl(var(--foreground))",
     transition: "border-color 0.3s, background 0.3s",
   });
 
