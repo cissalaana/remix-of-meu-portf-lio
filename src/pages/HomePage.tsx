@@ -192,12 +192,12 @@ const HomePage = () => {
         <div style={{ position: "absolute", bottom: "-100px", left: "-40px", width: 360, height: 360, borderRadius: "50%", pointerEvents: "none", filter: "blur(12px)", background: "radial-gradient(circle, hsl(var(--purple-400) / 0.14) 0%, transparent 70%)" }}/>
         <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 40 }}>
           <div style={{ maxWidth: 560 }}>
-            <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase text-rose mb-5">
+            <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-5">
               Sobre Mim
             </p>
             <h2 className="reveal reveal-d1 font-display font-semibold text-background leading-[1.2] mb-6" style={{ fontSize: "clamp(1.8rem,3vw,2.6rem)" }}>
               Design com propósito,{" "}
-              <em className="text-rose">impacto real</em>
+              <em className="text-primary">impacto real</em>
             </h2>
             <p className="reveal reveal-d2 font-body text-[0.95rem] leading-[1.85] font-light mb-9" style={{ color: "hsl(var(--muted-foreground))" }}>
               Sou Product Designer com paixão por criar experiências que conectam pessoas a soluções significativas. Trabalho com dados como guia, empatia como bússola e criatividade como motor.
@@ -233,12 +233,12 @@ const HomePage = () => {
       {/* CTA final */}
       <section style={{ padding: "120px 48px", textAlign: "center" }} className="section-pad">
         <div style={{ maxWidth: 600, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[18px]">
+          <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-[18px]">
             Vamos colaborar
           </p>
           <h2 className="reveal reveal-d1 font-display font-semibold text-foreground leading-[1.15] mb-9" style={{ fontSize: "clamp(2rem,5vw,3.4rem)" }}>
             Tem um projeto em mente?{" "}
-            <em className="text-rose">Me conta!</em>
+            <em className="text-primary">Me conta!</em>
           </h2>
           <div className="reveal reveal-d2">
             <button className="btn-fill font-body text-[0.85rem] font-semibold tracking-[0.08em] text-foreground" onClick={() => navigate("/contato")} style={{
