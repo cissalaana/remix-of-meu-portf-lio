@@ -24,8 +24,8 @@ const hexToRgba = (hex: string, alpha: number) => {
 
 // Derive a full theme palette from brandColors or fallback to defaults
 const getThemePalette = (brandColors?: BrandColors, fallbackColor?: string) => {
-  const primary = brandColors?.primary || fallbackColor || "#EBA5A5";
-  const secondary = brandColors?.secondary || "#A4BDA8";
+  const primary = brandColors?.primary || fallbackColor || "hsl(var(--lavender-300))";
+  const secondary = brandColors?.secondary || "hsl(var(--purple-400))";
   const accent = brandColors?.accent || primary;
 
   return {

@@ -112,7 +112,7 @@ const AboutPage = () => {
       {/* Timeline */}
       <section className="section-pad bg-background" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 700, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[18px]">Trajetória</p>
+          <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-[18px]">Trajetória</p>
           <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-14" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
             Minha jornada
           </h2>

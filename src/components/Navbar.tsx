@@ -112,7 +112,7 @@ const Navbar = () => {
           <Link
             key={label} to={to}
             onClick={() => setMenuOpen(false)}
-            className={`font-display text-[1.8rem] font-semibold tracking-tight no-underline transition-colors ${isActive(to) ? "text-rose" : "text-foreground"}`}
+            className={`font-display text-[1.8rem] font-semibold tracking-tight no-underline transition-colors ${isActive(to) ? "text-primary" : "text-foreground"}`}
           >
             {label}
           </Link>

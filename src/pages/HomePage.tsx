@@ -144,7 +144,7 @@ const HomePage = () => {
             >
               <span>Ver Projetos</span>
             </button>
-            <Link to="/contato" className="font-body text-[0.85rem] text-rose no-underline font-medium flex items-center gap-[6px]">
+            <Link to="/contato" className="font-body text-[0.85rem] text-primary no-underline font-medium flex items-center gap-[6px]">
               Fale comigo &nbsp;→
             </Link>
           </div>

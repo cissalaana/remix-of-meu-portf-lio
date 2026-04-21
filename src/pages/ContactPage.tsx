@@ -131,17 +131,17 @@ const ContactPage = () => {
                     <div className="contact-name-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14 }}>
                       <div>
                         <input className="contact-input" placeholder="Seu nome" value={form.name} onChange={upd("name")} style={inputStyle("name")}/>
-                        {errors.name && <p className="font-body text-[0.72rem] text-rose mt-1">{errors.name}</p>}
+                        {errors.name && <p className="font-body text-[0.72rem] text-destructive mt-1">{errors.name}</p>}
                       </div>
                       <div>
                         <input className="contact-input" placeholder="Seu email" value={form.email} onChange={upd("email")} style={inputStyle("email")}/>
-                        {errors.email && <p className="font-body text-[0.72rem] text-rose mt-1">{errors.email}</p>}
+                        {errors.email && <p className="font-body text-[0.72rem] text-destructive mt-1">{errors.email}</p>}
                       </div>
                     </div>
                     <input className="contact-input" placeholder="Assunto (opcional)" value={form.subject} onChange={upd("subject")} style={inputStyle("subject")}/>
                     <div>
                       <textarea className="contact-input" placeholder="Conta sobre seu projeto, ideia ou oportunidade..." value={form.message} onChange={upd("message")} rows={6} style={{ ...inputStyle("message"), resize: "vertical" }}/>
-                      {errors.message && <p className="font-body text-[0.72rem] text-rose mt-1">{errors.message}</p>}
+                      {errors.message && <p className="font-body text-[0.72rem] text-destructive mt-1">{errors.message}</p>}
                     </div>
                     <div style={{ marginTop: 8 }}>
                       <button className="btn-fill font-body text-[0.85rem] font-semibold tracking-[0.07em] text-foreground" onClick={send} style={{
