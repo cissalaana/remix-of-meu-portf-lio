@@ -8,18 +8,23 @@ interface PageHeaderProps {
 const PageHeader = ({ label, title, accent, subtitle }: PageHeaderProps) => (
   <section className="bg-background relative overflow-hidden section-pad" style={{
     padding: "160px 48px 80px",
-    borderBottom: "1px solid rgba(44,24,16,0.06)",
+    borderBottom: "1px solid hsl(var(--border))",
   }}>
     <div style={{
       position: "absolute", top: "-60px", right: "5%",
-      width: 340, height: 340, borderRadius: "50%", pointerEvents: "none",
-      background: "radial-gradient(circle, rgba(235,165,165,0.15) 0%, transparent 70%)",
+      width: 380, height: 380, borderRadius: "50%", pointerEvents: "none", filter: "blur(8px)",
+      background: "radial-gradient(circle, hsl(var(--lavender-300) / 0.25) 0%, transparent 70%)",
     }}/>
-    <span className="float-a" style={{ position: "absolute", top: "35%", right: "12%", color: "#FFCA8C", fontSize: 18, opacity: 0.7, pointerEvents: "none" }}>✦</span>
-    <span className="float-b" style={{ position: "absolute", bottom: "20%", left: "8%", color: "#EBA5A5", fontSize: 11, opacity: 0.5, pointerEvents: "none" }}>★</span>
+    <div style={{
+      position: "absolute", bottom: "-40px", left: "-2%",
+      width: 280, height: 280, borderRadius: "50%", pointerEvents: "none", filter: "blur(10px)",
+      background: "radial-gradient(circle, hsl(var(--purple-400) / 0.18) 0%, transparent 70%)",
+    }}/>
+    <span className="float-a" style={{ position: "absolute", top: "35%", right: "12%", color: "hsl(var(--accent-yellow))", fontSize: 18, opacity: 0.65, pointerEvents: "none" }}>✦</span>
+    <span className="float-b" style={{ position: "absolute", bottom: "20%", left: "8%", color: "hsl(var(--purple-400))", fontSize: 11, opacity: 0.55, pointerEvents: "none" }}>★</span>
 
     <div style={{ maxWidth: 880, margin: "0 auto", position: "relative", zIndex: 1 }}>
-      <p className="font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase text-rose mb-[18px]">
+      <p className="font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase text-primary mb-[18px]">
         ✦ &nbsp;{label}
       </p>
       <h1 className="font-display font-semibold tracking-tight text-foreground leading-[1.1]" style={{
@@ -27,7 +32,7 @@ const PageHeader = ({ label, title, accent, subtitle }: PageHeaderProps) => (
         marginBottom: subtitle ? 20 : 0,
       }}>
         {title}{" "}
-        {accent && <em className="italic text-rose">{accent}</em>}
+        {accent && <em className="italic" style={{ color: "hsl(var(--primary))" }}>{accent}</em>}
       </h1>
       {subtitle && (
         <p className="font-body text-[1.05rem] text-muted-foreground leading-[1.7] font-light" style={{ maxWidth: 600 }}>
