@@ -188,7 +188,8 @@ const HomePage = () => {
 
       {/* About mini */}
       <section className="section-pad bg-foreground relative overflow-hidden" style={{ padding: "100px 48px" }}>
-        <div style={{ position: "absolute", top: "-80px", right: "-60px", width: 420, height: 420, borderRadius: "50%", pointerEvents: "none", background: "radial-gradient(circle, rgba(235,165,165,0.1) 0%, transparent 70%)" }}/>
+        <div style={{ position: "absolute", top: "-80px", right: "-60px", width: 480, height: 480, borderRadius: "50%", pointerEvents: "none", filter: "blur(10px)", background: "radial-gradient(circle, hsl(var(--lavender-300) / 0.18) 0%, transparent 70%)" }}/>
+        <div style={{ position: "absolute", bottom: "-100px", left: "-40px", width: 360, height: 360, borderRadius: "50%", pointerEvents: "none", filter: "blur(12px)", background: "radial-gradient(circle, hsl(var(--purple-400) / 0.14) 0%, transparent 70%)" }}/>
         <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 40 }}>
           <div style={{ maxWidth: 560 }}>
             <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase text-rose mb-5">
@@ -202,9 +203,9 @@ const HomePage = () => {
               Sou Product Designer com paixão por criar experiências que conectam pessoas a soluções significativas. Trabalho com dados como guia, empatia como bússola e criatividade como motor.
             </p>
             <div className="reveal reveal-d3">
-              <button className="btn-fill-peach btn-fill font-body text-[0.82rem] font-semibold tracking-[0.07em]" onClick={() => navigate("/sobre")} style={{
-                border: "1.5px solid #FABB92", background: "transparent",
-                padding: "14px 32px", borderRadius: 50, color: "#FABB92",
+              <button className="btn-fill font-body text-[0.82rem] font-semibold tracking-[0.07em]" onClick={() => navigate("/sobre")} style={{
+                border: "1.5px solid hsl(var(--lavender-300))", background: "transparent",
+                padding: "14px 32px", borderRadius: 50, color: "hsl(var(--lavender-300))",
               }}>
                 <span>Saiba mais sobre mim</span>
               </button>
