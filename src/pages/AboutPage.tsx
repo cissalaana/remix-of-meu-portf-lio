@@ -57,10 +57,10 @@ const AboutPage = () => {
           </div>
 
           <div>
-            <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-5">Quem sou eu</p>
+            <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-5">Quem sou eu</p>
             <h2 className="reveal reveal-d1 font-display font-semibold text-foreground leading-[1.2] mb-6" style={{ fontSize: "clamp(1.8rem,3vw,2.4rem)" }}>
               Design com alma,{" "}
-              <em className="text-rose">resultado com dados</em>
+              <em className="text-primary">resultado com dados</em>
             </h2>
             {[
               "Sou estudante de Design na UFPE e Product Designer na CITi (empresa júnior), com experiência em pesquisa com usuários, prototipação e criação de Design Systems.",
@@ -112,7 +112,7 @@ const AboutPage = () => {
       {/* Timeline */}
       <section className="section-pad bg-background" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 700, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[18px]">Trajetória</p>
+          <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-[18px]">Trajetória</p>
           <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-14" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
             Minha jornada
           </h2>
@@ -125,7 +125,7 @@ const AboutPage = () => {
                     <h3 className="font-display text-[1.35rem] font-semibold text-foreground mb-2">{item.title}</h3>
                     <p className="font-body text-[0.88rem] text-muted-foreground leading-[1.7] font-light">{item.desc}</p>
                   </div>
-                  <span className="font-display text-[1.1rem] font-semibold text-rose flex-shrink-0 pt-[2px]">{item.year}</span>
+                  <span className="font-display text-[1.1rem] font-semibold text-primary flex-shrink-0 pt-[2px]">{item.year}</span>
                 </div>
               </div>
             ))}
@@ -136,7 +136,7 @@ const AboutPage = () => {
       {/* Skills */}
       <section className="section-pad bg-foreground" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[18px]">Ferramentas & Habilidades</p>
+          <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-[18px]">Ferramentas & Habilidades</p>
           <h2 className="reveal reveal-d1 font-display font-semibold text-background mb-14" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
             O que eu domino
           </h2>

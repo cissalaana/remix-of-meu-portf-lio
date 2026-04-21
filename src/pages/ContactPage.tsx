@@ -33,12 +33,12 @@ const ContactPage = () => {
 
   const inputStyle = (field: string): React.CSSProperties => ({
     padding: "16px 20px", width: "100%",
-    border: `1.5px solid ${errors[field] ? "#EBA5A5" : "rgba(44,24,16,0.12)"}`,
+    border: `1.5px solid ${errors[field] ? "hsl(var(--destructive))" : "hsl(var(--border))"}`,
     borderRadius: 8,
     fontFamily: "'Plus Jakarta Sans', sans-serif",
     fontSize: "0.9rem", fontWeight: 300,
-    background: "rgba(255,255,255,0.7)",
-    color: "#2C1810",
+    background: "hsl(var(--card))",
+    color: "hsl(var(--foreground))",
     transition: "border-color 0.3s, background 0.3s",
   });
 
@@ -88,13 +88,13 @@ const ContactPage = () => {
 
               <div className="reveal" style={{
                 padding: "24px 24px",
-                background: "rgba(164,189,168,0.1)",
-                border: "1.5px solid rgba(164,189,168,0.3)",
+                background: "hsl(var(--secondary) / 0.5)",
+                border: "1.5px solid hsl(var(--border))",
                 borderRadius: 10,
               }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
-                  <div style={{ width: 8, height: 8, borderRadius: "50%", background: "#A4BDA8", boxShadow: "0 0 0 3px rgba(164,189,168,0.3)" }}/>
-                  <p className="font-body text-[0.72rem] font-semibold tracking-[0.1em] uppercase" style={{ color: "#6A9470" }}>
+                  <div style={{ width: 8, height: 8, borderRadius: "50%", background: "hsl(var(--primary))", boxShadow: "0 0 0 3px hsl(var(--primary) / 0.3)" }}/>
+                  <p className="font-body text-[0.72rem] font-semibold tracking-[0.1em] uppercase" style={{ color: "hsl(var(--primary))" }}>
                     Disponível para projetos
                   </p>
                 </div>
@@ -108,7 +108,7 @@ const ContactPage = () => {
             <div className="reveal reveal-d1">
               {!sent ? (
                 <div>
-                  <p className="font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-6">
+                  <p className="font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-6">
                     Enviar mensagem
                   </p>
 
@@ -116,10 +116,10 @@ const ContactPage = () => {
                     {["projeto", "colaboração", "oportunidade", "outro"].map((t) => (
                       <button key={t} onClick={() => setForm((f) => ({ ...f, type: t }))} style={{
                         padding: "8px 18px", borderRadius: 50,
-                        border: `1.5px solid ${form.type === t ? "#EBA5A5" : "rgba(44,24,16,0.12)"}`,
-                        background: form.type === t ? "#F5CEC7" : "transparent",
+                        border: `1.5px solid ${form.type === t ? "hsl(var(--primary))" : "hsl(var(--border))"}`,
+                        background: form.type === t ? "hsl(var(--primary) / 0.15)" : "transparent",
                         fontSize: "0.78rem", fontWeight: 500,
-                        color: form.type === t ? "#2C1810" : "#9A8A84",
+                        color: form.type === t ? "hsl(var(--foreground))" : "hsl(var(--muted-foreground))",
                         transition: "all 0.25s", textTransform: "capitalize",
                       }}>
                         {t}
@@ -131,17 +131,17 @@ const ContactPage = () => {
                     <div className="contact-name-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14 }}>
                       <div>
                         <input className="contact-input" placeholder="Seu nome" value={form.name} onChange={upd("name")} style={inputStyle("name")}/>
-                        {errors.name && <p className="font-body text-[0.72rem] text-rose mt-1">{errors.name}</p>}
+                        {errors.name && <p className="font-body text-[0.72rem] text-destructive mt-1">{errors.name}</p>}
                       </div>
                       <div>
                         <input className="contact-input" placeholder="Seu email" value={form.email} onChange={upd("email")} style={inputStyle("email")}/>
-                        {errors.email && <p className="font-body text-[0.72rem] text-rose mt-1">{errors.email}</p>}
+                        {errors.email && <p className="font-body text-[0.72rem] text-destructive mt-1">{errors.email}</p>}
                       </div>
                     </div>
                     <input className="contact-input" placeholder="Assunto (opcional)" value={form.subject} onChange={upd("subject")} style={inputStyle("subject")}/>
                     <div>
                       <textarea className="contact-input" placeholder="Conta sobre seu projeto, ideia ou oportunidade..." value={form.message} onChange={upd("message")} rows={6} style={{ ...inputStyle("message"), resize: "vertical" }}/>
-                      {errors.message && <p className="font-body text-[0.72rem] text-rose mt-1">{errors.message}</p>}
+                      {errors.message && <p className="font-body text-[0.72rem] text-destructive mt-1">{errors.message}</p>}
                     </div>
                     <div style={{ marginTop: 8 }}>
                       <button className="btn-fill font-body text-[0.85rem] font-semibold tracking-[0.07em] text-foreground" onClick={send} style={{
@@ -156,11 +156,11 @@ const ContactPage = () => {
               ) : (
                 <div style={{
                   padding: "64px 48px", textAlign: "center",
-                  border: "1.5px solid rgba(235,165,165,0.3)",
-                  borderRadius: 16, background: "rgba(245,206,199,0.1)",
+                  border: "1.5px solid hsl(var(--border))",
+                  borderRadius: 16, background: "hsl(var(--card))",
                 }}>
-                  <span style={{ fontSize: "3rem", display: "block", marginBottom: 24 }}>🌸</span>
-                  <h3 className="font-display text-[2rem] font-semibold text-rose mb-4">
+                  <span style={{ fontSize: "3rem", display: "block", marginBottom: 24 }}>✨</span>
+                  <h3 className="font-display text-[2rem] font-semibold text-foreground mb-4">
                     Mensagem enviada!
                   </h3>
                   <p className="font-body text-[0.95rem] text-muted-foreground leading-[1.7] font-light mb-8">

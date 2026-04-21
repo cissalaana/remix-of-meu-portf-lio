@@ -24,8 +24,8 @@ const hexToRgba = (hex: string, alpha: number) => {
 
 // Derive a full theme palette from brandColors or fallback to defaults
 const getThemePalette = (brandColors?: BrandColors, fallbackColor?: string) => {
-  const primary = brandColors?.primary || fallbackColor || "#EBA5A5";
-  const secondary = brandColors?.secondary || "#A4BDA8";
+  const primary = brandColors?.primary || fallbackColor || "hsl(var(--lavender-300))";
+  const secondary = brandColors?.secondary || "hsl(var(--purple-400))";
   const accent = brandColors?.accent || primary;
 
   return {
@@ -96,20 +96,20 @@ const CaseStudyPage = () => {
   const currentIdx = PROJECTS.findIndex((p) => p.id === id);
   const nextProject = PROJECTS[(currentIdx + 1) % PROJECTS.length];
   const palette = getThemePalette(project.brandColors, project.color);
-  const problemLabelColor = darkenForText(palette.primary);
-  const solutionLabelColor = darkenForText(palette.secondary);
+  const problemLabelColor = "hsl(var(--muted-foreground))";
+  const solutionLabelColor = "hsl(var(--muted-foreground))";
 
   return (
     <div className="page-enter">
       {/* Hero */}
       {(() => {
         const dark = isDarkColor(project.color);
-        const textPrimary = dark ? "#FAF5F0" : "rgba(44,24,16,1)";
-        const textSecondary = dark ? "rgba(250,245,240,0.6)" : "rgba(44,24,16,0.6)";
-        const textTertiary = dark ? "rgba(250,245,240,0.8)" : "rgba(44,24,16,0.8)";
-        const textSub = dark ? "rgba(250,245,240,0.7)" : "rgba(44,24,16,0.7)";
-        const pillBg = dark ? "rgba(255,255,255,0.12)" : "rgba(255,255,255,0.35)";
-        const pillLabel = dark ? "rgba(250,245,240,0.5)" : "rgba(44,24,16,0.5)";
+        const textPrimary = "hsl(var(--foreground))";
+        const textSecondary = "hsl(var(--muted-foreground))";
+        const textTertiary = "hsl(var(--foreground) / 0.85)";
+        const textSub = "hsl(var(--muted-foreground) / 0.9)";
+        const pillBg = "hsl(var(--card) / 0.6)";
+        const pillLabel = "hsl(var(--muted-foreground) / 0.7)";
 
         return (
           <section style={{ padding: "160px 48px 80px", background: project.color, position: "relative", overflow: "hidden" }}>
@@ -222,7 +222,7 @@ const CaseStudyPage = () => {
                 }}>
                   <span style={{
                     padding: "8px 18px", borderRadius: 50,
-                    background: "rgba(255,255,255,0.9)", backdropFilter: "blur(8px)",
+                    background: "hsl(var(--card) / 0.9)", backdropFilter: "blur(8px)",
                     fontSize: "0.75rem", fontWeight: 600, color: "hsl(var(--foreground))",
                     letterSpacing: "0.04em",
                   }}>
@@ -459,7 +459,7 @@ const CaseStudyPage = () => {
                             {section.tableRows?.map((row, rIdx) => (
                               <tr key={rIdx} style={{ borderBottom: rIdx < (section.tableRows?.length ?? 0) - 1 ? "1px solid hsl(var(--border))" : "none" }}>
                                 {row.map((cell, cIdx) => (
-                                  <td key={cIdx} className="font-body text-[0.82rem] leading-[1.6] font-light" style={{ padding: "14px 16px", color: cIdx === 0 ? "#2C1810" : "#5A4A44", fontWeight: cIdx === 0 ? 500 : 300 }}>
+                                  <td key={cIdx} className="font-body text-[0.82rem] leading-[1.6] font-light" style={{ padding: "14px 16px", color: cIdx === 0 ? "hsl(var(--foreground))" : "hsl(var(--muted-foreground))", fontWeight: cIdx === 0 ? 500 : 300 }}>
                                     {cell}
                                   </td>
                                 ))}

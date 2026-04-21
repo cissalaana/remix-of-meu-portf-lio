@@ -144,7 +144,7 @@ const HomePage = () => {
             >
               <span>Ver Projetos</span>
             </button>
-            <Link to="/contato" className="font-body text-[0.85rem] text-rose no-underline font-medium flex items-center gap-[6px]">
+            <Link to="/contato" className="font-body text-[0.85rem] text-primary no-underline font-medium flex items-center gap-[6px]">
               Fale comigo &nbsp;→
             </Link>
           </div>
@@ -165,7 +165,7 @@ const HomePage = () => {
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
           <div className="reveal" style={{ marginBottom: 64, display: "flex", alignItems: "flex-end", justifyContent: "space-between", flexWrap: "wrap", gap: 20 }}>
             <div>
-              <p className="font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[14px]">
+              <p className="font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-[14px]">
                 Portfólio selecionado
               </p>
               <h2 className="font-display font-semibold tracking-tight text-foreground" style={{ fontSize: "clamp(2rem,4vw,3.2rem)" }}>
@@ -192,14 +192,14 @@ const HomePage = () => {
         <div style={{ position: "absolute", bottom: "-100px", left: "-40px", width: 360, height: 360, borderRadius: "50%", pointerEvents: "none", filter: "blur(12px)", background: "radial-gradient(circle, hsl(var(--purple-400) / 0.14) 0%, transparent 70%)" }}/>
         <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 40 }}>
           <div style={{ maxWidth: 560 }}>
-            <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase text-rose mb-5">
+            <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-5">
               Sobre Mim
             </p>
             <h2 className="reveal reveal-d1 font-display font-semibold text-background leading-[1.2] mb-6" style={{ fontSize: "clamp(1.8rem,3vw,2.6rem)" }}>
               Design com propósito,{" "}
-              <em className="text-rose">impacto real</em>
+              <em className="text-primary">impacto real</em>
             </h2>
-            <p className="reveal reveal-d2 font-body text-[0.95rem] leading-[1.85] font-light mb-9" style={{ color: "rgba(250,245,240,0.6)" }}>
+            <p className="reveal reveal-d2 font-body text-[0.95rem] leading-[1.85] font-light mb-9" style={{ color: "hsl(var(--muted-foreground))" }}>
               Sou Product Designer com paixão por criar experiências que conectam pessoas a soluções significativas. Trabalho com dados como guia, empatia como bússola e criatividade como motor.
             </p>
             <div className="reveal reveal-d3">
@@ -219,11 +219,11 @@ const HomePage = () => {
               { n: "98%", l: "Clientes satisfeitos" },
             ].map(({ n, l }) => (
               <div key={l} style={{
-                padding: "24px 20px", background: "rgba(250,245,240,0.05)",
-                border: "1px solid rgba(250,245,240,0.1)", borderRadius: 10, textAlign: "center",
+                padding: "24px 20px", background: "hsl(var(--card))",
+                border: "1px solid hsl(var(--border))", borderRadius: 10, textAlign: "center",
               }}>
-                <p className="font-display text-[2.4rem] font-semibold text-background mb-[6px]">{n}</p>
-                <p className="font-body text-[0.72rem] font-normal tracking-wider" style={{ color: "rgba(250,245,240,0.45)" }}>{l}</p>
+                <p className="font-display text-[2.4rem] font-semibold text-foreground mb-[6px]">{n}</p>
+                <p className="font-body text-[0.72rem] font-normal tracking-wider" style={{ color: "hsl(var(--muted-foreground))" }}>{l}</p>
               </div>
             ))}
           </div>
@@ -233,12 +233,12 @@ const HomePage = () => {
       {/* CTA final */}
       <section style={{ padding: "120px 48px", textAlign: "center" }} className="section-pad">
         <div style={{ maxWidth: 600, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[18px]">
+          <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-[18px]">
             Vamos colaborar
           </p>
           <h2 className="reveal reveal-d1 font-display font-semibold text-foreground leading-[1.15] mb-9" style={{ fontSize: "clamp(2rem,5vw,3.4rem)" }}>
             Tem um projeto em mente?{" "}
-            <em className="text-rose">Me conta!</em>
+            <em className="text-primary">Me conta!</em>
           </h2>
           <div className="reveal reveal-d2">
             <button className="btn-fill font-body text-[0.85rem] font-semibold tracking-[0.08em] text-foreground" onClick={() => navigate("/contato")} style={{

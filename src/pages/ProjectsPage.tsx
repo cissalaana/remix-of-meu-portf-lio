@@ -31,11 +31,11 @@ const ProjectsPage = () => {
                 onClick={() => setFilter(cat)}
                 style={{
                   padding: "9px 22px",
-                  border: `1.5px solid ${filter === cat ? "#EBA5A5" : "rgba(44,24,16,0.15)"}`,
+                  border: `1.5px solid ${filter === cat ? "hsl(var(--primary))" : "hsl(var(--border))"}`,
                   borderRadius: 50, fontSize: "0.8rem",
                   fontWeight: 500,
-                  color: filter === cat ? "#2C1810" : "#9A8A84",
-                  background: filter === cat ? "#F5CEC7" : "transparent",
+                  color: filter === cat ? "hsl(var(--foreground))" : "hsl(var(--muted-foreground))",
+                  background: filter === cat ? "hsl(var(--primary) / 0.15)" : "transparent",
                   transition: "all 0.3s",
                 }}
               >
