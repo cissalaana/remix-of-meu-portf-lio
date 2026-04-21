@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ["'Cormorant Garamond'", "serif"],
-        body: ["'Plus Jakarta Sans'", "sans-serif"],
+        display: ["'Kodchasan'", "sans-serif"],
+        body: ["'Sora'", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
