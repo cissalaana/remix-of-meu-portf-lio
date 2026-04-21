@@ -55,14 +55,15 @@
   }
 
   .dark {
-    /* Dark — Indigo 800 base with lavender/purple accents */
+    /* Dark — Indigo deep base, lavender + purple accents, parsimonious yellow */
     --indigo-800: 242 53% 29%;
     --lavender-300: 249 99% 79%;
     --lavender-50: 277 100% 95%;
     --purple-400: 272 96% 76%;
     --accent-yellow: 45 95% 70%;
 
-    --cream: 242 40% 8%;
+    /* Aliases — all mapped to the new lavender/purple palette */
+    --cream: 242 45% 9%;
     --dark: 277 100% 96%;
     --rose: 272 96% 76%;
     --meadow: 249 70% 75%;
@@ -77,12 +78,12 @@
     --card-foreground: 277 100% 96%;
     --popover: 242 40% 13%;
     --popover-foreground: 277 100% 96%;
-    --primary: 249 99% 79%;             /* Lavender 300 leads in dark */
+    --primary: 249 99% 79%;
     --primary-foreground: 242 53% 14%;
     --secondary: 242 35% 18%;
     --secondary-foreground: 277 100% 96%;
     --muted: 242 30% 16%;
-    --muted-foreground: 249 30% 75%;
+    --muted-foreground: 249 30% 78%;
     --accent: 272 96% 76%;
     --accent-foreground: 242 53% 14%;
     --destructive: 0 70% 55%;
