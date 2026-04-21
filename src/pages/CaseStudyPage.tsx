@@ -104,12 +104,12 @@ const CaseStudyPage = () => {
       {/* Hero */}
       {(() => {
         const dark = isDarkColor(project.color);
-        const textPrimary = dark ? "#FAF5F0" : "rgba(44,24,16,1)";
-        const textSecondary = dark ? "rgba(250,245,240,0.6)" : "rgba(44,24,16,0.6)";
-        const textTertiary = dark ? "rgba(250,245,240,0.8)" : "rgba(44,24,16,0.8)";
-        const textSub = dark ? "rgba(250,245,240,0.7)" : "rgba(44,24,16,0.7)";
-        const pillBg = dark ? "rgba(255,255,255,0.12)" : "rgba(255,255,255,0.35)";
-        const pillLabel = dark ? "rgba(250,245,240,0.5)" : "rgba(44,24,16,0.5)";
+        const textPrimary = "hsl(var(--foreground))";
+        const textSecondary = "hsl(var(--muted-foreground))";
+        const textTertiary = "hsl(var(--foreground) / 0.85)";
+        const textSub = "hsl(var(--muted-foreground) / 0.9)";
+        const pillBg = "hsl(var(--card) / 0.6)";
+        const pillLabel = "hsl(var(--muted-foreground) / 0.7)";
 
         return (
           <section style={{ padding: "160px 48px 80px", background: project.color, position: "relative", overflow: "hidden" }}>
