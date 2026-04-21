@@ -6,86 +6,99 @@
 
 @layer base {
   :root {
-    /* Brand palette — lavender / cool white / deep ink */
-    --cream: 250 40% 98%;
-    --dark: 250 25% 12%;
-    --rose: 280 55% 78%;
-    --meadow: 220 35% 80%;
-    --sunset: 260 70% 82%;
-    --sprout: 245 30% 86%;
-    --frosted: 270 60% 92%;
-    --peach: 330 70% 86%;
+    /* Brand palette — Indigo 800 / Lavender 300 / Lavender 50 / Purple 400 */
+    --indigo-800: 242 53% 29%;     /* #312F63 */
+    --lavender-300: 249 99% 79%;   /* #A393FE */
+    --lavender-50: 277 100% 95%;   /* #F6E8FF */
+    --purple-400: 272 96% 76%;     /* #C485FB */
+    --accent-yellow: 45 95% 70%;   /* warm yellow accent — use sparingly */
 
-    --background: 250 40% 98%;
-    --foreground: 250 25% 12%;
+    /* Aliases kept for backwards compatibility (used widely across pages) */
+    --cream: 277 100% 97%;
+    --dark: 242 53% 14%;
+    --rose: 272 96% 70%;           /* purple replaces old rose */
+    --meadow: 249 60% 80%;
+    --sunset: 249 99% 79%;         /* lavender 300 */
+    --sprout: 277 60% 88%;
+    --frosted: 277 100% 95%;       /* lavender 50 */
+    --peach: 45 95% 78%;           /* soft yellow accent */
+
+    --background: 277 100% 98%;
+    --foreground: 242 53% 14%;
     --card: 0 0% 100%;
-    --card-foreground: 250 25% 12%;
+    --card-foreground: 242 53% 14%;
     --popover: 0 0% 100%;
-    --popover-foreground: 250 25% 12%;
-    --primary: 270 50% 70%;
-    --primary-foreground: 250 40% 98%;
-    --secondary: 250 30% 92%;
-    --secondary-foreground: 250 25% 12%;
-    --muted: 250 25% 94%;
-    --muted-foreground: 250 12% 45%;
-    --accent: 280 55% 78%;
-    --accent-foreground: 250 25% 12%;
+    --popover-foreground: 242 53% 14%;
+    --primary: 242 53% 29%;             /* Indigo 800 */
+    --primary-foreground: 277 100% 97%;
+    --secondary: 277 100% 95%;          /* Lavender 50 */
+    --secondary-foreground: 242 53% 14%;
+    --muted: 277 60% 94%;
+    --muted-foreground: 242 20% 40%;
+    --accent: 272 96% 76%;              /* Purple 400 */
+    --accent-foreground: 242 53% 14%;
     --destructive: 0 84% 60%;
-    --destructive-foreground: 250 40% 98%;
-    --border: 250 20% 90%;
-    --input: 250 20% 90%;
-    --ring: 270 50% 70%;
+    --destructive-foreground: 277 100% 97%;
+    --border: 249 40% 88%;
+    --input: 249 40% 88%;
+    --ring: 249 99% 79%;
     --radius: 0.75rem;
 
-    --sidebar-background: 250 40% 98%;
-    --sidebar-foreground: 250 25% 26%;
-    --sidebar-primary: 250 25% 12%;
-    --sidebar-primary-foreground: 250 40% 98%;
-    --sidebar-accent: 250 25% 94%;
-    --sidebar-accent-foreground: 250 25% 12%;
-    --sidebar-border: 250 20% 90%;
-    --sidebar-ring: 270 50% 70%;
+    --sidebar-background: 277 100% 98%;
+    --sidebar-foreground: 242 30% 26%;
+    --sidebar-primary: 242 53% 29%;
+    --sidebar-primary-foreground: 277 100% 97%;
+    --sidebar-accent: 277 100% 95%;
+    --sidebar-accent-foreground: 242 53% 14%;
+    --sidebar-border: 249 40% 88%;
+    --sidebar-ring: 249 99% 79%;
   }
 
   .dark {
-    /* Dark — deep indigo with lavender accents */
-    --cream: 250 25% 8%;
-    --dark: 250 20% 96%;
-    --rose: 280 60% 75%;
-    --meadow: 220 35% 65%;
-    --sunset: 260 70% 72%;
-    --sprout: 245 25% 35%;
-    --frosted: 270 35% 22%;
-    --peach: 330 60% 72%;
+    /* Dark — Indigo 800 base with lavender/purple accents */
+    --indigo-800: 242 53% 29%;
+    --lavender-300: 249 99% 79%;
+    --lavender-50: 277 100% 95%;
+    --purple-400: 272 96% 76%;
+    --accent-yellow: 45 95% 70%;
 
-    --background: 250 25% 8%;
-    --foreground: 250 20% 96%;
-    --card: 250 22% 11%;
-    --card-foreground: 250 20% 96%;
-    --popover: 250 22% 11%;
-    --popover-foreground: 250 20% 96%;
-    --primary: 270 60% 75%;
-    --primary-foreground: 250 25% 10%;
-    --secondary: 250 20% 16%;
-    --secondary-foreground: 250 20% 96%;
-    --muted: 250 18% 14%;
-    --muted-foreground: 250 12% 65%;
-    --accent: 280 60% 75%;
-    --accent-foreground: 250 25% 10%;
+    --cream: 242 40% 8%;
+    --dark: 277 100% 96%;
+    --rose: 272 96% 76%;
+    --meadow: 249 70% 75%;
+    --sunset: 249 99% 79%;
+    --sprout: 249 30% 30%;
+    --frosted: 242 40% 18%;
+    --peach: 45 90% 70%;
+
+    --background: 242 45% 9%;
+    --foreground: 277 100% 96%;
+    --card: 242 40% 13%;
+    --card-foreground: 277 100% 96%;
+    --popover: 242 40% 13%;
+    --popover-foreground: 277 100% 96%;
+    --primary: 249 99% 79%;             /* Lavender 300 leads in dark */
+    --primary-foreground: 242 53% 14%;
+    --secondary: 242 35% 18%;
+    --secondary-foreground: 277 100% 96%;
+    --muted: 242 30% 16%;
+    --muted-foreground: 249 30% 75%;
+    --accent: 272 96% 76%;
+    --accent-foreground: 242 53% 14%;
     --destructive: 0 70% 55%;
-    --destructive-foreground: 250 20% 96%;
-    --border: 250 18% 18%;
-    --input: 250 18% 18%;
-    --ring: 270 60% 75%;
+    --destructive-foreground: 277 100% 96%;
+    --border: 242 30% 22%;
+    --input: 242 30% 22%;
+    --ring: 249 99% 79%;
 
-    --sidebar-background: 250 25% 8%;
-    --sidebar-foreground: 250 20% 80%;
-    --sidebar-primary: 270 60% 75%;
-    --sidebar-primary-foreground: 250 25% 10%;
-    --sidebar-accent: 250 20% 16%;
-    --sidebar-accent-foreground: 250 20% 96%;
-    --sidebar-border: 250 18% 18%;
-    --sidebar-ring: 270 60% 75%;
+    --sidebar-background: 242 45% 9%;
+    --sidebar-foreground: 277 60% 85%;
+    --sidebar-primary: 249 99% 79%;
+    --sidebar-primary-foreground: 242 53% 14%;
+    --sidebar-accent: 242 35% 18%;
+    --sidebar-accent-foreground: 277 100% 96%;
+    --sidebar-border: 242 30% 22%;
+    --sidebar-ring: 249 99% 79%;
   }
 }
 

@@ -55,11 +55,10 @@ const ProjectsPage = () => {
             {filtered.map((p, i) => (
               <div
                 key={p.id}
-                className={`reveal reveal-d${(i % 4) + 1} project-card`}
+                className={`reveal reveal-d${(i % 4) + 1} project-card bg-card text-card-foreground border border-border`}
                 onClick={() => navigate(`/projetos/${p.id}`)}
                 style={{
-                  background: "#fff", borderRadius: 12, overflow: "hidden",
-                  border: "1px solid rgba(44,24,16,0.07)", cursor: "pointer",
+                  borderRadius: 12, overflow: "hidden", cursor: "pointer",
                 }}
               >
                 <div style={{
@@ -74,14 +73,14 @@ const ProjectsPage = () => {
                   }}/>
                   <div style={{
                     width: 80, height: 80, borderRadius: 10,
-                    border: "2px solid rgba(255,255,255,0.38)",
+                    border: "2px solid rgba(255,255,255,0.4)",
                     display: "flex", alignItems: "center", justifyContent: "center",
                     fontSize: "2.1rem", position: "relative", zIndex: 1,
                   }}>
                     {p.emoji}
                   </div>
                   <div className="card-overlay" style={{
-                    position: "absolute", inset: 0, background: "rgba(44,24,16,0.45)",
+                    position: "absolute", inset: 0, background: "hsl(var(--foreground) / 0.55)",
                     display: "flex", flexDirection: "column",
                     alignItems: "center", justifyContent: "center", gap: 8,
                   }}>
@@ -93,14 +92,14 @@ const ProjectsPage = () => {
 
                 <div style={{ padding: "28px 30px 26px" }}>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 }}>
-                    <span className="font-body text-[0.68rem] font-medium tracking-[0.1em] uppercase" style={{ color: "#C47878" }}>
+                    <span className="font-body text-[0.68rem] font-medium tracking-[0.1em] uppercase text-primary">
                       {p.category} · {p.year}
                     </span>
-                    <span className="font-body text-[0.72rem]" style={{ color: "#BCADA8" }}>
+                    <span className="font-body text-[0.72rem] text-muted-foreground">
                       {p.duration}
                     </span>
                   </div>
-                  <h3 className="font-display text-[1.55rem] font-semibold text-foreground mb-2">
+                  <h3 className="font-display text-[1.55rem] font-semibold text-card-foreground mb-2">
                     {p.title}
                   </h3>
                   <p className="font-body text-[0.875rem] text-muted-foreground leading-[1.65] font-light mb-5">
@@ -108,9 +107,9 @@ const ProjectsPage = () => {
                   </p>
                   <div style={{ display: "flex", gap: 7, flexWrap: "wrap" }}>
                     {p.tags.map((t) => (
-                      <span key={t} className="font-body font-medium" style={{
-                        padding: "5px 14px", border: "1px solid rgba(235,165,165,0.4)",
-                        borderRadius: 50, fontSize: "0.7rem", color: "#C47878",
+                      <span key={t} className="font-body font-medium text-primary border border-border" style={{
+                        padding: "5px 14px",
+                        borderRadius: 50, fontSize: "0.7rem",
                       }}>{t}</span>
                     ))}
                   </div>

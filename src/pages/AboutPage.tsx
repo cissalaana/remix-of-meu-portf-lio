@@ -52,8 +52,8 @@ const AboutPage = () => {
                 width: "100%", height: "100%", objectFit: "cover",
               }} />
             </div>
-            <div style={{ position: "absolute", bottom: -20, right: -20, width: 80, height: 80, borderRadius: 10, background: "#FFCA8C", zIndex: -1 }}/>
-            <div style={{ position: "absolute", top: -16, left: -16, width: 48, height: 48, borderRadius: "50%", background: "rgba(164,189,168,0.4)", zIndex: -1 }}/>
+            <div style={{ position: "absolute", bottom: -20, right: -20, width: 80, height: 80, borderRadius: 10, background: "hsl(var(--lavender-300))", zIndex: -1 }}/>
+            <div style={{ position: "absolute", top: -16, left: -16, width: 48, height: 48, borderRadius: "50%", background: "hsl(var(--purple-400) / 0.45)", zIndex: -1 }}/>
           </div>
 
           <div>
@@ -78,8 +78,8 @@ const AboutPage = () => {
               }}>
                 📄 &nbsp;Baixar Currículo
               </a>
-              <Link to="/contato" className="font-body text-[0.82rem] font-semibold text-rose no-underline inline-flex items-center gap-2" style={{
-                padding: "13px 28px", borderRadius: 50, border: "1.5px solid #EBA5A5", background: "transparent",
+              <Link to="/contato" className="font-body text-[0.82rem] font-semibold text-primary no-underline inline-flex items-center gap-2" style={{
+                padding: "13px 28px", borderRadius: 50, border: "1.5px solid hsl(var(--primary))", background: "transparent",
               }}>
                 💬 &nbsp;Fale comigo
               </Link>
@@ -89,19 +89,19 @@ const AboutPage = () => {
       </section>
 
       {/* Valores */}
-      <section className="section-pad" style={{ padding: "96px 48px", background: "#F7F0EA" }}>
+      <section className="section-pad bg-secondary" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[18px]">O que guia meu trabalho</p>
+          <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-[18px]">O que guia meu trabalho</p>
           <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-14" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
             Meus valores de design
           </h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(min(280px,100%),1fr))", gap: 20 }}>
             {values.map((v, i) => (
-              <div key={v.title} className={`reveal reveal-d${(i % 3) + 1} process-step`} style={{
-                padding: "32px 28px", borderRadius: 12, background: "#fff", border: "1px solid rgba(44,24,16,0.07)",
+              <div key={v.title} className={`reveal reveal-d${(i % 3) + 1} process-step bg-card text-card-foreground border border-border`} style={{
+                padding: "32px 28px", borderRadius: 12,
               }}>
                 <span style={{ fontSize: "1.6rem", display: "block", marginBottom: 16 }}>{v.icon}</span>
-                <h3 className="font-display text-[1.3rem] font-semibold text-foreground mb-[10px]">{v.title}</h3>
+                <h3 className="font-display text-[1.3rem] font-semibold text-card-foreground mb-[10px]">{v.title}</h3>
                 <p className="font-body text-[0.85rem] text-muted-foreground leading-[1.7] font-light">{v.desc}</p>
               </div>
             ))}
@@ -143,12 +143,12 @@ const AboutPage = () => {
           <div className="skills-grid" style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: 40 }}>
             {skills.map(({ cat, items }, i) => (
               <div key={cat} className={`reveal reveal-d${i + 1}`}>
-                <p className="font-body text-[0.68rem] font-semibold tracking-[0.18em] uppercase mb-[18px]" style={{ color: "#C47878" }}>{cat}</p>
+                <p className="font-body text-[0.68rem] font-semibold tracking-[0.18em] uppercase mb-[18px]" style={{ color: "hsl(var(--lavender-300))" }}>{cat}</p>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
                   {items.map((s) => (
                     <span key={s} className="skill-tag font-body text-[0.76rem] font-normal" style={{
-                      padding: "7px 14px", border: "1px solid rgba(250,245,240,0.15)",
-                      borderRadius: 50, color: "rgba(250,245,240,0.75)",
+                      padding: "7px 14px", border: "1px solid hsl(var(--lavender-50) / 0.2)",
+                      borderRadius: 50, color: "hsl(var(--lavender-50) / 0.85)",
                     }}>{s}</span>
                   ))}
                 </div>

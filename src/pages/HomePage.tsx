@@ -7,11 +7,10 @@ const HomeProjectCard = ({ project, delay }: { project: typeof PROJECTS[0]; dela
   const navigate = useNavigate();
   return (
     <div
-      className={`reveal reveal-d${delay} project-card`}
+      className={`reveal reveal-d${delay} project-card bg-card text-card-foreground border border-border`}
       onClick={() => navigate(`/projetos/${project.id}`)}
       style={{
-        background: "#fff", borderRadius: 12, overflow: "hidden",
-        border: "1px solid rgba(44,24,16,0.07)", cursor: "pointer",
+        borderRadius: 12, overflow: "hidden", cursor: "pointer",
       }}
     >
       <div style={{
@@ -21,12 +20,12 @@ const HomeProjectCard = ({ project, delay }: { project: typeof PROJECTS[0]; dela
       }}>
         <div className="card-img" style={{
           position: "absolute", inset: 0,
-          backgroundImage: `radial-gradient(circle at 20% 80%, rgba(255,255,255,0.15) 0%, transparent 50%),
-                           radial-gradient(circle at 80% 20%, rgba(255,255,255,0.1) 0%, transparent 50%)`,
+          backgroundImage: `radial-gradient(circle at 20% 80%, rgba(255,255,255,0.18) 0%, transparent 50%),
+                           radial-gradient(circle at 80% 20%, rgba(255,255,255,0.12) 0%, transparent 50%)`,
         }}/>
         <div style={{
           width: 72, height: 72, borderRadius: 8,
-          border: "2px solid rgba(255,255,255,0.35)",
+          border: "2px solid rgba(255,255,255,0.4)",
           display: "flex", alignItems: "center", justifyContent: "center",
           fontSize: "1.9rem", position: "relative", zIndex: 1,
         }}>
@@ -34,7 +33,7 @@ const HomeProjectCard = ({ project, delay }: { project: typeof PROJECTS[0]; dela
         </div>
         <div className="card-overlay" style={{
           position: "absolute", inset: 0,
-          background: "rgba(44,24,16,0.45)",
+          background: "hsl(var(--foreground) / 0.55)",
           display: "flex", alignItems: "center", justifyContent: "center",
         }}>
           <span className="font-body text-[0.78rem] font-semibold tracking-[0.12em] uppercase text-background">
@@ -44,11 +43,11 @@ const HomeProjectCard = ({ project, delay }: { project: typeof PROJECTS[0]; dela
       </div>
       <div style={{ padding: "26px 28px 24px" }}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 8 }}>
-          <span className="font-body text-[0.68rem] font-medium tracking-[0.12em] uppercase" style={{ color: "#C47878" }}>
+          <span className="font-body text-[0.68rem] font-medium tracking-[0.12em] uppercase text-primary">
             {project.category} · {project.year}
           </span>
         </div>
-        <h3 className="font-display text-[1.45rem] font-semibold tracking-tight text-foreground mb-2">
+        <h3 className="font-display text-[1.45rem] font-semibold tracking-tight text-card-foreground mb-2">
           {project.title}
         </h3>
         <p className="font-body text-[0.85rem] text-muted-foreground leading-[1.65] font-light mb-[18px]">
@@ -58,10 +57,9 @@ const HomeProjectCard = ({ project, delay }: { project: typeof PROJECTS[0]; dela
           {project.tags.map((t) => (
             <span key={t} style={{
               padding: "4px 13px",
-              border: "1px solid rgba(235,165,165,0.4)",
               borderRadius: 50, fontSize: "0.7rem",
-            }} className="font-body font-medium" >
-              <span style={{ color: "#C47878" }}>{t}</span>
+            }} className="font-body font-medium border border-border text-primary" >
+              {t}
             </span>
           ))}
         </div>
@@ -90,45 +88,42 @@ const HomePage = () => {
         display: "flex", flexDirection: "column", justifyContent: "center",
         position: "relative", overflow: "hidden",
       }}>
-        <div style={{ position: "absolute", top: "18%", right: "6%", width: 360, height: 360, borderRadius: "50%", pointerEvents: "none", background: "radial-gradient(circle, rgba(235,165,165,0.2) 0%, transparent 70%)" }}/>
-        <div style={{ position: "absolute", bottom: "22%", left: "3%", width: 240, height: 240, borderRadius: "50%", pointerEvents: "none", background: "radial-gradient(circle, rgba(164,189,168,0.16) 0%, transparent 70%)" }}/>
-        <span className="float-a" style={{ position: "absolute", top: "22%", right: "18%", color: "#FFCA8C", fontSize: 22, opacity: 0.8, pointerEvents: "none" }}>✦</span>
-        <span className="float-b" style={{ position: "absolute", top: "65%", right: "28%", color: "#EBA5A5", fontSize: 14, opacity: 0.6, pointerEvents: "none" }}>★</span>
-        <span className="float-a" style={{ position: "absolute", top: "45%", left: "6%", color: "#A4BDA8", fontSize: 9, opacity: 0.5, pointerEvents: "none" }}>●</span>
-        <span className="float-b" style={{ position: "absolute", top: "30%", left: "42%", color: "#FABB92", fontSize: 11, opacity: 0.4, pointerEvents: "none" }}>✦</span>
-        <span className="float-a" style={{ position: "absolute", top: "15%", left: "22%", color: "#EBA5A5", fontSize: 18, opacity: 0.55, pointerEvents: "none" }}>🐱</span>
-        <span className="float-b" style={{ position: "absolute", top: "72%", right: "12%", color: "#FFCA8C", fontSize: 16, opacity: 0.5, pointerEvents: "none" }}>😸</span>
-        <span className="float-a" style={{ position: "absolute", top: "55%", left: "35%", color: "#F5CEC7", fontSize: 12, opacity: 0.45, pointerEvents: "none" }}>🐾</span>
-        <span className="float-b" style={{ position: "absolute", top: "38%", right: "8%", color: "#C7C19D", fontSize: 14, opacity: 0.4, pointerEvents: "none" }}>😺</span>
-        <span className="float-a" style={{ position: "absolute", top: "80%", left: "15%", color: "#FABB92", fontSize: 10, opacity: 0.35, pointerEvents: "none" }}>🐱</span>
+        {/* ambient gradient blobs — lavender / purple, subtle yellow */}
+        <div style={{ position: "absolute", top: "18%", right: "6%", width: 420, height: 420, borderRadius: "50%", pointerEvents: "none", filter: "blur(8px)", background: "radial-gradient(circle, hsl(var(--lavender-300) / 0.35) 0%, transparent 70%)" }}/>
+        <div style={{ position: "absolute", bottom: "18%", left: "2%", width: 320, height: 320, borderRadius: "50%", pointerEvents: "none", filter: "blur(10px)", background: "radial-gradient(circle, hsl(var(--purple-400) / 0.28) 0%, transparent 70%)" }}/>
+        <div style={{ position: "absolute", top: "55%", left: "45%", width: 220, height: 220, borderRadius: "50%", pointerEvents: "none", filter: "blur(14px)", background: "radial-gradient(circle, hsl(var(--lavender-50) / 0.6) 0%, transparent 70%)" }}/>
+        <span className="float-a" style={{ position: "absolute", top: "22%", right: "18%", color: "hsl(var(--accent-yellow))", fontSize: 22, opacity: 0.75, pointerEvents: "none" }}>✦</span>
+        <span className="float-b" style={{ position: "absolute", top: "65%", right: "28%", color: "hsl(var(--purple-400))", fontSize: 14, opacity: 0.65, pointerEvents: "none" }}>★</span>
+        <span className="float-a" style={{ position: "absolute", top: "45%", left: "6%", color: "hsl(var(--lavender-300))", fontSize: 9, opacity: 0.6, pointerEvents: "none" }}>●</span>
+        <span className="float-b" style={{ position: "absolute", top: "30%", left: "42%", color: "hsl(var(--purple-400))", fontSize: 11, opacity: 0.45, pointerEvents: "none" }}>✦</span>
 
         <div style={{ maxWidth: 920, paddingTop: 88, position: "relative", zIndex: 1 }}>
           <div style={fade(0)}>
-            <p className="font-body text-[0.78rem] font-medium tracking-[0.18em] uppercase text-rose mb-7">
+            <p className="font-body text-[0.78rem] font-medium tracking-[0.18em] uppercase text-primary mb-7">
               ✦ &nbsp;Oii, tudo bem? Me chamo...
             </p>
           </div>
 
           <div style={fade(0.14)}>
-            <div className="hero-box" style={{
-              border: "1.5px solid rgba(44,24,16,0.1)", borderRadius: 12,
+            <div className="hero-box bg-card/60 border border-border" style={{
+              borderRadius: 16,
               padding: "44px 52px", position: "relative",
-              background: "rgba(255,255,255,0.45)", backdropFilter: "blur(6px)",
+              backdropFilter: "blur(8px)",
             }}>
               {[
-                { top: 14, left: 14, borderTop: "2px solid #EBA5A5", borderLeft: "2px solid #EBA5A5", borderTopLeftRadius: 4 },
-                { top: 14, right: 14, borderTop: "2px solid #FFCA8C", borderRight: "2px solid #FFCA8C", borderTopRightRadius: 4 },
-                { bottom: 14, left: 14, borderBottom: "2px solid #FFCA8C", borderLeft: "2px solid #FFCA8C", borderBottomLeftRadius: 4 },
-                { bottom: 14, right: 14, borderBottom: "2px solid #EBA5A5", borderRight: "2px solid #EBA5A5", borderBottomRightRadius: 4 },
+                { top: 14, left: 14, borderTop: "2px solid hsl(var(--lavender-300))", borderLeft: "2px solid hsl(var(--lavender-300))", borderTopLeftRadius: 4 },
+                { top: 14, right: 14, borderTop: "2px solid hsl(var(--purple-400))", borderRight: "2px solid hsl(var(--purple-400))", borderTopRightRadius: 4 },
+                { bottom: 14, left: 14, borderBottom: "2px solid hsl(var(--purple-400))", borderLeft: "2px solid hsl(var(--purple-400))", borderBottomLeftRadius: 4 },
+                { bottom: 14, right: 14, borderBottom: "2px solid hsl(var(--lavender-300))", borderRight: "2px solid hsl(var(--lavender-300))", borderBottomRightRadius: 4 },
               ].map((s, i) => <div key={i} style={{ position: "absolute", width: 22, height: 22, ...s } as React.CSSProperties}/>)}
 
               <h1 className="hero-headline font-display font-semibold leading-[1.16] tracking-tight text-foreground" style={{
                 fontSize: "clamp(2.2rem,4.2vw,4rem)", margin: 0,
               }}>
-                <em className="italic text-rose">Ana Letícia</em>
+                <em className="italic" style={{ color: "hsl(var(--primary))" }}>Ana Letícia</em>
                 {" "}e sou Product Designer e crio experiências mais humanas com{" "}
                 <span style={{
-                  background: "linear-gradient(118deg, #EBA5A5 0%, #FABB92 100%)",
+                  background: "linear-gradient(118deg, hsl(var(--lavender-300)) 0%, hsl(var(--purple-400)) 100%)",
                   WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
                 }}>
                   alto impacto social
@@ -158,10 +153,10 @@ const HomePage = () => {
         <div style={{
           position: "absolute", bottom: 44, left: "50%", transform: "translateX(-50%)",
           display: "flex", flexDirection: "column", alignItems: "center", gap: 8,
-          opacity: ready ? 0.45 : 0, transition: "opacity 1s ease 1s",
+          opacity: ready ? 0.55 : 0, transition: "opacity 1s ease 1s",
         }}>
-          <span className="text-[0.65rem] tracking-[0.18em] uppercase text-rose">scroll</span>
-          <div className="pulse-soft" style={{ width: 1, height: 44, background: "linear-gradient(to bottom, #EBA5A5, transparent)" }}/>
+          <span className="text-[0.65rem] tracking-[0.18em] uppercase text-primary">scroll</span>
+          <div className="pulse-soft" style={{ width: 1, height: 44, background: "linear-gradient(to bottom, hsl(var(--primary)), transparent)" }}/>
         </div>
       </section>
 
@@ -193,7 +188,8 @@ const HomePage = () => {
 
       {/* About mini */}
       <section className="section-pad bg-foreground relative overflow-hidden" style={{ padding: "100px 48px" }}>
-        <div style={{ position: "absolute", top: "-80px", right: "-60px", width: 420, height: 420, borderRadius: "50%", pointerEvents: "none", background: "radial-gradient(circle, rgba(235,165,165,0.1) 0%, transparent 70%)" }}/>
+        <div style={{ position: "absolute", top: "-80px", right: "-60px", width: 480, height: 480, borderRadius: "50%", pointerEvents: "none", filter: "blur(10px)", background: "radial-gradient(circle, hsl(var(--lavender-300) / 0.18) 0%, transparent 70%)" }}/>
+        <div style={{ position: "absolute", bottom: "-100px", left: "-40px", width: 360, height: 360, borderRadius: "50%", pointerEvents: "none", filter: "blur(12px)", background: "radial-gradient(circle, hsl(var(--purple-400) / 0.14) 0%, transparent 70%)" }}/>
         <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 40 }}>
           <div style={{ maxWidth: 560 }}>
             <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase text-rose mb-5">
@@ -207,9 +203,9 @@ const HomePage = () => {
               Sou Product Designer com paixão por criar experiências que conectam pessoas a soluções significativas. Trabalho com dados como guia, empatia como bússola e criatividade como motor.
             </p>
             <div className="reveal reveal-d3">
-              <button className="btn-fill-peach btn-fill font-body text-[0.82rem] font-semibold tracking-[0.07em]" onClick={() => navigate("/sobre")} style={{
-                border: "1.5px solid #FABB92", background: "transparent",
-                padding: "14px 32px", borderRadius: 50, color: "#FABB92",
+              <button className="btn-fill font-body text-[0.82rem] font-semibold tracking-[0.07em]" onClick={() => navigate("/sobre")} style={{
+                border: "1.5px solid hsl(var(--lavender-300))", background: "transparent",
+                padding: "14px 32px", borderRadius: 50, color: "hsl(var(--lavender-300))",
               }}>
                 <span>Saiba mais sobre mim</span>
               </button>

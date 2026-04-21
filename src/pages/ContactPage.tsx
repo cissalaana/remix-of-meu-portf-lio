@@ -63,24 +63,23 @@ const ContactPage = () => {
           <div className="about-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1.6fr", gap: 80, alignItems: "start" }}>
             {/* Left — info */}
             <div>
-              <p className="reveal font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-5">
+              <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-5">
                 Links & Redes
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: 14, marginBottom: 56 }}>
                 {contactLinks.map((c, i) => (
                   <a key={c.label} href={c.href} target="_blank" rel="noopener noreferrer"
-                    className={`reveal reveal-d${i + 1}`}
+                    className={`reveal reveal-d${i + 1} bg-card border border-border`}
                     style={{
                       display: "flex", alignItems: "center", gap: 14,
-                      padding: "18px 20px", background: "#fff",
-                      border: "1px solid rgba(44,24,16,0.07)", borderRadius: 10,
+                      padding: "18px 20px", borderRadius: 10,
                       textDecoration: "none",
                       transition: "border-color 0.3s, box-shadow 0.3s",
                     }}
                   >
                     <span style={{ fontSize: "1.2rem" }}>{c.icon}</span>
                     <div>
-                      <p className="font-body text-[0.7rem] font-semibold tracking-[0.1em] uppercase mb-[2px]" style={{ color: "#C47878" }}>{c.label}</p>
+                      <p className="font-body text-[0.7rem] font-semibold tracking-[0.1em] uppercase mb-[2px] text-primary">{c.label}</p>
                       <p className="font-body text-[0.85rem] text-muted-foreground font-light">{c.value}</p>
                     </div>
                   </a>
