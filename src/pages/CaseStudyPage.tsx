@@ -163,7 +163,7 @@ const CaseStudyPage = () => {
       <section className="section-pad bg-background" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 900, margin: "0 auto" }}>
           <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.labelColor }}>Overview</p>
-          <p className="reveal reveal-d1 font-body text-[1.15rem] leading-[1.85] font-light mb-16" style={{ color: "#5A4A44" }}>
+          <p className="reveal reveal-d1 font-body text-[1.15rem] leading-[1.85] font-light mb-16" style={{ color: "hsl(var(--muted-foreground))" }}>
             {project.overview}
           </p>
 
@@ -173,7 +173,7 @@ const CaseStudyPage = () => {
                 <div style={{ width: 36, height: 36, borderRadius: "50%", background: palette.primary, display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1rem" }}>🎯</div>
                 <p className="font-body text-[0.7rem] font-semibold tracking-[0.18em] uppercase" style={{ color: problemLabelColor }}>Problema</p>
               </div>
-              <p className="font-body text-[0.95rem] leading-[1.8] font-light" style={{ color: "#5A4A44" }}>
+              <p className="font-body text-[0.95rem] leading-[1.8] font-light" style={{ color: "hsl(var(--muted-foreground))" }}>
                 {project.problem}
               </p>
             </div>
@@ -183,7 +183,7 @@ const CaseStudyPage = () => {
                 <div style={{ width: 36, height: 36, borderRadius: "50%", background: palette.secondary, display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1rem" }}>💡</div>
                 <p className="font-body text-[0.7rem] font-semibold tracking-[0.18em] uppercase" style={{ color: solutionLabelColor }}>Solução</p>
               </div>
-              <p className="font-body text-[0.95rem] leading-[1.8] font-light" style={{ color: "#5A4A44" }}>
+              <p className="font-body text-[0.95rem] leading-[1.8] font-light" style={{ color: "hsl(var(--muted-foreground))" }}>
                 {project.solution}
               </p>
             </div>
@@ -223,7 +223,7 @@ const CaseStudyPage = () => {
                   <span style={{
                     padding: "8px 18px", borderRadius: 50,
                     background: "rgba(255,255,255,0.9)", backdropFilter: "blur(8px)",
-                    fontSize: "0.75rem", fontWeight: 600, color: "#2C1810",
+                    fontSize: "0.75rem", fontWeight: 600, color: "hsl(var(--foreground))",
                     letterSpacing: "0.04em",
                   }}>
                     ✦ Visão geral do projeto
@@ -240,10 +240,10 @@ const CaseStudyPage = () => {
             }}>
               <div style={{ textAlign: "center" }}>
                 <span style={{ fontSize: "2.5rem", display: "block", marginBottom: 12, opacity: 0.5 }}>📷</span>
-                <p className="font-body text-[0.82rem] font-medium" style={{ color: "#9A8A82" }}>
+                <p className="font-body text-[0.82rem] font-medium" style={{ color: "hsl(var(--muted-foreground))" }}>
                   Adicione uma imagem destaque
                 </p>
-                <p className="font-body text-[0.68rem] font-light mt-1" style={{ color: "#B8A8A0" }}>
+                <p className="font-body text-[0.68rem] font-light mt-1" style={{ color: "hsl(var(--muted-foreground) / 0.7)" }}>
                   featuredImage no projects.ts
                 </p>
               </div>
@@ -281,10 +281,10 @@ const CaseStudyPage = () => {
             }}>
               <div style={{ textAlign: "center" }}>
                 <span style={{ fontSize: "2rem", display: "block", marginBottom: 12, opacity: 0.5 }}>🗺️</span>
-                <p className="font-body text-[0.82rem] font-medium" style={{ color: "#9A8A82" }}>
+                <p className="font-body text-[0.82rem] font-medium" style={{ color: "hsl(var(--muted-foreground))" }}>
                   Adicione a imagem do processo
                 </p>
-                <p className="font-body text-[0.68rem] font-light mt-1" style={{ color: "#B8A8A0" }}>
+                <p className="font-body text-[0.68rem] font-light mt-1" style={{ color: "hsl(var(--muted-foreground) / 0.7)" }}>
                   processImage no projects.ts
                 </p>
               </div>
@@ -300,7 +300,7 @@ const CaseStudyPage = () => {
           className="section-pad"
           style={{
             padding: "96px 48px",
-            background: sprintIdx % 2 === 0 ? "#F7F0EA" : "hsl(var(--background))",
+            background: sprintIdx % 2 === 0 ? "hsl(var(--secondary) / 0.4)" : "hsl(var(--background))",
           }}
         >
           <div style={{ maxWidth: 900, margin: "0 auto" }}>
@@ -311,7 +311,7 @@ const CaseStudyPage = () => {
               {sprint.title}
             </h2>
             {sprint.subtitle && (
-              <p className="reveal reveal-d1 font-body text-[1.05rem] leading-[1.85] font-light mb-12" style={{ color: "#5A4A44" }}>
+              <p className="reveal reveal-d1 font-body text-[1.05rem] leading-[1.85] font-light mb-12" style={{ color: "hsl(var(--muted-foreground))" }}>
                 {sprint.subtitle}
               </p>
             )}
@@ -325,7 +325,7 @@ const CaseStudyPage = () => {
                         <h3 className="font-display text-[1.2rem] font-semibold text-foreground mb-3">{section.title}</h3>
                       )}
                       {section.text?.split("\n\n").map((paragraph, pIdx) => (
-                        <p key={pIdx} className="font-body text-[0.95rem] leading-[1.85] font-light mb-4 last:mb-0" style={{ color: "#5A4A44" }}>
+                        <p key={pIdx} className="font-body text-[0.95rem] leading-[1.85] font-light mb-4 last:mb-0" style={{ color: "hsl(var(--muted-foreground))" }}>
                           {paragraph}
                         </p>
                       ))}
@@ -349,7 +349,7 @@ const CaseStudyPage = () => {
                                 width: 8, height: 8, borderRadius: "50%", marginTop: 8, flexShrink: 0,
                                 background: palette.dotColor,
                               }} />
-                              <span className="font-body text-[0.92rem] leading-[1.75] font-light" style={{ color: "#5A4A44" }}>
+                              <span className="font-body text-[0.92rem] leading-[1.75] font-light" style={{ color: "hsl(var(--muted-foreground))" }}>
                                 {hasBoldPrefix ? (
                                   <><strong className="font-semibold text-foreground">{item.substring(0, colonIdx)}</strong>{item.substring(colonIdx)}</>
                                 ) : item}
@@ -375,7 +375,7 @@ const CaseStudyPage = () => {
                         loading="lazy"
                       />
                       {section.imageCaption && (
-                        <p className="font-body text-[0.78rem] font-light mt-3 text-center" style={{ color: "#9A8A82" }}>
+                        <p className="font-body text-[0.78rem] font-light mt-3 text-center" style={{ color: "hsl(var(--muted-foreground))" }}>
                           {section.imageCaption}
                         </p>
                       )}
@@ -402,7 +402,7 @@ const CaseStudyPage = () => {
                               loading="lazy"
                             />
                             {img.caption && (
-                              <p className="font-body text-[0.78rem] font-light mt-2 text-center" style={{ color: "#9A8A82" }}>
+                              <p className="font-body text-[0.78rem] font-light mt-2 text-center" style={{ color: "hsl(var(--muted-foreground))" }}>
                                 {img.caption}
                               </p>
                             )}
@@ -423,14 +423,14 @@ const CaseStudyPage = () => {
                         {section.cards?.map((card, cardIdx) => (
                           <div key={cardIdx} className={`reveal reveal-d${(cardIdx % 2) + 1}`} style={{
                             padding: "28px 24px", borderRadius: 12,
-                            background: sprintIdx % 2 === 0 ? "#fff" : "rgba(247,240,234,0.5)",
-                            border: "1px solid rgba(44,24,16,0.07)",
+                            background: sprintIdx % 2 === 0 ? "hsl(var(--card))" : "hsl(var(--secondary) / 0.5)",
+                            border: "1px solid hsl(var(--border))",
                           }}>
                             {card.icon && (
                               <span style={{ fontSize: "1.5rem", display: "block", marginBottom: 12 }}>{card.icon}</span>
                             )}
                             <h4 className="font-display text-[1rem] font-semibold text-foreground mb-2">{card.title}</h4>
-                            <p className="font-body text-[0.85rem] leading-[1.7] font-light" style={{ color: "#5A4A44" }}>{card.desc}</p>
+                            <p className="font-body text-[0.85rem] leading-[1.7] font-light" style={{ color: "hsl(var(--muted-foreground))" }}>{card.desc}</p>
                           </div>
                         ))}
                       </div>
@@ -444,12 +444,12 @@ const CaseStudyPage = () => {
                       {section.title && (
                         <h3 className="font-display text-[1.2rem] font-semibold text-foreground mb-5">{section.title}</h3>
                       )}
-                      <div style={{ overflowX: "auto", borderRadius: 12, border: "1px solid rgba(44,24,16,0.1)" }}>
+                      <div style={{ overflowX: "auto", borderRadius: 12, border: "1px solid hsl(var(--border))" }}>
                         <table style={{ width: "100%", borderCollapse: "collapse" }}>
                           <thead>
                             <tr style={{ background: palette.tableHeaderBg }}>
                               {section.tableHeaders?.map((header, hIdx) => (
-                                <th key={hIdx} className="font-body text-[0.8rem] font-semibold text-foreground" style={{ padding: "14px 16px", textAlign: "left", borderBottom: "1px solid rgba(44,24,16,0.1)" }}>
+                                <th key={hIdx} className="font-body text-[0.8rem] font-semibold text-foreground" style={{ padding: "14px 16px", textAlign: "left", borderBottom: "1px solid hsl(var(--border))" }}>
                                   {header}
                                 </th>
                               ))}
@@ -457,7 +457,7 @@ const CaseStudyPage = () => {
                           </thead>
                           <tbody>
                             {section.tableRows?.map((row, rIdx) => (
-                              <tr key={rIdx} style={{ borderBottom: rIdx < (section.tableRows?.length ?? 0) - 1 ? "1px solid rgba(44,24,16,0.07)" : "none" }}>
+                              <tr key={rIdx} style={{ borderBottom: rIdx < (section.tableRows?.length ?? 0) - 1 ? "1px solid hsl(var(--border))" : "none" }}>
                                 {row.map((cell, cIdx) => (
                                   <td key={cIdx} className="font-body text-[0.82rem] leading-[1.6] font-light" style={{ padding: "14px 16px", color: cIdx === 0 ? "#2C1810" : "#5A4A44", fontWeight: cIdx === 0 ? 500 : 300 }}>
                                     {cell}
@@ -479,7 +479,7 @@ const CaseStudyPage = () => {
                       paddingLeft: 28, paddingTop: 8, paddingBottom: 8,
                     }}>
                       {section.text?.split("\n\n").map((paragraph, pIdx) => (
-                        <p key={pIdx} className="font-display text-[1.15rem] font-light leading-[1.8] italic mb-4 last:mb-0" style={{ color: "#5A4A44" }}>
+                        <p key={pIdx} className="font-display text-[1.15rem] font-light leading-[1.8] italic mb-4 last:mb-0" style={{ color: "hsl(var(--muted-foreground))" }}>
                           {paragraph}
                         </p>
                       ))}
@@ -497,12 +497,12 @@ const CaseStudyPage = () => {
                         {section.metrics?.map((m, mIdx) => (
                           <div key={mIdx} style={{
                             padding: "28px 20px", textAlign: "center", borderRadius: 12,
-                            background: sprintIdx % 2 === 0 ? "#fff" : "rgba(247,240,234,0.5)",
-                            border: "1px solid rgba(44,24,16,0.07)",
+                            background: sprintIdx % 2 === 0 ? "hsl(var(--card))" : "hsl(var(--secondary) / 0.5)",
+                            border: "1px solid hsl(var(--border))",
                           }}>
                             <p className="font-display text-[2.2rem] font-semibold leading-none mb-2" style={{ color: palette.metricColor }}>{m.value}</p>
                             <p className="font-body text-[0.82rem] font-semibold text-foreground mb-1">{m.label}</p>
-                            <p className="font-body text-[0.7rem] font-light" style={{ color: "#9A8A82" }}>{m.sub}</p>
+                            <p className="font-body text-[0.7rem] font-light" style={{ color: "hsl(var(--muted-foreground))" }}>{m.sub}</p>
                           </div>
                         ))}
                       </div>
@@ -520,8 +520,8 @@ const CaseStudyPage = () => {
                         {section.personas?.map((persona, pIdx) => (
                           <div key={pIdx} style={{
                             padding: "28px 24px", borderRadius: 12,
-                            background: pIdx === 0 ? palette.personaAccentBg : (sprintIdx % 2 === 0 ? "#fff" : "rgba(247,240,234,0.5)"),
-                            border: pIdx === 0 ? `1.5px solid ${palette.personaAccentBorder}` : "1px solid rgba(44,24,16,0.07)",
+                            background: pIdx === 0 ? palette.personaAccentBg : (sprintIdx % 2 === 0 ? "hsl(var(--card))" : "hsl(var(--secondary) / 0.5)"),
+                            border: pIdx === 0 ? `1.5px solid ${palette.personaAccentBorder}` : "1px solid hsl(var(--border))",
                           }}>
                             <div style={{ display: "flex", gap: 20, alignItems: "flex-start" }}>
                               {persona.photo ? (
@@ -534,20 +534,20 @@ const CaseStudyPage = () => {
                               <div style={{ flex: 1 }}>
                                 <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 8, flexWrap: "wrap" }}>
                                   <h4 className="font-display text-[1.1rem] font-semibold text-foreground">{persona.name}</h4>
-                                  <span className="font-body text-[0.75rem] font-medium" style={{ color: "#9A8A82" }}>{persona.age}</span>
+                                  <span className="font-body text-[0.75rem] font-medium" style={{ color: "hsl(var(--muted-foreground))" }}>{persona.age}</span>
                                   <span style={{
                                     padding: "4px 14px", borderRadius: 50, fontSize: "0.72rem", fontWeight: 600,
                                     background: pIdx === 0 ? palette.personaTagBg : hexToRgba(palette.secondary, 0.15),
                                     color: pIdx === 0 ? problemLabelColor : solutionLabelColor,
                                   }}>{persona.role}</span>
                                 </div>
-                                <p className="font-body text-[0.9rem] leading-[1.75] font-light" style={{ color: "#5A4A44" }}>{persona.desc}</p>
+                                <p className="font-body text-[0.9rem] leading-[1.75] font-light" style={{ color: "hsl(var(--muted-foreground))" }}>{persona.desc}</p>
                               </div>
                             </div>
                             {persona.journeyImage && (
                               <div style={{ marginTop: 16, borderRadius: 12, overflow: "hidden", cursor: "zoom-in" }} onClick={() => setZoomedImage(persona.journeyImage!)}>
                                 <img src={persona.journeyImage} alt={`Jornada de ${persona.name}`} style={{ width: "100%", height: "auto", maxHeight: 300, objectFit: "contain", borderRadius: 12 }} loading="lazy" />
-                                <p className="font-body text-[0.75rem] font-light mt-2 text-center" style={{ color: "#9A8A82" }}>Jornada do Usuário — {persona.name}</p>
+                                <p className="font-body text-[0.75rem] font-light mt-2 text-center" style={{ color: "hsl(var(--muted-foreground))" }}>Jornada do Usuário — {persona.name}</p>
                               </div>
                             )}
                           </div>
@@ -574,11 +574,11 @@ const CaseStudyPage = () => {
                 {project.stakeholders.map((s, i) => (
                   <div key={s} className={`reveal reveal-d${i + 1}`} style={{
                     display: "flex", alignItems: "center", gap: 14,
-                    padding: "16px 20px", background: "#fff",
-                    border: "1px solid rgba(44,24,16,0.07)", borderRadius: 8,
+                    padding: "16px 20px", background: "hsl(var(--card))",
+                    border: "1px solid hsl(var(--border))", borderRadius: 8,
                   }}>
                     <div style={{ width: 8, height: 8, borderRadius: "50%", background: palette.stakeholderDot, flexShrink: 0 }}/>
-                    <span className="font-body text-[0.88rem] font-normal" style={{ color: "#5A4A44" }}>{s}</span>
+                    <span className="font-body text-[0.88rem] font-normal" style={{ color: "hsl(var(--muted-foreground))" }}>{s}</span>
                   </div>
                 ))}
               </div>
@@ -610,7 +610,7 @@ const CaseStudyPage = () => {
       </section>
 
       {/* Galeria */}
-      <section className="section-pad" style={{ padding: "96px 48px", background: "#F7F0EA" }}>
+      <section className="section-pad" style={{ padding: "96px 48px", background: "hsl(var(--secondary) / 0.4)" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
           <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.labelColor }}>Galeria</p>
           <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-12" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
@@ -623,7 +623,7 @@ const CaseStudyPage = () => {
                 <div key={i} className="gallery-item reveal" style={{
                   height: i === 0 ? 320 : i === 3 ? 320 : 200,
                   gridColumn: i === 0 ? "span 2" : i === 3 ? "span 2" : "span 1",
-                  background: isImage ? "#E8DDD5" : item,
+                  background: isImage ? "hsl(var(--muted))" : item,
                   display: "flex", alignItems: "center", justifyContent: "center",
                   position: "relative", overflow: "hidden", borderRadius: 12,
                   cursor: isImage ? "zoom-in" : "default",
@@ -679,7 +679,7 @@ const CaseStudyPage = () => {
               {project.designPrinciples.map((p, i) => (
                 <div key={i} className={`reveal reveal-d${(i % 3) + 1}`} style={{
                   padding: "28px 28px", borderRadius: 12,
-                  background: "#fff", border: "1px solid rgba(44,24,16,0.07)",
+                  background: "hsl(var(--card))", border: "1px solid hsl(var(--border))",
                   display: "flex", gap: 20, alignItems: "flex-start",
                 }}>
                   <div style={{
@@ -690,7 +690,7 @@ const CaseStudyPage = () => {
                   </div>
                   <div>
                     <h4 className="font-display text-[1.05rem] font-semibold text-foreground mb-1">{p.title}</h4>
-                    <p className="font-body text-[0.88rem] leading-[1.7] font-light" style={{ color: "#5A4A44" }}>{p.desc}</p>
+                    <p className="font-body text-[0.88rem] leading-[1.7] font-light" style={{ color: "hsl(var(--muted-foreground))" }}>{p.desc}</p>
                   </div>
                 </div>
               ))}
@@ -701,7 +701,7 @@ const CaseStudyPage = () => {
 
       {/* Aprendizados */}
       {project.learnings && project.learnings.length > 0 && (
-        <section className="section-pad" style={{ padding: "96px 48px", background: "#F7F0EA" }}>
+        <section className="section-pad" style={{ padding: "96px 48px", background: "hsl(var(--secondary) / 0.4)" }}>
           <div style={{ maxWidth: 900, margin: "0 auto" }}>
             <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.secondary }}>Reflexões</p>
             <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-10" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
@@ -716,7 +716,7 @@ const CaseStudyPage = () => {
                     width: 10, height: 10, borderRadius: "50%", marginTop: 8, flexShrink: 0,
                     background: i % 2 === 0 ? palette.learningDot1 : palette.learningDot2,
                   }} />
-                  <p className="font-body text-[1rem] leading-[1.8] font-light" style={{ color: "#5A4A44" }}>{l}</p>
+                  <p className="font-body text-[1rem] leading-[1.8] font-light" style={{ color: "hsl(var(--muted-foreground))" }}>{l}</p>
                 </div>
               ))}
             </div>
@@ -729,19 +729,19 @@ const CaseStudyPage = () => {
         <div style={{ position: "absolute", inset: 0, background: nextProject.color, opacity: 0.08, pointerEvents: "none" }}/>
         <div style={{ maxWidth: 900, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 28, position: "relative", zIndex: 1 }}>
           <div>
-            <p className="font-body text-[0.7rem] font-medium tracking-[0.18em] uppercase mb-[14px]" style={{ color: "rgba(250,245,240,0.4)" }}>
+            <p className="font-body text-[0.7rem] font-medium tracking-[0.18em] uppercase mb-[14px]" style={{ color: "hsl(var(--background) / 0.6)" }}>
               Próximo Projeto
             </p>
             <h3 className="font-display font-semibold text-background" style={{ fontSize: "clamp(1.8rem,3vw,2.4rem)" }}>
               {nextProject.title}
             </h3>
-            <p className="font-body text-[0.88rem] font-light mt-2" style={{ color: "rgba(250,245,240,0.5)" }}>
+            <p className="font-body text-[0.88rem] font-light mt-2" style={{ color: "hsl(var(--background) / 0.7)" }}>
               {nextProject.subtitle}
             </p>
           </div>
           <button className="btn-fill font-body text-[0.82rem] font-semibold tracking-[0.07em]" onClick={() => navigate(`/projetos/${nextProject.id}`)} style={{
-            border: "1.5px solid #FAF5F0", background: "transparent",
-            padding: "16px 36px", borderRadius: 50, color: "#FAF5F0",
+            border: "1.5px solid hsl(var(--background))", background: "transparent",
+            padding: "16px 36px", borderRadius: 50, color: "hsl(var(--background))",
           }}>
             <span>Ver projeto →</span>
           </button>
