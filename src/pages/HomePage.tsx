@@ -199,7 +199,7 @@ const HomePage = () => {
               Design com propósito,{" "}
               <em className="text-rose">impacto real</em>
             </h2>
-            <p className="reveal reveal-d2 font-body text-[0.95rem] leading-[1.85] font-light mb-9" style={{ color: "rgba(250,245,240,0.6)" }}>
+            <p className="reveal reveal-d2 font-body text-[0.95rem] leading-[1.85] font-light mb-9" style={{ color: "hsl(var(--muted-foreground))" }}>
               Sou Product Designer com paixão por criar experiências que conectam pessoas a soluções significativas. Trabalho com dados como guia, empatia como bússola e criatividade como motor.
             </p>
             <div className="reveal reveal-d3">
@@ -219,11 +219,11 @@ const HomePage = () => {
               { n: "98%", l: "Clientes satisfeitos" },
             ].map(({ n, l }) => (
               <div key={l} style={{
-                padding: "24px 20px", background: "rgba(250,245,240,0.05)",
-                border: "1px solid rgba(250,245,240,0.1)", borderRadius: 10, textAlign: "center",
+                padding: "24px 20px", background: "hsl(var(--card))",
+                border: "1px solid hsl(var(--border))", borderRadius: 10, textAlign: "center",
               }}>
-                <p className="font-display text-[2.4rem] font-semibold text-background mb-[6px]">{n}</p>
-                <p className="font-body text-[0.72rem] font-normal tracking-wider" style={{ color: "rgba(250,245,240,0.45)" }}>{l}</p>
+                <p className="font-display text-[2.4rem] font-semibold text-foreground mb-[6px]">{n}</p>
+                <p className="font-body text-[0.72rem] font-normal tracking-wider" style={{ color: "hsl(var(--muted-foreground))" }}>{l}</p>
               </div>
             ))}
           </div>

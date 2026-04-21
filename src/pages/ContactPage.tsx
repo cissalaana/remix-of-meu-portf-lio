@@ -116,10 +116,10 @@ const ContactPage = () => {
                     {["projeto", "colaboração", "oportunidade", "outro"].map((t) => (
                       <button key={t} onClick={() => setForm((f) => ({ ...f, type: t }))} style={{
                         padding: "8px 18px", borderRadius: 50,
-                        border: `1.5px solid ${form.type === t ? "#EBA5A5" : "rgba(44,24,16,0.12)"}`,
-                        background: form.type === t ? "#F5CEC7" : "transparent",
+                        border: `1.5px solid ${form.type === t ? "hsl(var(--primary))" : "hsl(var(--border))"}`,
+                        background: form.type === t ? "hsl(var(--primary) / 0.15)" : "transparent",
                         fontSize: "0.78rem", fontWeight: 500,
-                        color: form.type === t ? "#2C1810" : "#9A8A84",
+                        color: form.type === t ? "hsl(var(--foreground))" : "hsl(var(--muted-foreground))",
                         transition: "all 0.25s", textTransform: "capitalize",
                       }}>
                         {t}
