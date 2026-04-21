@@ -96,8 +96,8 @@ const CaseStudyPage = () => {
   const currentIdx = PROJECTS.findIndex((p) => p.id === id);
   const nextProject = PROJECTS[(currentIdx + 1) % PROJECTS.length];
   const palette = getThemePalette(project.brandColors, project.color);
-  const problemLabelColor = darkenForText(palette.primary);
-  const solutionLabelColor = darkenForText(palette.secondary);
+  const problemLabelColor = "hsl(var(--muted-foreground))";
+  const solutionLabelColor = "hsl(var(--muted-foreground))";
 
   return (
     <div className="page-enter">
@@ -222,7 +222,7 @@ const CaseStudyPage = () => {
                 }}>
                   <span style={{
                     padding: "8px 18px", borderRadius: 50,
-                    background: "rgba(255,255,255,0.9)", backdropFilter: "blur(8px)",
+                    background: "hsl(var(--card) / 0.9)", backdropFilter: "blur(8px)",
                     fontSize: "0.75rem", fontWeight: 600, color: "hsl(var(--foreground))",
                     letterSpacing: "0.04em",
                   }}>
@@ -459,7 +459,7 @@ const CaseStudyPage = () => {
                             {section.tableRows?.map((row, rIdx) => (
                               <tr key={rIdx} style={{ borderBottom: rIdx < (section.tableRows?.length ?? 0) - 1 ? "1px solid hsl(var(--border))" : "none" }}>
                                 {row.map((cell, cIdx) => (
-                                  <td key={cIdx} className="font-body text-[0.82rem] leading-[1.6] font-light" style={{ padding: "14px 16px", color: cIdx === 0 ? "#2C1810" : "#5A4A44", fontWeight: cIdx === 0 ? 500 : 300 }}>
+                                  <td key={cIdx} className="font-body text-[0.82rem] leading-[1.6] font-light" style={{ padding: "14px 16px", color: cIdx === 0 ? "hsl(var(--foreground))" : "hsl(var(--muted-foreground))", fontWeight: cIdx === 0 ? 500 : 300 }}>
                                     {cell}
                                   </td>
                                 ))}
