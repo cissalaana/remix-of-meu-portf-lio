@@ -88,13 +88,13 @@ const ContactPage = () => {
 
               <div className="reveal" style={{
                 padding: "24px 24px",
-                background: "rgba(164,189,168,0.1)",
-                border: "1.5px solid rgba(164,189,168,0.3)",
+                background: "hsl(var(--secondary) / 0.5)",
+                border: "1.5px solid hsl(var(--border))",
                 borderRadius: 10,
               }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
-                  <div style={{ width: 8, height: 8, borderRadius: "50%", background: "#A4BDA8", boxShadow: "0 0 0 3px rgba(164,189,168,0.3)" }}/>
-                  <p className="font-body text-[0.72rem] font-semibold tracking-[0.1em] uppercase" style={{ color: "#6A9470" }}>
+                  <div style={{ width: 8, height: 8, borderRadius: "50%", background: "hsl(var(--primary))", boxShadow: "0 0 0 3px hsl(var(--primary) / 0.3)" }}/>
+                  <p className="font-body text-[0.72rem] font-semibold tracking-[0.1em] uppercase" style={{ color: "hsl(var(--primary))" }}>
                     Disponível para projetos
                   </p>
                 </div>
@@ -108,7 +108,7 @@ const ContactPage = () => {
             <div className="reveal reveal-d1">
               {!sent ? (
                 <div>
-                  <p className="font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-6">
+                  <p className="font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-6">
                     Enviar mensagem
                   </p>
 
@@ -156,11 +156,11 @@ const ContactPage = () => {
               ) : (
                 <div style={{
                   padding: "64px 48px", textAlign: "center",
-                  border: "1.5px solid rgba(235,165,165,0.3)",
-                  borderRadius: 16, background: "rgba(245,206,199,0.1)",
+                  border: "1.5px solid hsl(var(--border))",
+                  borderRadius: 16, background: "hsl(var(--card))",
                 }}>
-                  <span style={{ fontSize: "3rem", display: "block", marginBottom: 24 }}>🌸</span>
-                  <h3 className="font-display text-[2rem] font-semibold text-rose mb-4">
+                  <span style={{ fontSize: "3rem", display: "block", marginBottom: 24 }}>✨</span>
+                  <h3 className="font-display text-[2rem] font-semibold text-foreground mb-4">
                     Mensagem enviada!
                   </h3>
                   <p className="font-body text-[0.95rem] text-muted-foreground leading-[1.7] font-light mb-8">
