@@ -41,9 +41,9 @@ const CustomCursor = () => {
   }, []);
 
   const cfg = {
-    default: { ring: 34, dot: 6, ringBg: "transparent", ringBorder: "rgba(235,165,165,0.8)" },
-    link: { ring: 50, dot: 4, ringBg: "rgba(245,206,199,0.18)", ringBorder: "#EBA5A5" },
-    btn: { ring: 56, dot: 0, ringBg: "rgba(250,187,146,0.18)", ringBorder: "#FABB92" },
+    default: { ring: 34, dot: 6, ringBg: "transparent", ringBorder: "hsl(var(--lavender-300) / 0.8)" },
+    link: { ring: 50, dot: 4, ringBg: "hsl(var(--lavender-300) / 0.18)", ringBorder: "hsl(var(--lavender-300))" },
+    btn: { ring: 56, dot: 0, ringBg: "hsl(var(--purple-400) / 0.18)", ringBorder: "hsl(var(--purple-400))" },
   }[state];
 
   return (
@@ -61,7 +61,7 @@ const CustomCursor = () => {
         position: "fixed", pointerEvents: "none", zIndex: 10000, borderRadius: "50%",
         width: cfg.dot, height: cfg.dot,
         marginLeft: -cfg.dot / 2, marginTop: -cfg.dot / 2,
-        background: "#EBA5A5",
+        background: "hsl(var(--lavender-300))",
         transition: "width .3s,height .3s,margin .3s",
       }} />
     </>
