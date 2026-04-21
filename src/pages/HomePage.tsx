@@ -165,7 +165,7 @@ const HomePage = () => {
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
           <div className="reveal" style={{ marginBottom: 64, display: "flex", alignItems: "flex-end", justifyContent: "space-between", flexWrap: "wrap", gap: 20 }}>
             <div>
-              <p className="font-body text-[0.72rem] font-medium text-rose tracking-[0.2em] uppercase mb-[14px]">
+              <p className="font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-[14px]">
                 Portfólio selecionado
               </p>
               <h2 className="font-display font-semibold tracking-tight text-foreground" style={{ fontSize: "clamp(2rem,4vw,3.2rem)" }}>
