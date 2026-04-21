@@ -1,10 +1,12 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
+import { useTheme } from "@/hooks/useTheme";
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
+  const { theme, toggleTheme } = useTheme();
 
   useEffect(() => {
     const fn = () => setScrolled(window.scrollY > 40);
@@ -36,9 +38,9 @@ const Navbar = () => {
       <nav className="nav-pad" style={{
         position: "fixed", top: 0, left: 0, right: 0, zIndex: 1000,
         padding: scrolled ? "14px 48px" : "28px 48px",
-        background: scrolled || menuOpen ? "rgba(250,245,240,0.95)" : "transparent",
+        background: scrolled || menuOpen ? "hsl(var(--background) / 0.85)" : "transparent",
         backdropFilter: scrolled || menuOpen ? "blur(14px)" : "none",
-        borderBottom: scrolled ? "1px solid rgba(235,165,165,0.15)" : "1px solid transparent",
+        borderBottom: scrolled ? "1px solid hsl(var(--border))" : "1px solid transparent",
         display: "flex", alignItems: "center", justifyContent: "space-between",
         transition: "all 0.4s cubic-bezier(0.16,1,0.3,1)",
       }}>
@@ -65,6 +67,24 @@ const Navbar = () => {
               <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
             </svg>
           </a>
+          <button
+            type="button"
+            onClick={toggleTheme}
+            aria-label={theme === "dark" ? "Ativar modo claro" : "Ativar modo escuro"}
+            className="flex items-center justify-center w-[34px] h-[34px] border border-foreground rounded-md text-foreground transition-all hover:bg-secondary"
+            style={{ borderWidth: "1.5px" }}
+          >
+            {theme === "dark" ? (
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+              </svg>
+            ) : (
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+            )}
+          </button>
         </div>
 
         {/* Mobile hamburger */}
@@ -124,6 +144,24 @@ const Navbar = () => {
             <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
           </svg>
         </a>
+        <button
+          type="button"
+          onClick={toggleTheme}
+          aria-label={theme === "dark" ? "Ativar modo claro" : "Ativar modo escuro"}
+          className="flex items-center justify-center w-[44px] h-[44px] border border-foreground rounded-md text-foreground"
+          style={{ borderWidth: "1.5px" }}
+        >
+          {theme === "dark" ? (
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          ) : (
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          )}
+        </button>
       </div>
     </>
   );
