@@ -197,7 +197,7 @@ export const PROJECTS: Project[] = [
             ["Guarded Bus Stop", "Dispositivo vestível com botão de pânico discreto", "Design discreto, fácil acionamento", "Voltado ao público geral, não específico para contexto universitário"],
             ["Invisawear", "Joia/acessório com botão de emergência integrado", "Estética discreta, envio de localização", "Dependência de smartphone por perto, custo elevado"],
           ]},
-          { type: "text", title: "Conclusões da Análise de Concorrentes", text: "Insira aqui o texto sobre as conclusões das análises de concorrentes." },
+          { type: "text", title: "Conclusões da Análise de Concorrentes", text: "Nenhuma solução analisada resolve o problema por completo. Os apps dependem inteiramente do celular na mão — justamente o que não acontece em uma situação de risco. Os dispositivos físicos resolvem o acionamento rápido, mas são caros, importados e desenhados para outro público.\n\nA oportunidade está na integração: um vestível acessível que funciona sozinho, somado a um app que aproveita as redes de apoio que as estudantes já usam (avisar alguém, compartilhar localização) em vez de propor um comportamento novo." },
           { type: "cards", title: "Referências do Projeto", cards: [
             { icon: "💻", title: "Desk Research", desc: "Pesquisas relatando o tema da segurança feminina no Brasil e no campus UFPE foram feitas para entender o contexto." },
             { icon: "💬", title: "Pesquisa via Google Forms", desc: "Realizamos uma pesquisa com usuárias da UFPE, sobre suas percepções e experiências com segurança no ambiente universitário." },
