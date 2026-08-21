@@ -393,7 +393,7 @@ export const PROJECTS: Project[] = [
             { value: "50%", label: "Apontam falta de conhecimento técnico", sub: "maior entrave no letramento digital" },
             { value: "40 mil", label: "Novas aberturas de microempresas em Recife (2025)", sub: "um terço do estado ainda busca apoio digital" },
           ]},
-          { type: "text", title: "Impacto no Mercado", text: "O impacto atinge as microempresas, categoria que Recife registrou 40 mil novas aberturas em 2025, das quais um terço de todas as empresas do estado ainda buscam esse apoio, e que sofrem com o baixo fluxo de rua e faturamentos que mal cobrem os gastos. Os principais problemas identificados foram a ineficiência na atração de clientes e a barreira no letramento digital, que resultam em estoque parado, perda de faturamento, perda de fluxo de caixa, presença digital baixa ou nula e baixo alcance para novos clientes." },
+          { type: "text", title: "Impacto no Mercado", text: "Recife abriu 40 mil microempresas em 2025 — e um terço das empresas do estado ainda busca apoio para existir no digital. É um mercado grande e mal atendido.\n\nDois problemas concentram o impacto: a ineficiência na atração de clientes e a barreira do letramento digital. Juntos, produzem estoque parado, queda de faturamento e presença digital baixa ou nula." },
         ],
       },
       {
