@@ -212,14 +212,14 @@ export const PROJECTS: Project[] = [
           { type: "text", title: "Mapa de Calor do Campus", text: "Com base nos dados coletados, construímos um mapa de calor do campus identificando as áreas de maior risco e menor percepção de segurança. O mapa revelou que as zonas de transição entre centros acadêmicos concentravam os maiores índices de insegurança, especialmente em horários noturnos." },
           { type: "image", image: "", imageCaption: "Mapa de calor do campus UFPE com áreas de risco identificadas" },
           { type: "personas", title: "Personas do Projeto", personas: [
-            { name: "Maria Cecília", age: "21 anos", role: "Persona Principal", desc: "Estudante de Psicologia no 5º período. Faz estágio no HC e caminha sozinha pelo campus, especialmente à noite. Não quer mudar sua rotina — quer se sentir segura enquanto vive a vida que já tem." },
-            { name: "Erandir", age: "47 anos", role: "Segurança do campus", desc: "Precisa ser notificado rapidamente em casos de emergência para responder com agilidade." },
-            { name: "Márcio", age: "36 anos", role: "Coordenador de curso", desc: "Responsável pela distribuição dos dispositivos e cadastro das estudantes no sistema." },
-            { name: "Luiz", age: "40 anos", role: "Técnico de câmeras", desc: "Acessa imagens de segurança para auxiliar na verificação de ocorrências." },
+            { name: "Maria Cecília", age: "21 anos", role: "Persona Principal", desc: "Estudante de Psicologia no 5º período. Estagia no HC e caminha sozinha pelo campus, principalmente à noite. Não quer mudar a rotina — quer se sentir segura na rotina que já tem.", photo: "/assets/Maria_Cecília_Persona.png", journeyImage: "/assets/Jornada_do_Usuário.png" },
+            { name: "Erandir", age: "47 anos", role: "Segurança do campus", desc: "Precisa ser notificado imediatamente em uma emergência para chegar ao local a tempo.", photo: "/assets/Erandir_Persona.png" },
+            { name: "Márcio", age: "36 anos", role: "Coordenador de curso", desc: "Responsável pela distribuição dos dispositivos e pelo cadastro das estudantes no sistema.", photo: "/assets/Márcio_Persona.png" },
+            { name: "Luiz", age: "40 anos", role: "Técnico de câmeras", desc: "Acessa as imagens de segurança para verificar e documentar ocorrências.", photo: "/assets/Luiz_Persona.png" },
           ]},
-          { type: "text", title: "Jornada do Usuário", text: "Mapeamos a jornada completa de Maria Cecília com momentos críticos de insegurança, identificando os pontos de dor e oportunidades de intervenção ao longo de seu deslocamento pelo campus.\n\nA jornada revelou que os momentos de maior vulnerabilidade ocorrem durante transições entre centros acadêmicos, especialmente em horários noturnos e em áreas com pouca iluminação." },
-          { type: "images", title: "Jornada e Mapeamento", images: [
-            { src: "/assets/MockupGuardiã1.png", caption: "Mapeamento de jornada da persona Maria Cecília" },
+          { type: "text", title: "Jornada do Usuário", text: "Mapeamos a jornada de Maria Cecília em um dia comum no campus, do trajeto de ida ao retorno para casa.\n\nOs picos de vulnerabilidade se concentram nas transições entre centros acadêmicos, em horários noturnos e em trechos mal iluminados — exatamente onde ela está caminhando e sem o celular nas mãos. Foi essa leitura que definiu o requisito central do projeto: o acionamento não pode depender da tela." },
+          { type: "images", title: "Jornada do Usuário — Maria Cecília", images: [
+            { src: "/assets/Jornada_do_Usuário.png", caption: "Mapa da jornada da persona Maria Cecília com pontos de dor e oportunidades" },
           ]},
           { type: "bullets", title: "Princípios de Design Ubíquo (UUI)", items: [
             "Desatenção — o dispositivo funciona independente, sem precisar desbloquear o celular",
