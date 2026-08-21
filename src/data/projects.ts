@@ -110,9 +110,10 @@ export const PROJECTS: Project[] = [
     ],
     stakeholders: ["Estudantes do campus (74 respondentes)", "Seguranças do campus", "Coordenadores de curso", "Técnicos de câmeras da UFPE", "Equipe de projeto (5 integrantes)"],
     methodologies: ["Design Thinking", "Pesquisa Quantitativa e Qualitativa", "Personas e Jornada do Usuário", "Crazy 8s", "Design de Interfaces Ubíquas (UUI)", "Prototipagem em Alta Fidelidade"],
-    featuredImage: "/assets/MockupGuardiã3.png",
-    gallery: ["/assets/MockupGuardiã.png", "/assets/MockupGuardiã1.png"],
-    research: "Antes de propor qualquer solução, realizamos uma pesquisa para entender a experiência real de segurança das mulheres no campus. Aplicamos um questionário online com 74 respostas de estudantes de diferentes cursos, investigando perfil, frequência no campus, meios de locomoção, percepção de segurança e satisfação com medidas existentes. Os dados revelaram que o problema não está apenas nos edifícios, mas nos deslocamentos entre eles — 50% das situações de vulnerabilidade acontecem fora dos centros acadêmicos.",
+    featuredImage: "/assets/Mockup_Guardiã.png",
+    processImage: "/assets/Processo.png",
+    gallery: ["/assets/MockupGuardiã3.png", "/assets/MockupGuardiã.png"],
+    research: "Aplicamos um questionário online com 74 estudantes para entender a experiência real de segurança no campus: perfil, deslocamentos, percepção de segurança e satisfação com as medidas existentes. O dado que mudou o rumo do projeto: o problema não está nos edifícios, mas nos trajetos entre eles — 50% das situações de vulnerabilidade acontecem fora dos centros acadêmicos.",
     researchInsights: [
       { title: "Locomoção a pé", detail: "97,3% das estudantes se locomovem a pé dentro do campus — qualquer solução precisa funcionar para quem está caminhando." },
       { title: "Insegurança generalizada", detail: "85,1% das respondentes não se sentem seguras com as medidas atuais, mesmo sem ter presenciado ocorrências diretamente." },
