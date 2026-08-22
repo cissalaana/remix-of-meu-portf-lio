@@ -610,54 +610,56 @@ const CaseStudyPage = () => {
       </section>
 
       {/* Galeria */}
-      <section className="section-pad" style={{ padding: "96px 48px", background: "hsl(var(--secondary) / 0.4)" }}>
-        <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.labelColor }}>Galeria</p>
-          <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-12" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
-            Telas & Mockups
-          </h2>
-          <div className="gallery-grid" style={{
-            display: "grid",
-            gridTemplateColumns: project.gallery.length === 2 ? "repeat(2, 1fr)" : "repeat(3, 1fr)",
-            gap: 20,
-          }}>
-            {project.gallery.map((item, i) => {
-              const isImage = /\.(png|jpe?g|webp|svg|gif)$/i.test(item) || item.startsWith("http") || item.startsWith("/");
-              return (
-                <div key={i} className="gallery-item reveal" style={{
-                  height: project.gallery.length === 2 ? 380 : (i === 0 ? 320 : i === 3 ? 320 : 200),
-                  gridColumn: project.gallery.length === 2 ? "span 1" : (i === 0 ? "span 2" : i === 3 ? "span 2" : "span 1"),
-                  background: isImage ? "hsl(var(--card))" : item,
-                  display: "flex", alignItems: "center", justifyContent: "center",
-                  position: "relative", overflow: "hidden", borderRadius: 12,
-                  border: "1px solid hsl(var(--border))",
-                  cursor: isImage ? "zoom-in" : "default",
-                }} onClick={() => isImage && setZoomedImage(item)}>
-                  {isImage ? (
-                    <img
-                      src={item}
-                      alt={`Mockup ${i + 1}`}
-                      style={{ width: "100%", height: "100%", objectFit: "cover" }}
-                      loading="lazy"
-                    />
-                  ) : (
-                    <>
-                      <div style={{ width: "100%", height: "100%", position: "absolute", backgroundImage: `radial-gradient(circle at 30% 70%, rgba(255,255,255,0.2) 0%, transparent 50%)` }}/>
-                      <div className="font-body text-[0.72rem] font-medium tracking-[0.08em] uppercase" style={{
-                        border: "1.5px dashed rgba(255,255,255,0.4)", borderRadius: 8,
-                        padding: "16px 24px", color: "rgba(255,255,255,0.7)",
-                        zIndex: 1, position: "relative",
-                      }}>
-                        Mockup {i + 1}
-                      </div>
-                    </>
-                  )}
-                </div>
-              );
-            })}
+      {project.gallery && project.gallery.length > 0 && (
+        <section className="section-pad" style={{ padding: "96px 48px", background: "hsl(var(--secondary) / 0.4)" }}>
+          <div style={{ maxWidth: 1000, margin: "0 auto" }}>
+            <p className="reveal font-body text-[0.72rem] font-medium tracking-[0.2em] uppercase mb-[18px]" style={{ color: palette.labelColor }}>Galeria</p>
+            <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-12" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
+              Telas & Mockups
+            </h2>
+            <div className="gallery-grid" style={{
+              display: "grid",
+              gridTemplateColumns: project.gallery.length === 2 ? "repeat(2, 1fr)" : "repeat(3, 1fr)",
+              gap: 20,
+            }}>
+              {project.gallery.map((item, i) => {
+                const isImage = /\.(png|jpe?g|webp|svg|gif)$/i.test(item) || item.startsWith("http") || item.startsWith("/");
+                return (
+                  <div key={i} className="gallery-item reveal" style={{
+                    height: project.gallery.length === 2 ? 380 : (i === 0 ? 320 : i === 3 ? 320 : 200),
+                    gridColumn: project.gallery.length === 2 ? "span 1" : (i === 0 ? "span 2" : i === 3 ? "span 2" : "span 1"),
+                    background: isImage ? "hsl(var(--card))" : item,
+                    display: "flex", alignItems: "center", justifyContent: "center",
+                    position: "relative", overflow: "hidden", borderRadius: 12,
+                    border: "1px solid hsl(var(--border))",
+                    cursor: isImage ? "zoom-in" : "default",
+                  }} onClick={() => isImage && setZoomedImage(item)}>
+                    {isImage ? (
+                      <img
+                        src={item}
+                        alt={`Mockup ${i + 1}`}
+                        style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                        loading="lazy"
+                      />
+                    ) : (
+                      <>
+                        <div style={{ width: "100%", height: "100%", position: "absolute", backgroundImage: `radial-gradient(circle at 30% 70%, rgba(255,255,255,0.2) 0%, transparent 50%)` }}/>
+                        <div className="font-body text-[0.72rem] font-medium tracking-[0.08em] uppercase" style={{
+                          border: "1.5px dashed rgba(255,255,255,0.4)", borderRadius: 8,
+                          padding: "16px 24px", color: "rgba(255,255,255,0.7)",
+                          zIndex: 1, position: "relative",
+                        }}>
+                          Mockup {i + 1}
+                        </div>
+                      </>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Image Zoom Dialog */}
       <Dialog open={!!zoomedImage} onOpenChange={() => setZoomedImage(null)}>

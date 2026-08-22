@@ -687,7 +687,7 @@ export const PROJECTS: Project[] = [
     stakeholders: ["12 jogadores experientes de Stardew Valley (18-30 anos)", "Profª. Laura Bezerra Martins (orientadora)", "Mestranda Isabella Guerreiro Borges Leal (coorientação)", "Equipe de pesquisa (2 integrantes)"],
     methodologies: ["Metodologia de May et al. (2003)", "Análise de Conteúdo", "Protocolo Verbal (Think-Aloud)", "Estudo Comparativo entre Grupos", "Fundamentação em Kevin Lynch (1960)", "Fundamentação em Jack Nasar (1998)", "Presson & Montello (1988)", "Codificação por Categorias Cromáticas"],
     featuredImage: "/assets/StardewValleyCapa.png",
-    gallery: ["/assets/StardewValleyCapa.png", "/assets/StardewValleyMapasTestes.png"],
+    gallery: [],
     research: "A coleta combinou dois protocolos experimentais complementares: o Grupo Mapa Cognitivo, que descreveu as rotas exclusivamente pela memória de longo prazo desenhando com a ferramenta caneta do Figma, e o Grupo Trajeto (Walkthrough), que percorreu as rotas dentro do jogo em tempo real, narrando verbalmente suas decisões sob observação síncrona dos pesquisadores. Todas as sessões foram gravadas em áudio e vídeo, transcritas e submetidas à Análise de Conteúdo segundo a taxonomia adaptada de May et al. (2003), com um questionário pós-teste complementar sobre perfil, hábitos e percepção de usabilidade do mapa nativo do jogo.",
     researchInsights: [
       { title: "Marcos como extensões afetivas", detail: "Os participantes descreviam residências não pelas características físicas, mas pela relação narrativa com os personagens que as habitam — 'a casa do Elliott, meu marido' — confirmando que landmarks em ambientes virtuais carregam significados afetivos, não apenas visuais." },
@@ -745,7 +745,8 @@ export const PROJECTS: Project[] = [
             { icon: "📍", title: "Presson & Montello (1988)", desc: "Marcos posicionados em pontos de decisão são lembrados com mais precisão do que os localizados em trechos retos do percurso." },
             { icon: "📸", title: "Andrade & Costa Filho (2023)", desc: "Marcos carregam significados culturais, psicológicos e afetivos, além da singularidade puramente física." },
           ]},
-          { type: "text", title: "Por que May et al. (2003)?", text: "O estudo original de May et al. investigou requisitos informacionais de pedestres navegando em um centro urbano físico, dividindo participantes entre os que evocam o trajeto pela memória e os que o vivenciam por observação direta. Essa estrutura comparativa foi preservada integralmente na adaptação para o ciberespaço de Stardew Valley." },
+          { type: "text", title: "Por que May et al. (2003)?", text: "O estudo original de May et al. investigou requisitos informacionais de pedestres navegando em um centro urbano físico. A adaptação para a pesquisa substituiu a locomoção física nas ruas pela navegação de avatares no ciberespaço 2D, substituindo os estímulos reais por 2 rotas experimentais — diurna e noturna." },
+          { type: "image", image: "/assets/StardewValleyMetodologia.png", caption: "Estrutura Metodológica Adaptada: Ferramentas (Figma, Tactiq, Google Meet, OBS) e Divisão dos 12 Participantes com mais de 30h de jogo" },
         ],
       },
       {
@@ -786,7 +787,19 @@ export const PROJECTS: Project[] = [
             { icon: "🧠", title: "Grupo Mapa Cognitivo", desc: "Instruções espaciais fornecidas exclusivamente pela memória de longo prazo, desenhando no FigJam com a ferramenta caneta." },
             { icon: "🎮", title: "Grupo Trajeto (Walkthrough)", desc: "Percurso ativo dentro do jogo, com save padronizado e acompanhamento síncrono via Google Meet, narrando por observação direta." },
           ]},
-          { type: "text", title: "Instrumentos de Coleta", text: "Todas as sessões usaram protocolo verbal (think-aloud), foram gravadas em áudio e vídeo com OBS Studio e transcritas com apoio da IA Tactiq. Um questionário pós-teste em quatro blocos (perfil, percepção do trajeto, reconhecimento espacial e opinião sobre a interface) complementou a coleta." },
+          { type: "cards", title: "Considerações Técnicas e Ferramental do Teste", cards: [
+            { icon: "🎨", title: "Figma & FigJam", desc: "Ambiente de interação onde foram disponibilizados os mapas esquemáticos e onde os participantes utilizaram a ferramenta caneta (tecla P/M) para traçar o percurso." },
+            { icon: "📹", title: "OBS Studio & Google Meet", desc: "Gravação síncrona de áudio, vídeo e compartilhamento de tela durante todo o trajeto sob moderação remota." },
+            { icon: "🤖", title: "IA Tactiq", desc: "Suporte de transcrição automatizada em tempo real de todo o protocolo verbal (think-aloud) gerado pelos participantes." },
+            { icon: "🎮", title: "Saves Padronizados", desc: "Arquivos de jogo pré-configurados no mesmo dia da estação e condições climáticas para garantir comparabilidade absoluta entre participantes." },
+          ]},
+          { type: "bullets", title: "Dinâmica e Instruções do Teste", items: [
+            "Critério de Seleção: Expertise comprovada com o jogo (mínimo de 30 horas jogadas).",
+            "Dinâmica Experimental: 2 Mapas cognitivos com caminhos tracejados + questionário qualitativo pós-teste.",
+            "Objetivo: Percorrer todo o caminho guiado utilizando a ferramenta caneta do Figma.",
+            "Protocolo Verbal: Descrever o trajeto seguido de memória e relatar todos os marcos, caminhos e elementos que se lembrava de encontrar naquele trecho dentro do jogo.",
+          ]},
+          { type: "image", image: "/assets/StardewValleyExemploTeste.png", caption: "Exemplo de Aplicação Prática: Template de Instruções no FigJam e Comparativo Antes vs. Depois do Preenchimento dos Mapas Cognitivos" },
         ],
       },
       {
@@ -828,6 +841,7 @@ export const PROJECTS: Project[] = [
           ]},
           { type: "text", title: "Dia vs. Noite: Uma Ruptura na Legibilidade", text: "91,7% dos participantes classificaram o percurso noturno como o mais desafiador. A pressão temporal do relógio do jogo transforma uma navegação anteriormente exploratória em uma navegação de urgência, na qual os jogadores passam a priorizar caminhos e marcos já consolidados pela familiaridade." },
           { type: "text", title: "O Papel Complementar das Ferramentas Externas", text: "Apesar de considerado fácil de usar, o mapa nativo foi pouco utilizado pelos jogadores veteranos. Em contrapartida, 75% recorrem a wikis externas — não para resolver dúvidas de geometria espacial, mas para questões logístico-temporais, como horários de NPCs e ciclos sazonais de plantio e pesca." },
+          { type: "image", image: "/assets/StardewValleyNuvemPalavras.png", caption: "Nuvem de Percepções Emocionais: Sentimentos relatados pelos participantes durante os percursos (Nostálgico, Divertido, Tranquilo, Desafiador, Confuso)" },
           { type: "quote", text: "\"O ciberespaço do jogo não é armazenado como uma representação geométrica completa, mas como uma estrutura hierarquizada de caminhos, nós e marcos referenciais.\"" },
         ],
       },
