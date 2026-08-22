@@ -526,7 +526,7 @@ export const PROJECTS: Project[] = [
     id: "letterboxd-redesign",
     title: "Letterboxd",
     subtitle: "Análise Ergonômica do Aplicativo Letterboxd com Proposta de Redesign",
-    desc: "Investigação ergonômica do aplicativo Letterboxd (Android) para identificar pontos problemáticos de usabilidade e propor um redesign das páginas Inicial, Perfil e Filme, com base nas heurísticas de Nielsen, nos critérios de Bastien & Scapin e na norma ABNT ISO 9241-110.",
+    desc: "Análise ergonômica do app Letterboxd (Android) e redesign das telas Inicial, Perfil e Filme, com base em Nielsen, Bastien & Scapin e ISO 9241-110.",
     tags: ["UX/UI", "Mobile", "Ergonomia", "Usability Testing", "Redesign"],
     category: "Mobile",
     color: "#00E054",
