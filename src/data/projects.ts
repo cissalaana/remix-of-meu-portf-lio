@@ -637,7 +637,7 @@ export const PROJECTS: Project[] = [
         title: "Comparando com a Concorrência",
         subtitle: "Avaliação ergonômica comparativa entre Letterboxd, IMDb, Serializd, TV Time e Taste, com base nos 8 critérios de Bastien & Scapin e em uma escala Likert ponderada.",
         sections: [
-          { type: "text", title: "Protocolo de Análise", text: "A análise sincrônica foi conduzida por meio de um protocolo com 5 tarefas principais, avaliando cada aplicativo segundo perguntas orientadoras baseadas nos critérios ergonômicos de Bastien e Scapin, considerando número de cliques, alternativas de acesso, feedback em tempo real e resposta a erros." },
+          { type: "text", title: "Protocolo de Análise", text: "Cinco tarefas principais avaliadas em cada app segundo os critérios de Bastien & Scapin, considerando número de cliques, alternativas de acesso, feedback e resposta a erros." },
           { type: "table", title: "Resultado da Análise Sincrônica (médias ponderadas)", tableHeaders: ["Aplicativo", "Tipo", "Média Final"], tableRows: [
             ["IMDb", "Filmes e Séries", "4,0"],
             ["TV Time", "Filmes", "4,0"],
