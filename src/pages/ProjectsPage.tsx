@@ -8,7 +8,7 @@ const ProjectsPage = () => {
   useReveal();
   const navigate = useNavigate();
   const [filter, setFilter] = useState("Todos");
-  const categories = ["Todos", "Mobile", "Web", "Sistema"];
+  const categories = ["Todos", "Mobile", "Web", "Sistema", "Research"];
 
   const filtered = filter === "Todos" ? PROJECTS : PROJECTS.filter((p) => p.category === filter);
 

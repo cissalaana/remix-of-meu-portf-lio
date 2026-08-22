@@ -8,6 +8,11 @@ const AboutPage = () => {
   useReveal();
 
   const timeline = [
+    {
+      year: "2026",
+      title: "Designer Institucional e Editorial — Fundação Joaquim Nabuco (Fundaj) / Editora Massangana",
+      desc: "Expansão e aplicação de lógicas de Design Systems (tipografia, grids e diretrizes de identidade) para além do ambiente digital, garantindo a consistência visual da comunicação institucional.\n\nDesenvolvimento e diagramação de manuais de marca e materiais editoriais utilizando InDesign e Illustrator, incluindo a formatação de artigos e a criação da capa da revista acadêmica Cadernos.",
+    },
     { year: "2026", title: "Product Designer — CITi (Empresa Júnior)", desc: "Pesquisas qualitativas e quantitativas, sprints semanais, wireframes, protótipos de alta fidelidade e Design System." },
     { year: "2025", title: "Estagiária de Pesquisa — UFPE", desc: "Pesquisa sobre usabilidade, análise de normas ABNT, ergonomia e organização de documentação de projeto." },
     { year: "2025", title: "Designer — Alimentacast (Extensão)", desc: "Soluções visuais alinhadas com o público, desenvolvimento de peças no Figma e identidade visual consistente." },
@@ -63,9 +68,8 @@ const AboutPage = () => {
               <em className="text-primary">resultado com dados</em>
             </h2>
             {[
-              "Sou estudante de Design na UFPE e Product Designer na CITi (empresa júnior), com experiência em pesquisa com usuários, prototipação e criação de Design Systems.",
-              "Acredito que o melhor design nasce da interseção entre empatia profunda com o usuário e tomada de decisão baseada em dados. Tenho experiência com pesquisas qualitativas e quantitativas, wireframes e protótipos de alta fidelidade.",
-              "Coautora do livro 'Entrelinhas: O Enigma dos Valores' e idealizadora de app para segurança feminina no campus integrando IoT — acredito que tecnologia tem o poder de democratizar acesso e mudar vidas.",
+              "Sou estudante de Design na UFPE e Product Designer, com foco prático em pesquisa, prototipação, ideação de MVPs e construção de Design Systems. Minha prática de design é fundamentada em uma análise inicial rigorosa do cenário e do comportamento dos usuários, garantindo que toda decisão estratégica seja validada muito antes da primeira iteração visual de interface.",
+              "Tenho experiência na liderança de projetos end-to-end, como o desenvolvimento de um aplicativo SaaS B2B gamificado estruturado com IA, e a idealização de um app focado em segurança feminina no campus integrado a dispositivos IoT. Acredito que o melhor design nasce da interseção entre a redução da carga cognitiva do usuário e a validação de modelos de negócios escaláveis.",
             ].map((text, i) => (
               <p key={i} className={`reveal reveal-d${i + 2} font-body text-[0.95rem] text-muted-foreground leading-[1.85] font-light mb-4`}>
                 {text}
@@ -118,12 +122,12 @@ const AboutPage = () => {
           </h2>
           <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
             {timeline.map((item, i) => (
-              <div key={item.year} className={`reveal reveal-d${(i % 4) + 1} timeline-item`}>
+              <div key={`${item.year}-${i}`} className={`reveal reveal-d${(i % 4) + 1} timeline-item`}>
                 <div className="timeline-dot"/>
                 <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 16, flexWrap: "wrap" }}>
                   <div style={{ flex: 1 }}>
                     <h3 className="font-display text-[1.35rem] font-semibold text-foreground mb-2">{item.title}</h3>
-                    <p className="font-body text-[0.88rem] text-muted-foreground leading-[1.7] font-light">{item.desc}</p>
+                    <p className="font-body text-[0.88rem] text-muted-foreground leading-[1.7] font-light" style={{ whiteSpace: "pre-line" }}>{item.desc}</p>
                   </div>
                   <span className="font-display text-[1.1rem] font-semibold text-primary flex-shrink-0 pt-[2px]">{item.year}</span>
                 </div>
@@ -134,22 +138,22 @@ const AboutPage = () => {
       </section>
 
       {/* Skills */}
-      <section className="section-pad bg-foreground" style={{ padding: "96px 48px" }}>
+      <section className="section-pad bg-secondary" style={{ padding: "96px 48px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
           <p className="reveal font-body text-[0.72rem] font-medium text-primary tracking-[0.2em] uppercase mb-[18px]">Ferramentas & Habilidades</p>
-          <h2 className="reveal reveal-d1 font-display font-semibold text-background mb-14" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
+          <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-14" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
             O que eu domino
           </h2>
-          <div className="skills-grid" style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: 40 }}>
+          <div className="skills-grid" style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: 24 }}>
             {skills.map(({ cat, items }, i) => (
-              <div key={cat} className={`reveal reveal-d${i + 1}`}>
-                <p className="font-body text-[0.68rem] font-semibold tracking-[0.18em] uppercase mb-[18px]" style={{ color: "hsl(var(--lavender-300))" }}>{cat}</p>
+              <div key={cat} className={`reveal reveal-d${i + 1} bg-card text-card-foreground border border-border`} style={{
+                padding: "26px 20px",
+                borderRadius: 14,
+              }}>
+                <p className="font-body text-[0.72rem] font-semibold tracking-[0.18em] uppercase mb-[16px] text-primary">{cat}</p>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
                   {items.map((s) => (
-                    <span key={s} className="skill-tag font-body text-[0.76rem] font-normal" style={{
-                      padding: "7px 14px", border: "1px solid hsl(var(--lavender-50) / 0.2)",
-                      borderRadius: 50, color: "hsl(var(--lavender-50) / 0.85)",
-                    }}>{s}</span>
+                    <span key={s} className="about-skill-pill font-body">{s}</span>
                   ))}
                 </div>
               </div>

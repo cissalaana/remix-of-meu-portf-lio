@@ -369,7 +369,7 @@ const CaseStudyPage = () => {
                         src={section.image}
                         alt={section.imageCaption || `Sprint ${sprintIdx + 1} imagem`}
                         style={{
-                          width: "100%", height: "auto", maxHeight: 520,
+                          width: "100%", height: "auto",
                           objectFit: "contain", display: "block", borderRadius: 16,
                         }}
                         loading="lazy"
@@ -616,23 +616,28 @@ const CaseStudyPage = () => {
           <h2 className="reveal reveal-d1 font-display font-semibold text-foreground mb-12" style={{ fontSize: "clamp(1.8rem,3.5vw,2.8rem)" }}>
             Telas & Mockups
           </h2>
-          <div className="gallery-grid" style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gridTemplateRows: "auto auto", gap: 16 }}>
+          <div className="gallery-grid" style={{
+            display: "grid",
+            gridTemplateColumns: project.gallery.length === 2 ? "repeat(2, 1fr)" : "repeat(3, 1fr)",
+            gap: 20,
+          }}>
             {project.gallery.map((item, i) => {
               const isImage = /\.(png|jpe?g|webp|svg|gif)$/i.test(item) || item.startsWith("http") || item.startsWith("/");
               return (
                 <div key={i} className="gallery-item reveal" style={{
-                  height: i === 0 ? 320 : i === 3 ? 320 : 200,
-                  gridColumn: i === 0 ? "span 2" : i === 3 ? "span 2" : "span 1",
-                  background: isImage ? "hsl(var(--muted))" : item,
+                  height: project.gallery.length === 2 ? 380 : (i === 0 ? 320 : i === 3 ? 320 : 200),
+                  gridColumn: project.gallery.length === 2 ? "span 1" : (i === 0 ? "span 2" : i === 3 ? "span 2" : "span 1"),
+                  background: isImage ? "hsl(var(--card))" : item,
                   display: "flex", alignItems: "center", justifyContent: "center",
                   position: "relative", overflow: "hidden", borderRadius: 12,
+                  border: "1px solid hsl(var(--border))",
                   cursor: isImage ? "zoom-in" : "default",
                 }} onClick={() => isImage && setZoomedImage(item)}>
                   {isImage ? (
                     <img
                       src={item}
                       alt={`Mockup ${i + 1}`}
-                      style={{ width: "100%", height: "100%", objectFit: "contain" }}
+                      style={{ width: "100%", height: "100%", objectFit: "cover" }}
                       loading="lazy"
                     />
                   ) : (
