@@ -526,7 +526,7 @@ export const PROJECTS: Project[] = [
     id: "letterboxd-redesign",
     title: "Letterboxd",
     subtitle: "Análise Ergonômica do Aplicativo Letterboxd com Proposta de Redesign",
-    desc: "Investigação ergonômica do aplicativo Letterboxd (Android) para identificar pontos problemáticos de usabilidade e propor um redesign das páginas Inicial, Perfil e Filme, com base nas heurísticas de Nielsen, nos critérios de Bastien & Scapin e na norma ABNT ISO 9241-110.",
+    desc: "Análise ergonômica do app Letterboxd (Android) e redesign das telas Inicial, Perfil e Filme, com base em Nielsen, Bastien & Scapin e ISO 9241-110.",
     tags: ["UX/UI", "Mobile", "Ergonomia", "Usability Testing", "Redesign"],
     category: "Mobile",
     color: "#00E054",
@@ -540,9 +540,9 @@ export const PROJECTS: Project[] = [
     role: "UX Researcher & Product Designer",
     duration: "1 semestre (2025.1)",
     team: "2 pessoas",
-    overview: "Relatório de pesquisa desenvolvido na disciplina DD074 - Introdução à Ergonomia (UFPE), com o objetivo de realizar uma análise ergonômica do aplicativo Letterboxd na versão Android, identificando pontos problemáticos e incongruências com a identidade visual e interface da versão Web, propondo um redesign qualitativo com usabilidade adequada.",
-    problem: "Apesar da popularidade do Letterboxd como rede social voltada ao cinema, a experiência do usuário na versão Android apresenta desafios ergonômicos relevantes, especialmente quanto à navegabilidade, acessibilidade e clareza das informações. A ausência de tradução para o português, a organização pouco intuitiva dos menus e a falta de feedback em ações críticas dificultam o uso, principalmente para usuários novatos.",
-    solution: "Após análise sincrônica comparativa com concorrentes (IMDb, Serializd, TV Time, Taste), questionário com 36 usuários e teste de usabilidade com 8 participantes, propusemos um redesign das páginas Inicial, Perfil e Filme: interface totalmente traduzida para português, remoção de anúncios intrusivos, barra de navegação inferior reorganizada, busca em destaque no topo, acesso rápido ao perfil e estatísticas, e reorganização da hierarquia visual das informações do filme, mantendo a identidade visual e paleta de cores original da marca.",
+    overview: "Pesquisa acadêmica (UFPE, Introdução à Ergonomia) que avaliou a versão Android do Letterboxd e propôs um redesign qualitativo, corrigindo incongruências com a versão Web e falhas de usabilidade.",
+    problem: "O app é popular, mas cria atrito: interface só em inglês, menus escondidos, hierarquia confusa e ausência de feedback em ações críticas — barreiras que atingem sobretudo usuários novatos.",
+    solution: "Com base em análise sincrônica (IMDb, Serializd, TV Time, Taste), questionário com 36 usuários e teste com 8 participantes, redesenhamos as telas Inicial, Perfil e Filme: interface em português, sem anúncios intrusivos, navegação inferior reorganizada, busca em destaque e hierarquia visual clara — preservando a identidade da marca.",
     process: [
       { step: "01", title: "Fundamentação Teórica", desc: "Levantamento das bases teóricas: critérios ergonômicos de Bastien & Scapin, heurísticas de usabilidade de Nielsen, norma ABNT ISO 9241-110 e metodologia projetual de Gui Bonsiepe.", icon: "📚" },
       { step: "02", title: "Ficha Técnica e Análise de Uso", desc: "Construção de ficha técnica do aplicativo e mapeamento sistemático das interações através do uso exploratório do app pelas pesquisadoras, com registro fotográfico dos problemas identificados.", icon: "🔍" },
@@ -561,17 +561,17 @@ export const PROJECTS: Project[] = [
     methodologies: ["Heurísticas de Nielsen (1994)", "Critérios Ergonômicos de Bastien & Scapin (1993)", "Norma ABNT ISO 9241-110", "Metodologia Projetual de Gui Bonsiepe", "Escala de Likert", "Análise Sincrônica Comparativa", "Teste de Usabilidade Moderado", "Questionário Google Forms"],
     featuredImage: "/assets/LetterboxdPerfilFinal.png",
     gallery: ["/assets/LetterboxdTelaInicial.png", "/assets/LetterboxdPaginaFilme.png"],
-    research: "A coleta de dados foi realizada em três frentes complementares: uma análise sincrônica comparativa entre o Letterboxd e 4 aplicativos concorrentes, um questionário remoto com 36 usuários da plataforma sobre hábitos e percepções de uso, e um teste de usabilidade moderado com 8 usuários iniciantes executando 5 tarefas básicas, seguido de entrevista.",
+    research: "Três frentes complementares: análise sincrônica com 4 concorrentes, questionário com 36 usuários e teste de usabilidade moderado com 8 iniciantes em 5 tarefas básicas.",
     researchInsights: [
-      { title: "Barreira de idioma", detail: "O aplicativo é inteiramente em inglês, o que configura uma barreira de acessibilidade linguística para o público brasileiro, que corresponde à maioria da base de usuários." },
-      { title: "Baixa orientação ao usuário", detail: "O app não oferece tutorial inicial. Na análise sincrônica ponderada, o Letterboxd obteve nota 2 (de 5) em Orientação do Usuário, a mais baixa entre os critérios avaliados." },
-      { title: "Menus ocultos", detail: "Funções relevantes, como o acesso ao perfil e às próprias listas, não estão disponíveis na tela inicial, exigindo navegação por uma aba lateral pouco intuitiva." },
-      { title: "Desorientação generalizada", detail: "Todos os 8 participantes do teste de usabilidade relataram ter se sentido perdidos ou desnorteados em algum momento durante o uso do aplicativo." },
-      { title: "Dificuldade em editar perfil", detail: "A Tarefa 4 (editar informações do perfil) foi a mais problemática, com duas desistências e redirecionamento inseguro para o site externo do Letterboxd." },
+      { title: "Barreira de idioma", detail: "App inteiramente em inglês — barreira de acessibilidade para o público brasileiro." },
+      { title: "Baixa orientação ao usuário", detail: "Sem tutorial inicial; nota 2 de 5 em Orientação do Usuário, a pior entre os critérios." },
+      { title: "Menus ocultos", detail: "Perfil e listas ficam fora da tela inicial, atrás de uma aba lateral pouco intuitiva." },
+      { title: "Desorientação generalizada", detail: "8 de 8 participantes se sentiram perdidos em algum momento do uso." },
+      { title: "Dificuldade em editar perfil", detail: "Tarefa mais crítica: 2 desistências e redirecionamento inseguro para o site externo." },
     ],
     personas: [
-      { name: "Ana Clara", age: "22 anos", role: "A cinéfila", desc: "Estudante de Publicidade em Recife. Usa o Letterboxd principalmente para avaliar e escrever resenhas, seu principal hobby. Busca títulos fora do circuito comercial e deseja integrar suas resenhas a outras redes sociais como o Instagram." },
-      { name: "João Paulo", age: "17 anos", role: "O preservador de memórias", desc: "Estudante e morador de Recife, entusiasta da cultura geek. Usa o app como um 'arquivo pessoal' para criar listas temáticas e registrar sua trajetória audiovisual. Valoriza a personalização do perfil." },
+      { name: "Ana Clara", age: "22 anos", role: "A cinéfila", desc: "Estudante de Publicidade. Avalia e resenha filmes fora do circuito comercial e quer compartilhar suas resenhas em outras redes." },
+      { name: "João Paulo", age: "17 anos", role: "O preservador de memórias", desc: "Usa o app como arquivo pessoal: listas temáticas, registro da trajetória audiovisual e perfil personalizado." },
     ],
     designPrinciples: [
       { title: "Consistência e padrões", desc: "Unificação da navegação e dos padrões visuais entre as páginas Inicial, Perfil e Filme, evitando fluxos divergentes como o redirecionamento ao navegador." },
@@ -581,10 +581,10 @@ export const PROJECTS: Project[] = [
       { title: "Compatibilidade com o usuário", desc: "Tradução completa da interface para português, incluindo pôsteres e mensagens do sistema." },
     ],
     learnings: [
-      "Um apelo estético minimalista não garante boa usabilidade — o excesso de minimalismo do Letterboxd compromete a clareza informacional e a navegação.",
-      "Testes de usabilidade com usuários reais revelam pontos de atrito que a análise heurística sozinha não captura, como a desorientação quase unânime relatada pelos participantes.",
-      "Barreiras de acessibilidade linguística podem coexistir com alta popularidade e retenção de usuários, mas ainda assim limitar significativamente a experiência.",
-      "Aplicar critérios ergonômicos consolidados (Nielsen, Bastien & Scapin, ISO 9241-110) de forma sistemática permite transformar percepções subjetivas em decisões de redesign fundamentadas.",
+      "Minimalismo estético não garante usabilidade — no Letterboxd, ele compromete a clareza informacional.",
+      "Testes com usuários revelam atritos que a análise heurística sozinha não captura.",
+      "Barreiras linguísticas convivem com alta retenção, mas limitam a experiência.",
+      "Critérios ergonômicos consolidados transformam percepções subjetivas em decisões de redesign defensáveis.",
     ],
     sprints: [
       {
@@ -592,7 +592,7 @@ export const PROJECTS: Project[] = [
         title: "Bases da Análise Ergonômica",
         subtitle: "Levantamento teórico sobre ergonomia de interfaces digitais, heurísticas de usabilidade e normas técnicas que embasaram toda a análise e o redesign do aplicativo.",
         sections: [
-          { type: "text", title: "Introdução", text: "Com o crescimento do consumo audiovisual e da participação em plataformas de catalogação e avaliação de filmes, o Letterboxd se destacou como uma das principais redes sociais voltadas ao cinema. Apesar da popularidade, a versão Android apresenta desafios ergonômicos relevantes, especialmente em navegabilidade, acessibilidade e clareza das informações." },
+          { type: "text", title: "Introdução", text: "O Letterboxd é uma das principais redes sociais voltadas ao cinema, mas sua versão Android apresenta desafios ergonômicos claros em navegabilidade, acessibilidade e clareza das informações." },
           { type: "bullets", title: "Objetivos Específicos", items: [
             "Avaliar a interface atual sob os princípios da ergonomia em interfaces humano-computador",
             "Identificar pontos de atrito na navegação, organização e apresentação de conteúdo",
@@ -612,7 +612,7 @@ export const PROJECTS: Project[] = [
         title: "Diagnóstico do Aplicativo",
         subtitle: "Construção de uma ficha técnica do Letterboxd e análise sistemática de uso, mapeando funcionalidades, navegação e principais problemas ergonômicos identificados pelas pesquisadoras.",
         sections: [
-          { type: "text", title: "Ficha Técnica", text: "Foi construída uma ficha técnica do aplicativo, adaptando a metodologia de INOCÊNCIA para uma interface digital, contemplando desde dados objetivos (fabricante, plataforma, peso) até critérios subjetivos como estética, funcionalidade e valor social. A análise revelou um desequilíbrio entre forma e função: o minimalismo visual compromete a clareza das informações e a navegação fluida." },
+          { type: "text", title: "Ficha Técnica", text: "A ficha técnica do app cobriu desde dados objetivos até critérios subjetivos (estética, funcionalidade, valor social). O diagnóstico central: desequilíbrio entre forma e função — o minimalismo visual custa clareza e fluidez de navegação." },
           { type: "table", title: "Ficha Técnica do Aplicativo (resumo)", tableHeaders: ["Critério", "Avaliação"], tableRows: [
             ["Funcionalidade", "Insatisfatória — interface pouco intuitiva dificulta a navegação"],
             ["Acabamento", "Tema padrão Android, sem animações ou transições complexas"],
@@ -620,7 +620,7 @@ export const PROJECTS: Project[] = [
             ["Aceitação", "Nota 4,2 na Play Store, mas com reclamações de idioma e contexto"],
             ["Ruído", "Propagandas interrompem a navegação geral entre telas"],
           ]},
-          { type: "text", title: "Análise em Relação ao Uso", text: "O aplicativo foi utilizado e mapeado sistematicamente pelas pesquisadoras, com capturas de tela documentando cada problema identificado: idioma exclusivamente em inglês, menus ocultos na tela inicial, dois caminhos distintos e não explicados para a função de pesquisa, fluxo redundante para publicar resenhas, ausência de classificação indicativa visível e baixa legibilidade na página de atores." },
+          { type: "text", title: "Análise em Relação ao Uso", text: "Mapeamos o app sistematicamente, com capturas documentando cada problema: idioma só em inglês, menus ocultos, dois caminhos distintos de pesquisa, fluxo redundante de resenha, ausência de classificação indicativa e baixa legibilidade na página de atores." },
           { type: "bullets", title: "Principais Problemas Identificados", items: [
             "Aplicativo inteiramente em inglês, sem opção de tradução",
             "Menu de perfil e 'Minhas Listas' não estão na tela inicial",
@@ -637,7 +637,7 @@ export const PROJECTS: Project[] = [
         title: "Comparando com a Concorrência",
         subtitle: "Avaliação ergonômica comparativa entre Letterboxd, IMDb, Serializd, TV Time e Taste, com base nos 8 critérios de Bastien & Scapin e em uma escala Likert ponderada.",
         sections: [
-          { type: "text", title: "Protocolo de Análise", text: "A análise sincrônica foi conduzida por meio de um protocolo com 5 tarefas principais, avaliando cada aplicativo segundo perguntas orientadoras baseadas nos critérios ergonômicos de Bastien e Scapin, considerando número de cliques, alternativas de acesso, feedback em tempo real e resposta a erros." },
+          { type: "text", title: "Protocolo de Análise", text: "Cinco tarefas principais avaliadas em cada app segundo os critérios de Bastien & Scapin, considerando número de cliques, alternativas de acesso, feedback e resposta a erros." },
           { type: "table", title: "Resultado da Análise Sincrônica (médias ponderadas)", tableHeaders: ["Aplicativo", "Tipo", "Média Final"], tableRows: [
             ["IMDb", "Filmes e Séries", "4,0"],
             ["TV Time", "Filmes", "4,0"],
@@ -645,7 +645,7 @@ export const PROJECTS: Project[] = [
             ["Letterboxd", "Filmes", "3,3"],
             ["Taste", "Filmes e Séries", "3,0"],
           ]},
-          { type: "text", title: "Discussão dos Resultados", text: "O IMDb e o TV Time se destacaram por equilibrar orientação, controle explícito e adaptabilidade, com navegação fluida e gestão eficiente de erros. O Letterboxd, apesar da boa personalização, foi prejudicado pela baixa compatibilidade linguística e pela carga de trabalho elevada decorrente da falta de feedback em ações simples." },
+          { type: "text", title: "Discussão dos Resultados", text: "IMDb e TV Time lideraram por equilibrar orientação, controle explícito e adaptabilidade. O Letterboxd perdeu pontos em compatibilidade linguística e carga de trabalho, apesar da boa personalização." },
           { type: "bullets", title: "Comparativo com o Letterboxd", items: [
             "IMDb: melhores requisitos de senha, visualização de senha e mensagens de erro destacadas",
             "Serializd: possui tutorial detalhado, ausente no Letterboxd para usuários logados",
@@ -672,7 +672,7 @@ export const PROJECTS: Project[] = [
             "83,3% acessam pelo celular, majoritariamente por praticidade e falta de computador",
             "83,3% usam a função de avaliar filmes; apenas 2,8% leem o jornal/notícias do app",
           ]},
-          { type: "text", title: "Satisfação com a Plataforma", text: "72,8% dos participantes afirmaram nunca ter pensado em abandonar o aplicativo, e 91,7% recomendariam o Letterboxd a outras pessoas. Ainda assim, 69% se posicionaram entre os níveis 'Neutro' e 'Satisfeito' na escala Likert de satisfação, indicando espaço claro para melhorias — 50% dos participantes relataram já ter sentido alguma dificuldade de uso, sendo 25% dificuldades persistentes." },
+          { type: "text", title: "Satisfação com a Plataforma", text: "72,8% nunca pensaram em abandonar o app e 91,7% o recomendariam — mas 69% ficaram entre 'Neutro' e 'Satisfeito' e 50% já enfrentaram dificuldades de uso (25% de forma persistente). Alta retenção não significa boa experiência." },
           { type: "bullets", title: "Contato com Concorrentes", items: [
             "52,8% conhecem outros aplicativos similares, mas 66,9% não possuem conta em nenhum deles",
             "Entre os que usam outras plataformas: 44,4% usam Serializd e 38,9% usam TV Time",
@@ -685,13 +685,13 @@ export const PROJECTS: Project[] = [
         title: "Observando o Uso Real",
         subtitle: "Teste moderado com 8 usuários iniciantes, executando 5 tarefas básicas cronometradas, seguido de entrevista sobre a experiência.",
         sections: [
-          { type: "text", title: "Protocolo do Teste", text: "Os testes foram realizados via Google Meet com gravação de tela, com duração média de 20 a 30 minutos incluindo a entrevista. Cada usuário executou 5 tarefas: encontrar o gênero Comédia, buscar um filme específico, avaliar e resenhar um filme, editar informações do perfil e criar uma lista com no mínimo 2 filmes." },
+          { type: "text", title: "Protocolo do Teste", text: "Sessões de 20 a 30 minutos via Google Meet com gravação de tela. Cada usuário executou 5 tarefas: encontrar o gênero Comédia, buscar um filme, avaliar e resenhar, editar o perfil e criar uma lista." },
           { type: "bullets", title: "Tarefas Mais Problemáticas", items: [
             "Tarefa 4 (editar perfil): 2 desistências, 1 bug reportado e forte insegurança com o redirecionamento ao site externo",
             "Tarefa 1 (encontrar gênero Comédia): tempos elevados e 1 desistência por dificuldade de localização",
             "Tarefa 3 (avaliar e resenhar): todos os usuários relataram confusão pela ausência de um botão claro de postagem",
           ]},
-          { type: "text", title: "Resultados da Entrevista", text: "A maioria dos participantes classificou o primeiro uso como 'difícil' ou 'muito difícil'. Todos os 8 usuários relataram ter se sentido perdidos em algum momento da navegação. Metade relatou dificuldade em identificar a função de botões e atalhos. Apesar disso, o desejo de personalização do perfil foi recorrente, com baixa adesão à ideia de pagar pelos planos PRO ou PATRON para liberar esses recursos. Apenas 2 dos 8 participantes afirmaram que usariam o aplicativo novamente." },
+          { type: "text", title: "Resultados da Entrevista", text: "A maioria classificou o primeiro uso como difícil ou muito difícil e todos se sentiram perdidos em algum momento. Metade teve dificuldade em identificar botões e atalhos. A personalização do perfil foi o desejo mais recorrente — mas sem disposição a pagar pelos planos PRO/PATRON. Apenas 2 de 8 voltariam a usar o app." },
           { type: "table", title: "Síntese da Entrevista Pós-Teste", tableHeaders: ["Aspecto", "Resultado"], tableRows: [
             ["Dificuldade no primeiro uso", "Maioria classificou como difícil ou muito difícil"],
             ["Sensação de desorientação", "100% dos participantes (8 de 8)"],
@@ -706,8 +706,8 @@ export const PROJECTS: Project[] = [
         subtitle: "Construção de personas, definição de requisitos de usabilidade e prototipagem no Figma das páginas Inicial, Perfil e Filme, testando alternativas antes da versão final.",
         sections: [
           { type: "personas", title: "Personas do Projeto", personas: [
-            { name: "Ana Clara", age: "22 anos", role: "A cinéfila", desc: "Estudante de Publicidade em Recife. Usa o Letterboxd principalmente para avaliar e escrever resenhas, seu principal hobby. Busca títulos fora do circuito comercial e deseja integrar suas resenhas a outras redes sociais como o Instagram." },
-            { name: "João Paulo", age: "17 anos", role: "O preservador de memórias", desc: "Estudante e morador de Recife, entusiasta da cultura geek. Usa o app como um 'arquivo pessoal' para criar listas temáticas e registrar sua trajetória audiovisual. Valoriza a personalização do perfil." },
+            { name: "Ana Clara", age: "22 anos", role: "A cinéfila", desc: "Estudante de Publicidade. Avalia e resenha filmes fora do circuito comercial e quer compartilhar suas resenhas em outras redes." },
+            { name: "João Paulo", age: "17 anos", role: "O preservador de memórias", desc: "Usa o app como arquivo pessoal: listas temáticas, registro da trajetória audiovisual e perfil personalizado." },
           ]},
           { type: "table", title: "Requisitos de Usabilidade do Redesign", tableHeaders: ["Requisito", "Relevância (1-5)"], tableRows: [
             ["Praticidade", "5"],
@@ -716,11 +716,11 @@ export const PROJECTS: Project[] = [
             ["Percepção", "4"],
             ["Segurança", "3"],
           ]},
-          { type: "text", title: "Página Inicial", text: "A barra de navegação inferior passou a conter acesso direto às principais seções, substituindo o menu lateral oculto. A busca ganhou destaque fixo no topo, o acesso ao perfil foi realocado para o cabeçalho, e uma seção de atividades de amigos passou a concentrar as interações sociais ocorridas na ausência do usuário. Um rodapé com links de suporte e redes sociais também foi incorporado." },
+          { type: "text", title: "Página Inicial", text: "Barra inferior com acesso direto às seções principais no lugar do menu lateral oculto, busca fixa no topo, perfil no cabeçalho e uma seção de atividades de amigos concentrando as interações sociais." },
           { type: "image", image: "/assets/LetterboxdTelaInicial.png", imageCaption: "Página Inicial final do redesign" },
-          { type: "text", title: "Página de Perfil", text: "Entre quatro alternativas testadas, a versão final adotou abas minimalistas (Filmes, Resenhas, Listas, Diário), com destaque para filmes favoritos e atividade recente em primeiro plano, e estatísticas do perfil reposicionadas de forma compacta. O acesso à edição de foto e configurações foi centralizado na própria página, eliminando o redirecionamento ao navegador identificado como maior ponto de atrito no teste de usabilidade." },
+          { type: "text", title: "Página de Perfil", text: "Entre quatro alternativas, venceu a versão com abas minimalistas (Filmes, Resenhas, Listas, Diário), favoritos e atividade recente em primeiro plano. Edição de foto e configurações passaram a acontecer na própria página, eliminando o redirecionamento ao navegador — maior ponto de atrito do teste." },
           { type: "image", image: "/assets/LetterboxdPerfilFinal.png", imageCaption: "Página de Perfil final do redesign" },
-          { type: "text", title: "Página do Filme", text: "A classificação indicativa e avisos de conteúdo foram reposicionados em áreas de maior destaque. O gráfico de distribuição de notas foi removido em favor de um valor numérico único, e a avaliação do filme passou a ser acessível tanto por botão direto quanto por atalho na barra de navegação, reduzindo a carga cognitiva e mantendo consistência com as demais telas." },
+          { type: "text", title: "Página do Filme", text: "Classificação indicativa e avisos de conteúdo ganharam destaque; o gráfico de notas deu lugar a um valor único; avaliar ficou acessível por botão direto e por atalho na barra de navegação." },
           { type: "image", image: "/assets/LetterboxdPaginaFilme.png", imageCaption: "Página do Filme final do redesign" },
           { type: "cards", title: "Principais Entregas do Redesign", cards: [
             { icon: "🌐", title: "Tradução Completa", desc: "Interface e pôsteres totalmente traduzidos para o português, endereçando a principal barreira de acessibilidade identificada." },
@@ -736,8 +736,8 @@ export const PROJECTS: Project[] = [
 {
     id: "Redesign Craigslist",
     title: "Redesign Craigslist",
-    subtitle: "Investigação e intervenção ergonômica completa do website de classificados mais icônico da internet, fundamentada na metodologia de Moraes & Mont'Alvão e nas heurísticas de Nielsen.",
-    desc: "Redesign baseado em pesquisa ergonômica aprofundada — análises diacrônica e sincrônica, testes de usabilidade e validação com usuários reais — visando modernizar a experiência sem perder a essência da plataforma.",
+    subtitle: "Intervenção ergonômica no site de classificados mais icônico da internet, com base em Moraes & Mont'Alvão e nas heurísticas de Nielsen.",
+    desc: "Redesign fundamentado em pesquisa ergonômica — análises diacrônica e sincrônica, testes de usabilidade e validação com usuários — para modernizar a plataforma sem perder sua essência.",
     tags: ["Ergonomia", "UX Research", "Usabilidade", "Figma", "Redesign"],
     category: "Web",
     color: "#7A2486",
@@ -746,9 +746,9 @@ export const PROJECTS: Project[] = [
     role: "UX Designer & Pesquisadora",
     duration: "4 meses",
     team: "3 pessoas",
-    overview: "Lançado em 1995, o Craigslist é uma das plataformas de classificados online mais longevas da internet — e também uma das que menos evoluiu visualmente. Este projeto, desenvolvido na disciplina de Ergonomia do Produto (UFPE), aplicou a metodologia de Moraes & Mont'Alvão (1998) para diagnosticar problemas estruturais de usabilidade e propor um redesign fundamentado em critérios ergonômicos consagrados (Bastien & Scapin) e nas heurísticas de Nielsen, com foco em adaptar a plataforma também ao contexto brasileiro.",
-    problem: "Como modernizar uma plataforma com quase 30 anos de história — marcada por hierarquia visual fraca, inconsistência entre páginas, tradução incompleta, ausência de feedback do sistema e barreiras severas de acessibilidade — sem descaracterizar sua essência funcional e o vínculo afetivo de usuários antigos com a marca?",
-    solution: "Reformulação estrutural orientada por critérios ergonômicos: padronização de identidade visual, hierarquização clara de categorias, feedback explícito em fluxos críticos, perfis de vendedores confiáveis, chat interno integrado, conformidade com WCAG e adaptação linguística completa ao português — tudo validado em duas rodadas de testes de usabilidade.",
+    overview: "No ar desde 1995, o Craigslist é uma das plataformas de classificados mais longevas — e das que menos evoluíram. Na disciplina de Ergonomia do Produto (UFPE), aplicamos a metodologia de Moraes & Mont'Alvão para diagnosticar falhas estruturais e propor um redesign adaptado também ao contexto brasileiro.",
+    problem: "Como modernizar uma plataforma de quase 30 anos — hierarquia visual fraca, inconsistência entre páginas, tradução incompleta, sem feedback do sistema e com barreiras de acessibilidade — sem descaracterizar sua essência funcional?",
+    solution: "Reformulação orientada por critérios ergonômicos: identidade visual padronizada, categorias hierarquizadas, feedback explícito nos fluxos críticos, perfis de vendedor confiáveis, chat interno, conformidade com WCAG e português completo — validados em duas rodadas de testes.",
     process: [
       { step: "01", title: "Apreciação Ergonômica", desc: "Ordenação hierárquica do sistema, fluxogramas ação-decisão e tabela função-informação-ação para mapear o SHTM.", icon: "🔬" },
       { step: "02", title: "Teste de Usabilidade Inicial", desc: "Sessões com usuários reais para identificar barreiras nos fluxos de criação de anúncio e busca.", icon: "👥" },
@@ -766,17 +766,17 @@ export const PROJECTS: Project[] = [
     stakeholders: ["Usuários compradores e vendedores", "Profª. Laura Bezerra Martins (orientação)", "Equipe de pesquisa (3 designers)", "Comunidade Craigslist (Reddit, Twitter, YouTube)"],
     methodologies: ["Moraes & Mont'Alvão (1998)", "Critérios de Bastien & Scapin", "Heurísticas de Nielsen", "Lei de Jakob", "Análise Diacrônica", "Análise Sincrônica", "Checklist Ergonômico", "Testes de Usabilidade", "WCAG"],
     gallery: ["#7A2486", "#A393FE", "#C485FB", "#F6E8FF", "#7A2486", "#A393FE"],
-    research: "A pesquisa combinou observação direta do sistema, análise documental do histórico da plataforma (1998–2024) via Wayback Machine, pesquisa de campo virtual em comunidades online (Reddit, Twitter, YouTube) e dois ciclos de testes de usabilidade com usuários reais — antes e depois do redesign — para capturar evidências quantitativas e qualitativas das barreiras encontradas.",
+    research: "Observação direta do sistema, análise documental do histórico da plataforma (1998–2024) via Wayback Machine, escuta em comunidades online (Reddit, Twitter, YouTube) e dois ciclos de testes de usabilidade — antes e depois do redesign.",
     researchInsights: [
-      { title: "Inconsistência entre páginas", detail: "Botões, links e textos mudavam de formatação entre seções, gerando sensação de falta de padrão e violando o critério de Homogeneidade/Coerência (Bastien & Scapin)." },
-      { title: "Hierarquia visual fraca", detail: "O minimalismo mal planejado tornava a homepage carregada e fazia ações importantes parecerem 'escondidas', forçando navegação por tentativa e erro." },
-      { title: "Tradução incompleta", detail: "Apesar da versão em português, fóruns, ajuda e etapas do fluxo de postagem permaneciam em inglês — fragmentando a experiência de usuários brasileiros." },
-      { title: "Baixa autonomia para 45+", detail: "Usuários acima de 45 anos levaram em média 4 minutos por ação simples, evidenciando ausência de orientação contextual e feedback adequado." },
+      { title: "Inconsistência entre páginas", detail: "Botões, links e textos mudam de formatação entre seções, violando Homogeneidade/Coerência." },
+      { title: "Hierarquia visual fraca", detail: "Homepage carregada e ações importantes 'escondidas' forçam navegação por tentativa e erro." },
+      { title: "Tradução incompleta", detail: "Fóruns, ajuda e etapas do fluxo de postagem seguem em inglês, fragmentando a experiência." },
+      { title: "Baixa autonomia para 45+", detail: "Usuários acima de 45 anos levaram ~4 minutos por ação simples, sem orientação contextual." },
     ],
     personas: [
-      { name: "Marcos", age: "52 anos", role: "Persona Principal", desc: "Pequeno comerciante que usa classificados para vender itens usados. Tem dificuldade com interfaces densas e abandona tarefas quando o sistema não dá feedback claro de progresso." },
-      { name: "Júlia", age: "28 anos", role: "Compradora ativa", desc: "Procura imóveis e produtos de segunda mão. Espera filtros eficientes, hierarquia visual clara e canais de comunicação seguros com vendedores." },
-      { name: "Roberto", age: "47 anos", role: "Anunciante recorrente", desc: "Publica vagas de emprego e serviços. Precisa de fluxos consistentes, perfis confiáveis e proteção contra golpes — algo que o sistema atual não oferece." },
+      { name: "Marcos", age: "52 anos", role: "Persona Principal", desc: "Comerciante que vende itens usados. Abandona tarefas quando o sistema não dá feedback claro de progresso." },
+      { name: "Júlia", age: "28 anos", role: "Compradora ativa", desc: "Busca imóveis e produtos de segunda mão. Espera filtros eficientes e contato seguro com vendedores." },
+      { name: "Roberto", age: "47 anos", role: "Anunciante recorrente", desc: "Publica vagas e serviços. Precisa de fluxos consistentes, perfis confiáveis e proteção contra golpes." },
     ],
     designPrinciples: [
       { title: "Consistência visual", desc: "Padronização completa de cores, tipografia, espaçamentos e componentes em todas as páginas — atendendo ao critério de Homogeneidade/Coerência de Bastien & Scapin." },
