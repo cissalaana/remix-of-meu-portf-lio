@@ -563,11 +563,11 @@ export const PROJECTS: Project[] = [
     gallery: ["/assets/LetterboxdTelaInicial.png", "/assets/LetterboxdPaginaFilme.png"],
     research: "Três frentes complementares: análise sincrônica com 4 concorrentes, questionário com 36 usuários e teste de usabilidade moderado com 8 iniciantes em 5 tarefas básicas.",
     researchInsights: [
-      { title: "Barreira de idioma", detail: "O aplicativo é inteiramente em inglês, o que configura uma barreira de acessibilidade linguística para o público brasileiro, que corresponde à maioria da base de usuários." },
-      { title: "Baixa orientação ao usuário", detail: "O app não oferece tutorial inicial. Na análise sincrônica ponderada, o Letterboxd obteve nota 2 (de 5) em Orientação do Usuário, a mais baixa entre os critérios avaliados." },
-      { title: "Menus ocultos", detail: "Funções relevantes, como o acesso ao perfil e às próprias listas, não estão disponíveis na tela inicial, exigindo navegação por uma aba lateral pouco intuitiva." },
-      { title: "Desorientação generalizada", detail: "Todos os 8 participantes do teste de usabilidade relataram ter se sentido perdidos ou desnorteados em algum momento durante o uso do aplicativo." },
-      { title: "Dificuldade em editar perfil", detail: "A Tarefa 4 (editar informações do perfil) foi a mais problemática, com duas desistências e redirecionamento inseguro para o site externo do Letterboxd." },
+      { title: "Barreira de idioma", detail: "App inteiramente em inglês — barreira de acessibilidade para o público brasileiro." },
+      { title: "Baixa orientação ao usuário", detail: "Sem tutorial inicial; nota 2 de 5 em Orientação do Usuário, a pior entre os critérios." },
+      { title: "Menus ocultos", detail: "Perfil e listas ficam fora da tela inicial, atrás de uma aba lateral pouco intuitiva." },
+      { title: "Desorientação generalizada", detail: "8 de 8 participantes se sentiram perdidos em algum momento do uso." },
+      { title: "Dificuldade em editar perfil", detail: "Tarefa mais crítica: 2 desistências e redirecionamento inseguro para o site externo." },
     ],
     personas: [
       { name: "Ana Clara", age: "22 anos", role: "A cinéfila", desc: "Estudante de Publicidade em Recife. Usa o Letterboxd principalmente para avaliar e escrever resenhas, seu principal hobby. Busca títulos fora do circuito comercial e deseja integrar suas resenhas a outras redes sociais como o Instagram." },
