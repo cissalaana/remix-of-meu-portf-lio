@@ -716,7 +716,7 @@ export const PROJECTS: Project[] = [
             ["Percepção", "4"],
             ["Segurança", "3"],
           ]},
-          { type: "text", title: "Página Inicial", text: "A barra de navegação inferior passou a conter acesso direto às principais seções, substituindo o menu lateral oculto. A busca ganhou destaque fixo no topo, o acesso ao perfil foi realocado para o cabeçalho, e uma seção de atividades de amigos passou a concentrar as interações sociais ocorridas na ausência do usuário. Um rodapé com links de suporte e redes sociais também foi incorporado." },
+          { type: "text", title: "Página Inicial", text: "Barra inferior com acesso direto às seções principais no lugar do menu lateral oculto, busca fixa no topo, perfil no cabeçalho e uma seção de atividades de amigos concentrando as interações sociais." },
           { type: "image", image: "/assets/LetterboxdTelaInicial.png", imageCaption: "Página Inicial final do redesign" },
           { type: "text", title: "Página de Perfil", text: "Entre quatro alternativas testadas, a versão final adotou abas minimalistas (Filmes, Resenhas, Listas, Diário), com destaque para filmes favoritos e atividade recente em primeiro plano, e estatísticas do perfil reposicionadas de forma compacta. O acesso à edição de foto e configurações foi centralizado na própria página, eliminando o redirecionamento ao navegador identificado como maior ponto de atrito no teste de usabilidade." },
           { type: "image", image: "/assets/LetterboxdPerfilFinal.png", imageCaption: "Página de Perfil final do redesign" },
