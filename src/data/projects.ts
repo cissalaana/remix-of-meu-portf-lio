@@ -612,7 +612,7 @@ export const PROJECTS: Project[] = [
         title: "Diagnóstico do Aplicativo",
         subtitle: "Construção de uma ficha técnica do Letterboxd e análise sistemática de uso, mapeando funcionalidades, navegação e principais problemas ergonômicos identificados pelas pesquisadoras.",
         sections: [
-          { type: "text", title: "Ficha Técnica", text: "Foi construída uma ficha técnica do aplicativo, adaptando a metodologia de INOCÊNCIA para uma interface digital, contemplando desde dados objetivos (fabricante, plataforma, peso) até critérios subjetivos como estética, funcionalidade e valor social. A análise revelou um desequilíbrio entre forma e função: o minimalismo visual compromete a clareza das informações e a navegação fluida." },
+          { type: "text", title: "Ficha Técnica", text: "A ficha técnica do app cobriu desde dados objetivos até critérios subjetivos (estética, funcionalidade, valor social). O diagnóstico central: desequilíbrio entre forma e função — o minimalismo visual custa clareza e fluidez de navegação." },
           { type: "table", title: "Ficha Técnica do Aplicativo (resumo)", tableHeaders: ["Critério", "Avaliação"], tableRows: [
             ["Funcionalidade", "Insatisfatória — interface pouco intuitiva dificulta a navegação"],
             ["Acabamento", "Tema padrão Android, sem animações ou transições complexas"],
