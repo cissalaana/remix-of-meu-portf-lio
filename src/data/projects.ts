@@ -736,8 +736,8 @@ export const PROJECTS: Project[] = [
 {
     id: "Redesign Craigslist",
     title: "Redesign Craigslist",
-    subtitle: "Investigação e intervenção ergonômica completa do website de classificados mais icônico da internet, fundamentada na metodologia de Moraes & Mont'Alvão e nas heurísticas de Nielsen.",
-    desc: "Redesign baseado em pesquisa ergonômica aprofundada — análises diacrônica e sincrônica, testes de usabilidade e validação com usuários reais — visando modernizar a experiência sem perder a essência da plataforma.",
+    subtitle: "Intervenção ergonômica no site de classificados mais icônico da internet, com base em Moraes & Mont'Alvão e nas heurísticas de Nielsen.",
+    desc: "Redesign fundamentado em pesquisa ergonômica — análises diacrônica e sincrônica, testes de usabilidade e validação com usuários — para modernizar a plataforma sem perder sua essência.",
     tags: ["Ergonomia", "UX Research", "Usabilidade", "Figma", "Redesign"],
     category: "Web",
     color: "#7A2486",
