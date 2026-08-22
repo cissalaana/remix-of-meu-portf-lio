@@ -561,7 +561,7 @@ export const PROJECTS: Project[] = [
     methodologies: ["Heurísticas de Nielsen (1994)", "Critérios Ergonômicos de Bastien & Scapin (1993)", "Norma ABNT ISO 9241-110", "Metodologia Projetual de Gui Bonsiepe", "Escala de Likert", "Análise Sincrônica Comparativa", "Teste de Usabilidade Moderado", "Questionário Google Forms"],
     featuredImage: "/assets/LetterboxdPerfilFinal.png",
     gallery: ["/assets/LetterboxdTelaInicial.png", "/assets/LetterboxdPaginaFilme.png"],
-    research: "A coleta de dados foi realizada em três frentes complementares: uma análise sincrônica comparativa entre o Letterboxd e 4 aplicativos concorrentes, um questionário remoto com 36 usuários da plataforma sobre hábitos e percepções de uso, e um teste de usabilidade moderado com 8 usuários iniciantes executando 5 tarefas básicas, seguido de entrevista.",
+    research: "Três frentes complementares: análise sincrônica com 4 concorrentes, questionário com 36 usuários e teste de usabilidade moderado com 8 iniciantes em 5 tarefas básicas.",
     researchInsights: [
       { title: "Barreira de idioma", detail: "O aplicativo é inteiramente em inglês, o que configura uma barreira de acessibilidade linguística para o público brasileiro, que corresponde à maioria da base de usuários." },
       { title: "Baixa orientação ao usuário", detail: "O app não oferece tutorial inicial. Na análise sincrônica ponderada, o Letterboxd obteve nota 2 (de 5) em Orientação do Usuário, a mais baixa entre os critérios avaliados." },
