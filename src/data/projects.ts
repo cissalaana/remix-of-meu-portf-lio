@@ -581,10 +581,10 @@ export const PROJECTS: Project[] = [
       { title: "Compatibilidade com o usuário", desc: "Tradução completa da interface para português, incluindo pôsteres e mensagens do sistema." },
     ],
     learnings: [
-      "Um apelo estético minimalista não garante boa usabilidade — o excesso de minimalismo do Letterboxd compromete a clareza informacional e a navegação.",
-      "Testes de usabilidade com usuários reais revelam pontos de atrito que a análise heurística sozinha não captura, como a desorientação quase unânime relatada pelos participantes.",
-      "Barreiras de acessibilidade linguística podem coexistir com alta popularidade e retenção de usuários, mas ainda assim limitar significativamente a experiência.",
-      "Aplicar critérios ergonômicos consolidados (Nielsen, Bastien & Scapin, ISO 9241-110) de forma sistemática permite transformar percepções subjetivas em decisões de redesign fundamentadas.",
+      "Minimalismo estético não garante usabilidade — no Letterboxd, ele compromete a clareza informacional.",
+      "Testes com usuários revelam atritos que a análise heurística sozinha não captura.",
+      "Barreiras linguísticas convivem com alta retenção, mas limitam a experiência.",
+      "Critérios ergonômicos consolidados transformam percepções subjetivas em decisões de redesign defensáveis.",
     ],
     sprints: [
       {
