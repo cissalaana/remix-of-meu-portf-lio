@@ -685,7 +685,7 @@ export const PROJECTS: Project[] = [
         title: "Observando o Uso Real",
         subtitle: "Teste moderado com 8 usuários iniciantes, executando 5 tarefas básicas cronometradas, seguido de entrevista sobre a experiência.",
         sections: [
-          { type: "text", title: "Protocolo do Teste", text: "Os testes foram realizados via Google Meet com gravação de tela, com duração média de 20 a 30 minutos incluindo a entrevista. Cada usuário executou 5 tarefas: encontrar o gênero Comédia, buscar um filme específico, avaliar e resenhar um filme, editar informações do perfil e criar uma lista com no mínimo 2 filmes." },
+          { type: "text", title: "Protocolo do Teste", text: "Sessões de 20 a 30 minutos via Google Meet com gravação de tela. Cada usuário executou 5 tarefas: encontrar o gênero Comédia, buscar um filme, avaliar e resenhar, editar o perfil e criar uma lista." },
           { type: "bullets", title: "Tarefas Mais Problemáticas", items: [
             "Tarefa 4 (editar perfil): 2 desistências, 1 bug reportado e forte insegurança com o redirecionamento ao site externo",
             "Tarefa 1 (encontrar gênero Comédia): tempos elevados e 1 desistência por dificuldade de localização",
