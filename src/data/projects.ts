@@ -691,7 +691,7 @@ export const PROJECTS: Project[] = [
             "Tarefa 1 (encontrar gênero Comédia): tempos elevados e 1 desistência por dificuldade de localização",
             "Tarefa 3 (avaliar e resenhar): todos os usuários relataram confusão pela ausência de um botão claro de postagem",
           ]},
-          { type: "text", title: "Resultados da Entrevista", text: "A maioria dos participantes classificou o primeiro uso como 'difícil' ou 'muito difícil'. Todos os 8 usuários relataram ter se sentido perdidos em algum momento da navegação. Metade relatou dificuldade em identificar a função de botões e atalhos. Apesar disso, o desejo de personalização do perfil foi recorrente, com baixa adesão à ideia de pagar pelos planos PRO ou PATRON para liberar esses recursos. Apenas 2 dos 8 participantes afirmaram que usariam o aplicativo novamente." },
+          { type: "text", title: "Resultados da Entrevista", text: "A maioria classificou o primeiro uso como difícil ou muito difícil e todos se sentiram perdidos em algum momento. Metade teve dificuldade em identificar botões e atalhos. A personalização do perfil foi o desejo mais recorrente — mas sem disposição a pagar pelos planos PRO/PATRON. Apenas 2 de 8 voltariam a usar o app." },
           { type: "table", title: "Síntese da Entrevista Pós-Teste", tableHeaders: ["Aspecto", "Resultado"], tableRows: [
             ["Dificuldade no primeiro uso", "Maioria classificou como difícil ou muito difícil"],
             ["Sensação de desorientação", "100% dos participantes (8 de 8)"],
