@@ -672,7 +672,7 @@ export const PROJECTS: Project[] = [
             "83,3% acessam pelo celular, majoritariamente por praticidade e falta de computador",
             "83,3% usam a função de avaliar filmes; apenas 2,8% leem o jornal/notícias do app",
           ]},
-          { type: "text", title: "Satisfação com a Plataforma", text: "72,8% dos participantes afirmaram nunca ter pensado em abandonar o aplicativo, e 91,7% recomendariam o Letterboxd a outras pessoas. Ainda assim, 69% se posicionaram entre os níveis 'Neutro' e 'Satisfeito' na escala Likert de satisfação, indicando espaço claro para melhorias — 50% dos participantes relataram já ter sentido alguma dificuldade de uso, sendo 25% dificuldades persistentes." },
+          { type: "text", title: "Satisfação com a Plataforma", text: "72,8% nunca pensaram em abandonar o app e 91,7% o recomendariam — mas 69% ficaram entre 'Neutro' e 'Satisfeito' e 50% já enfrentaram dificuldades de uso (25% de forma persistente). Alta retenção não significa boa experiência." },
           { type: "bullets", title: "Contato com Concorrentes", items: [
             "52,8% conhecem outros aplicativos similares, mas 66,9% não possuem conta em nenhum deles",
             "Entre os que usam outras plataformas: 44,4% usam Serializd e 38,9% usam TV Time",
