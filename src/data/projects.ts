@@ -720,7 +720,7 @@ export const PROJECTS: Project[] = [
           { type: "image", image: "/assets/LetterboxdTelaInicial.png", imageCaption: "Página Inicial final do redesign" },
           { type: "text", title: "Página de Perfil", text: "Entre quatro alternativas, venceu a versão com abas minimalistas (Filmes, Resenhas, Listas, Diário), favoritos e atividade recente em primeiro plano. Edição de foto e configurações passaram a acontecer na própria página, eliminando o redirecionamento ao navegador — maior ponto de atrito do teste." },
           { type: "image", image: "/assets/LetterboxdPerfilFinal.png", imageCaption: "Página de Perfil final do redesign" },
-          { type: "text", title: "Página do Filme", text: "A classificação indicativa e avisos de conteúdo foram reposicionados em áreas de maior destaque. O gráfico de distribuição de notas foi removido em favor de um valor numérico único, e a avaliação do filme passou a ser acessível tanto por botão direto quanto por atalho na barra de navegação, reduzindo a carga cognitiva e mantendo consistência com as demais telas." },
+          { type: "text", title: "Página do Filme", text: "Classificação indicativa e avisos de conteúdo ganharam destaque; o gráfico de notas deu lugar a um valor único; avaliar ficou acessível por botão direto e por atalho na barra de navegação." },
           { type: "image", image: "/assets/LetterboxdPaginaFilme.png", imageCaption: "Página do Filme final do redesign" },
           { type: "cards", title: "Principais Entregas do Redesign", cards: [
             { icon: "🌐", title: "Tradução Completa", desc: "Interface e pôsteres totalmente traduzidos para o português, endereçando a principal barreira de acessibilidade identificada." },
