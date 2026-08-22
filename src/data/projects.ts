@@ -645,7 +645,7 @@ export const PROJECTS: Project[] = [
             ["Letterboxd", "Filmes", "3,3"],
             ["Taste", "Filmes e Séries", "3,0"],
           ]},
-          { type: "text", title: "Discussão dos Resultados", text: "O IMDb e o TV Time se destacaram por equilibrar orientação, controle explícito e adaptabilidade, com navegação fluida e gestão eficiente de erros. O Letterboxd, apesar da boa personalização, foi prejudicado pela baixa compatibilidade linguística e pela carga de trabalho elevada decorrente da falta de feedback em ações simples." },
+          { type: "text", title: "Discussão dos Resultados", text: "IMDb e TV Time lideraram por equilibrar orientação, controle explícito e adaptabilidade. O Letterboxd perdeu pontos em compatibilidade linguística e carga de trabalho, apesar da boa personalização." },
           { type: "bullets", title: "Comparativo com o Letterboxd", items: [
             "IMDb: melhores requisitos de senha, visualização de senha e mensagens de erro destacadas",
             "Serializd: possui tutorial detalhado, ausente no Letterboxd para usuários logados",
