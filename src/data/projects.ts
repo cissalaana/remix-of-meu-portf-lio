@@ -570,8 +570,8 @@ export const PROJECTS: Project[] = [
       { title: "Dificuldade em editar perfil", detail: "Tarefa mais crítica: 2 desistências e redirecionamento inseguro para o site externo." },
     ],
     personas: [
-      { name: "Ana Clara", age: "22 anos", role: "A cinéfila", desc: "Estudante de Publicidade em Recife. Usa o Letterboxd principalmente para avaliar e escrever resenhas, seu principal hobby. Busca títulos fora do circuito comercial e deseja integrar suas resenhas a outras redes sociais como o Instagram." },
-      { name: "João Paulo", age: "17 anos", role: "O preservador de memórias", desc: "Estudante e morador de Recife, entusiasta da cultura geek. Usa o app como um 'arquivo pessoal' para criar listas temáticas e registrar sua trajetória audiovisual. Valoriza a personalização do perfil." },
+      { name: "Ana Clara", age: "22 anos", role: "A cinéfila", desc: "Estudante de Publicidade. Avalia e resenha filmes fora do circuito comercial e quer compartilhar suas resenhas em outras redes." },
+      { name: "João Paulo", age: "17 anos", role: "O preservador de memórias", desc: "Usa o app como arquivo pessoal: listas temáticas, registro da trajetória audiovisual e perfil personalizado." },
     ],
     designPrinciples: [
       { title: "Consistência e padrões", desc: "Unificação da navegação e dos padrões visuais entre as páginas Inicial, Perfil e Filme, evitando fluxos divergentes como o redirecionamento ao navegador." },
