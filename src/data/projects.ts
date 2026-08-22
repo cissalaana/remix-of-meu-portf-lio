@@ -620,7 +620,7 @@ export const PROJECTS: Project[] = [
             ["Aceitação", "Nota 4,2 na Play Store, mas com reclamações de idioma e contexto"],
             ["Ruído", "Propagandas interrompem a navegação geral entre telas"],
           ]},
-          { type: "text", title: "Análise em Relação ao Uso", text: "O aplicativo foi utilizado e mapeado sistematicamente pelas pesquisadoras, com capturas de tela documentando cada problema identificado: idioma exclusivamente em inglês, menus ocultos na tela inicial, dois caminhos distintos e não explicados para a função de pesquisa, fluxo redundante para publicar resenhas, ausência de classificação indicativa visível e baixa legibilidade na página de atores." },
+          { type: "text", title: "Análise em Relação ao Uso", text: "Mapeamos o app sistematicamente, com capturas documentando cada problema: idioma só em inglês, menus ocultos, dois caminhos distintos de pesquisa, fluxo redundante de resenha, ausência de classificação indicativa e baixa legibilidade na página de atores." },
           { type: "bullets", title: "Principais Problemas Identificados", items: [
             "Aplicativo inteiramente em inglês, sem opção de tradução",
             "Menu de perfil e 'Minhas Listas' não estão na tela inicial",
