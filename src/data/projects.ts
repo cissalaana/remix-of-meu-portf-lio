@@ -592,7 +592,7 @@ export const PROJECTS: Project[] = [
         title: "Bases da Análise Ergonômica",
         subtitle: "Levantamento teórico sobre ergonomia de interfaces digitais, heurísticas de usabilidade e normas técnicas que embasaram toda a análise e o redesign do aplicativo.",
         sections: [
-          { type: "text", title: "Introdução", text: "Com o crescimento do consumo audiovisual e da participação em plataformas de catalogação e avaliação de filmes, o Letterboxd se destacou como uma das principais redes sociais voltadas ao cinema. Apesar da popularidade, a versão Android apresenta desafios ergonômicos relevantes, especialmente em navegabilidade, acessibilidade e clareza das informações." },
+          { type: "text", title: "Introdução", text: "O Letterboxd é uma das principais redes sociais voltadas ao cinema, mas sua versão Android apresenta desafios ergonômicos claros em navegabilidade, acessibilidade e clareza das informações." },
           { type: "bullets", title: "Objetivos Específicos", items: [
             "Avaliar a interface atual sob os princípios da ergonomia em interfaces humano-computador",
             "Identificar pontos de atrito na navegação, organização e apresentação de conteúdo",
