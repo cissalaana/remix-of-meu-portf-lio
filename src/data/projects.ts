@@ -686,7 +686,8 @@ export const PROJECTS: Project[] = [
     ],
     stakeholders: ["12 jogadores experientes de Stardew Valley (18-30 anos)", "Profª. Laura Bezerra Martins (orientadora)", "Mestranda Isabella Guerreiro Borges Leal (coorientação)", "Equipe de pesquisa (2 integrantes)"],
     methodologies: ["Metodologia de May et al. (2003)", "Análise de Conteúdo", "Protocolo Verbal (Think-Aloud)", "Estudo Comparativo entre Grupos", "Fundamentação em Kevin Lynch (1960)", "Fundamentação em Jack Nasar (1998)", "Presson & Montello (1988)", "Codificação por Categorias Cromáticas"],
-    gallery: ["#5B8C3E", "#F4A73C", "#2E4A62", "#EFE3C8", "#5B8C3E", "#2E4A62"],
+    featuredImage: "/assets/StardewValleyCapa.png",
+    gallery: ["/assets/StardewValleyCapa.png", "/assets/StardewValleyMapasTestes.png"],
     research: "A coleta combinou dois protocolos experimentais complementares: o Grupo Mapa Cognitivo, que descreveu as rotas exclusivamente pela memória de longo prazo desenhando com a ferramenta caneta do Figma, e o Grupo Trajeto (Walkthrough), que percorreu as rotas dentro do jogo em tempo real, narrando verbalmente suas decisões sob observação síncrona dos pesquisadores. Todas as sessões foram gravadas em áudio e vídeo, transcritas e submetidas à Análise de Conteúdo segundo a taxonomia adaptada de May et al. (2003), com um questionário pós-teste complementar sobre perfil, hábitos e percepção de usabilidade do mapa nativo do jogo.",
     researchInsights: [
       { title: "Marcos como extensões afetivas", detail: "Os participantes descreviam residências não pelas características físicas, mas pela relação narrativa com os personagens que as habitam — 'a casa do Elliott, meu marido' — confirmando que landmarks em ambientes virtuais carregam significados afetivos, não apenas visuais." },
@@ -767,6 +768,7 @@ export const PROJECTS: Project[] = [
             "Ponto 4: Fazenda do Jogador",
           ]},
           { type: "text", title: "Lógica de Design das Rotas", text: "A rota noturna foi projetada com menor número de pontos de parada e menos detalhamento informacional, simulando a redução de visibilidade e a pressão psicológica da penalidade de desmaio do personagem às 2h, conforme as regras do próprio jogo." },
+          { type: "image", image: "/assets/StardewValleyMapasTestes.png", caption: "Mapas Experimentais: Comparativo entre o Mapa Oficial do Jogo e o Mapa Simplificado para aplicação dos testes" },
         ],
       },
       {
