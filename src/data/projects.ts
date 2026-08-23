@@ -12,7 +12,7 @@ export interface Metric {
 }
 
 export interface SprintContent {
-  type: "text" | "bullets" | "image" | "images" | "cards" | "quote" | "metrics" | "personas" | "table";
+  type: "text" | "bullets" | "image" | "images" | "cards" | "quote" | "metrics" | "personas" | "table" | "link";
   title?: string;
   text?: string;
   items?: string[];
@@ -25,6 +25,7 @@ export interface SprintContent {
   personas?: { name: string; age: string; role: string; desc: string; photo?: string; journeyImage?: string }[];
   tableHeaders?: string[];
   tableRows?: string[][];
+  link?: { label: string; url: string };
 }
 
 export interface Sprint {
@@ -58,6 +59,8 @@ export interface Project {
   problem: string;
   solution: string;
   process: ProcessStep[];
+  processImage?: string;
+  prototypeUrl?: string;
   metrics: Metric[];
   stakeholders: string[];
   methodologies: string[];
@@ -947,6 +950,7 @@ export const PROJECTS: Project[] = [
             { icon: "🌱", title: "Fixação dos Propágulos", desc: "Observação de como os propágulos do mangue se fixam à água e ao solo lamacento — processo que se tornou referência direta para o sistema de ancoragem do filtro." },
           ]},
           { type: "text", title: "Da Biologia ao Design de Produto", text: "Em vez de propor uma solução puramente artificial, a equipe optou por potencializar um mecanismo que a própria planta de mangue já possui: sua resiliência natural contra poluentes. O Aqualis não substitui esse processo biológico — ele o assiste, reduzindo a carga poluente antes que danifique o ecossistema de forma irreversível." },
+          { type: "image", image: "/assets/AqualisInspiracaoBiomimetica.jpg", caption: "Inspiração Biomimética: Propágulos e raízes do manguezal submersos na água, referência morfológica e funcional para a ancoragem e filtragem do Aqualis" },
         ],
       },
       {
@@ -1049,6 +1053,8 @@ export const PROJECTS: Project[] = [
     stakeholders: ["Donos de microempresas com CNPJ em Recife", "Vendedores, gerentes e lojistas", "Gestor de Mercado Digital e Analista do SEBRAE", "Clientes finais das microempresas", "Equipe de projeto (Equipe 6)"],
     methodologies: ["Desk Research", "Pesquisa de Campo (visitas e entrevistas)", "Benchmarking", "Blue Ocean Strategy (Matriz ERAC)", "Persona e Jornada do Usuário", "Business Lean Canvas", "Prototipagem de Fluxo (Fluxograma)"],
     featuredImage: "/assets/FocoMockup.png",
+    processImage: "/assets/FocoProcesso.jpg",
+    prototypeUrl: "https://foco-bi.lovable.app/",
     gallery: ["/assets/FocoMockup.png", "/assets/FocoConsultorMockup.png"],
     research: "Combinamos desk research com pesquisa de campo para entender a realidade das microempresas de Recife. Na desk research, identificamos que o Indicador de Maturidade Digital (IMD) de pequenos negócios no Brasil está em média em 37 pontos (escala de 0 a 80) e que, segundo o blog iFood para Parceiros, não ser encontrado em buscas geográficas como \"perto de mim\" resulta em perda direta de fluxo de caixa. Já a pesquisa realizada pelo SEBRAE com a Fecomércio PE mostrou que o consumidor pernambucano jovem é fortemente influenciado por avaliações em redes sociais. Na pesquisa de campo, visitamos e entrevistamos 7 microempresas do Centro do Recife e um Gestor de Mercado Digital do SEBRAE para mapear dores, desejos, gambiarras e os produtos/serviços que os lojistas já utilizam no dia a dia.",
     researchInsights: [
@@ -1166,6 +1172,7 @@ export const PROJECTS: Project[] = [
           { type: "personas", title: "Jornada Atual — Dona Socorro", personas: [
             { name: "Dona Socorro", age: "Intuição → Produção → Postagem → Atendimento → Fechamento do Dia", role: "Emoção predominante: de Neutro a Frustrado", desc: "Olha as prateleiras e decide postar algo que acha bonitinho, sem estratégia. Fica \"travada\" na legenda e tenta usar o ChatGPT ou pede ajuda ao neto. Publica sem estratégia de horário e responde perguntas repetitivas no WhatsApp (\"Quanto custa?\", \"Onde fica?\"). Termina o dia com poucas vendas e a sensação de não saber o que está fazendo de errado com a loja. Frustrações: marketing sem direcionamento, sensação de incapacidade, poucas vendas e sensação de invisibilidade perante clientes." },
           ]},
+          { type: "image", image: "/assets/FocoJornadaAntes.png", caption: "Mapeamento da Jornada Atual: Passos do processo, emoções e frustrações da persona Dona Socorro no cenário atual" },
         ],
       },
       {
@@ -1174,9 +1181,11 @@ export const PROJECTS: Project[] = [
         subtitle: "Aplicamos a matriz Eliminar-Reduzir-Aumentar-Criar (Blue Ocean Strategy), redesenhamos a jornada da persona com a nova solução e estruturamos o modelo de negócio no Business Lean Canvas.",
         sections: [
           { type: "text", title: "Blue Ocean Strategy — Matriz ERAC", text: "Comparamos nossa proposta com Redes Sociais, Marketplaces e ERPs em quatro eixos. Eliminamos a dependência de especialistas/treinamento e o custo de implantação. Reduzimos o tempo de configuração e a integração com informações digitais da loja. Aumentamos a clareza dos insights e informações para lojistas e a orientação de como postar. Criamos dashboards e dados com direcionamento e recomendações automáticas integradas com IA — o diferencial de mais alto valor da proposta." },
+          { type: "image", image: "/assets/FocoOceanoAzul.png", caption: "Blue Ocean Strategy (Matriz ERAC): Curva de valor comparando o Foco com Redes Sociais, Marketplaces e sistemas ERP" },
           { type: "personas", title: "Jornada com a Solução — Dona Socorro (Depois)", personas: [
             { name: "Dona Socorro — Depois", age: "Insight (IA) → Alinhamento → Postagem → Atendimento → Fechamento do Dia", role: "Emoção predominante: Muito Feliz", desc: "Recebe notificação: \"Nicho de planners está em alta; use seus adesivos de luxo\". A IA sugere o kit ideal unindo o caderno ao estoque parado. Ela aprova a sugestão de prompt para post da IA, com legenda e hashtags focadas no nicho de artesãs. Clientes chegam no WhatsApp já decididos e prontos para pagar. Ao fim do dia, vê o relatório simplificado de estoque que girou e o lucro que ficou na loja baseado nas vendas pelas redes sociais. Frustrações remanescentes: ainda não entende totalmente como o app escolhe os produtos e gostaria de tudo integrado em um mesmo aplicativo." },
           ]},
+          { type: "image", image: "/assets/FocoJornadaDepois.png", caption: "Jornada do Usuário Transformada: A experiência de sucesso e alta satisfação de Dona Socorro utilizando o copiloto Foco" },
           { type: "table", title: "Business Lean Canvas", tableHeaders: ["Bloco", "Conteúdo"], tableRows: [
             ["Problema", "Sobrecarga de administrar todos os setores do negócio; baixa divulgação e atração de novos clientes; descontrole da organização financeira"],
             ["Alternativas Existentes", "Meta Business, Google Meu Negócio, SEBRAE Consultoria, carros de som, panfletos, WhatsApp"],
@@ -1236,6 +1245,8 @@ export const PROJECTS: Project[] = [
           ]},
           { type: "text", title: "Fluxograma de Cadastro e Login", text: "O fluxo se inicia no app, passando por Configurações e Login. Caso o usuário já tenha conta, insere email e senha e é direcionado à busca de conta (encontrada ou em construção). Caso não tenha conta, segue para Cadastro, informando email, senha, nome e idade, localização da loja e quanto do estoque normalmente vende. Após o processamento das informações, o cadastro é finalizado e completo." },
           { type: "image", image: "/assets/FocoConsultorMockup.png", caption: "Interface do MVP: Telas de identificação de consumidor e consultoria inteligente com IA orientada por dados" },
+          { type: "image", image: "/assets/FocoWireframes.png", caption: "Wireframes do MVP: Arquitetura de informação e mapeamento do fluxo das 12 telas de baixa/média fidelidade" },
+          { type: "link", link: { label: "Acessar Protótipo Navegável no Lovable (foco-bi.lovable.app)", url: "https://foco-bi.lovable.app/" } },
         ],
       },
       {

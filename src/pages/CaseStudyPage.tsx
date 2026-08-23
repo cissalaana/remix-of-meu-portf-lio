@@ -153,6 +153,24 @@ const CaseStudyPage = () => {
                     <span className="font-body text-[0.85rem] font-medium" style={{ color: textPrimary }}>{v}</span>
                   </div>
                 ))}
+                {project.prototypeUrl && (
+                  <a
+                    href={project.prototypeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-body text-[0.82rem] font-semibold no-underline inline-flex items-center gap-2 transition-transform hover:-translate-y-0.5"
+                    style={{
+                      padding: "12px 24px",
+                      background: "hsl(var(--foreground))",
+                      color: "hsl(var(--background))",
+                      borderRadius: 50,
+                      boxShadow: "0 4px 16px rgba(0,0,0,0.15)",
+                    }}
+                  >
+                    <span>🚀 Protótipo Navegável</span>
+                    <span>↗</span>
+                  </a>
+                )}
               </div>
             </div>
           </section>
@@ -358,6 +376,30 @@ const CaseStudyPage = () => {
                           );
                         })}
                       </ul>
+                    </div>
+                  );
+                }
+
+                if (section.type === "link") {
+                  return (
+                    <div key={secIdx} className="reveal" style={{ marginTop: 20, marginBottom: 20 }}>
+                      <a
+                        href={section.link?.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-body text-[0.88rem] font-semibold no-underline inline-flex items-center gap-3 transition-transform hover:-translate-y-0.5"
+                        style={{
+                          padding: "16px 32px",
+                          borderRadius: 50,
+                          background: palette.primary,
+                          color: "#ffffff",
+                          boxShadow: `0 6px 22px ${hexToRgba(palette.primary, 0.4)}`,
+                        }}
+                      >
+                        <span style={{ fontSize: "1.1rem" }}>🚀</span>
+                        <span>{section.link?.label || "Acessar Protótipo Navegável"}</span>
+                        <span>↗</span>
+                      </a>
                     </div>
                   );
                 }
