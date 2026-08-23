@@ -3,6 +3,8 @@ import { useReveal } from "@/hooks/useReveal";
 import PageHeader from "@/components/PageHeader";
 
 import anaPhoto from "@/assets/ana-photo.png";
+import curriculoPdf from "@/assets/curriculo.pdf.asset.json";
+
 
 const AboutPage = () => {
   useReveal();
@@ -77,16 +79,17 @@ const AboutPage = () => {
             ))}
 
             <div className="reveal reveal-d4" style={{ display: "flex", gap: 16, flexWrap: "wrap", marginTop: 32 }}>
-              <a href="https://drive.google.com/file/d/19X__uyhdq15QgKCtO3aC-48zisvP4BfR/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="font-body text-[0.82rem] font-semibold text-foreground no-underline inline-flex items-center gap-2" style={{
+              <a href={curriculoPdf.url} download="Ana-Leticia-Curriculo.pdf" className="font-body text-[0.82rem] font-semibold text-foreground no-underline inline-flex items-center gap-2" style={{
                 padding: "13px 28px", borderRadius: 50, border: "1.5px solid currentColor", background: "transparent",
               }}>
                 📄 &nbsp;Baixar Currículo
               </a>
-              <a href="https://drive.google.com/drive/folders/1AYdCnWRMV2v1UFNGSRWEkJb3R6yFAL8F?usp=drive_link" target="_blank" rel="noopener noreferrer" className="font-body text-[0.82rem] font-semibold text-foreground no-underline inline-flex items-center gap-2" style={{
+              <a href="https://drive.google.com/file/d/19X__uyhdq15QgKCtO3aC-48zisvP4BfR/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="font-body text-[0.82rem] font-semibold text-foreground no-underline inline-flex items-center gap-2" style={{
                 padding: "13px 28px", borderRadius: 50, border: "1.5px solid currentColor", background: "transparent",
               }}>
                 🎨 &nbsp;Portfólio Design Gráfico
               </a>
+
               <Link to="/contato" className="font-body text-[0.82rem] font-semibold text-primary no-underline inline-flex items-center gap-2" style={{
                 padding: "13px 28px", borderRadius: 50, border: "1.5px solid hsl(var(--primary))", background: "transparent",
               }}>
