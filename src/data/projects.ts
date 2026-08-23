@@ -18,6 +18,7 @@ export interface SprintContent {
   items?: string[];
   image?: string;
   imageCaption?: string;
+  caption?: string;
   images?: { src: string; caption?: string }[];
   cards?: { icon?: string; title: string; desc: string }[];
   metrics?: Metric[];
@@ -63,7 +64,7 @@ export interface Project {
   gallery: string[];
   research?: string;
   researchInsights?: { title: string; detail: string }[];
-  personas?: { name: string; age: string; role: string; desc: string }[];
+  personas?: { name: string; age: string; role: string; desc: string; photo?: string; journeyImage?: string }[];
   designPrinciples?: { title: string; desc: string }[];
   learnings?: string[];
   featuredImage?: string;
