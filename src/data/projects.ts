@@ -694,6 +694,7 @@ export const PROJECTS: Project[] = [
     stakeholders: ["12 jogadores experientes de Stardew Valley (18-30 anos)", "Profª. Laura Bezerra Martins (orientadora)", "Mestranda Isabella Guerreiro Borges Leal (coorientação)", "Equipe de pesquisa (2 integrantes)"],
     methodologies: ["Metodologia de May et al. (2003)", "Análise de Conteúdo", "Protocolo Verbal (Think-Aloud)", "Estudo Comparativo entre Grupos", "Fundamentação em Kevin Lynch (1960)", "Fundamentação em Jack Nasar (1998)", "Presson & Montello (1988)", "Codificação por Categorias Cromáticas"],
     featuredImage: "/assets/StardewValleyCapa.png",
+    processImage: "/assets/StardewValleyProcesso.jpg",
     gallery: [],
     research: "A coleta combinou dois protocolos experimentais complementares: o Grupo Mapa Cognitivo, que descreveu as rotas exclusivamente pela memória de longo prazo desenhando com a ferramenta caneta do Figma, e o Grupo Trajeto (Walkthrough), que percorreu as rotas dentro do jogo em tempo real, narrando verbalmente suas decisões sob observação síncrona dos pesquisadores. Todas as sessões foram gravadas em áudio e vídeo, transcritas e submetidas à Análise de Conteúdo segundo a taxonomia adaptada de May et al. (2003), com um questionário pós-teste complementar sobre perfil, hábitos e percepção de usabilidade do mapa nativo do jogo.",
     researchInsights: [
