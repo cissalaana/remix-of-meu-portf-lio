@@ -1000,6 +1000,7 @@ export const PROJECTS: Project[] = [
           ]},
           { type: "text", title: "Guia de Utilização", text: "A instalação exige um solo onde o filtro alcance o chão e consiga se fixar — o usuário abaixa o filtro na água e rosqueia até sentir o suporte do parafuso. A manutenção é feita a cada duas semanas: retirada completa da água, descarte de biodegradáveis, imersão de 30 minutos a 1 hora em vinagre, escovação e uso de mangueira de alta pressão, finalizando com água oxigenada para sujeiras persistentes e enxágue em água corrente." },
           { type: "text", title: "Storytelling — Gilberto, o Pescador", text: "Para comunicar o uso do produto de forma acessível, a equipe desenvolveu uma narrativa ilustrada em 11 quadros: Gilberto navega até o filtro, gira-o pelos puxadores laterais para desafixá-lo do solo, transporta-o em seu barco até sua moradia, limpa o exterior com mangueira de alta pressão, destrava e desencaixa as partes, descarta os resíduos biodegradáveis, limpa o interior parte por parte, reencaixa e trava o filtro, e finalmente retorna ao manguezal para fixá-lo novamente ao solo." },
+          { type: "image", image: "/__l5e/assets-v1/ef260d56-9592-469e-9317-af15bb1821d6/Gif-Storytelling.gif", imageCaption: "Storytelling ilustrado — Gilberto, o Pescador" },
           { type: "quote", text: "\"Como um aliado silencioso da vida que brota ali.\"" },
         ],
       },
