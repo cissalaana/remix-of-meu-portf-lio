@@ -524,7 +524,8 @@ export const PROJECTS: Project[] = [
     ],
     stakeholders: ["Usuários compradores e vendedores", "Profª. Laura Bezerra Martins (orientação)", "Equipe de pesquisa (3 designers)", "Comunidade Craigslist (Reddit, Twitter, YouTube)"],
     methodologies: ["Moraes & Mont'Alvão (1998)", "Critérios de Bastien & Scapin", "Heurísticas de Nielsen", "Lei de Jakob", "Análise Diacrônica", "Análise Sincrônica", "Checklist Ergonômico", "Testes de Usabilidade", "WCAG"],
-    gallery: ["#7A2486", "#A393FE", "#C485FB", "#F6E8FF", "#7A2486", "#A393FE"],
+    featuredImage: "/assets/CraigslistMockupCompras.jpg",
+    gallery: ["/assets/CraigslistMockupCompras.jpg", "/assets/CraigslistMockupPerfil.jpg", "/assets/CraigslistAntesDepois.png"],
     research: "A pesquisa combinou observação direta do sistema, análise documental do histórico da plataforma (1998–2024) via Wayback Machine, pesquisa de campo virtual em comunidades online (Reddit, Twitter, YouTube) e dois ciclos de testes de usabilidade com usuários reais — antes e depois do redesign — para capturar evidências quantitativas e qualitativas das barreiras encontradas.",
     researchInsights: [
       { title: "Inconsistência entre páginas", detail: "Botões, links e textos mudavam de formatação entre seções, gerando sensação de falta de padrão e violando o critério de Homogeneidade/Coerência (Bastien & Scapin)." },
@@ -562,11 +563,13 @@ export const PROJECTS: Project[] = [
             "Minimalismo mal planejado — hierarquia visual fraca e organização pouco intuitiva",
             "Acessibilidade incompleta e baixa confiabilidade do sistema de login (apenas e-mail)",
           ]},
+          { type: "image", image: "/assets/CraigslistProcesso.jpg", caption: "Metodologia Projetual: Linha do tempo das 10 etapas do processo ergonômico, da apreciação inicial à entrega" },
           { type: "cards", title: "Ficha Técnica do Objeto", cards: [
             { icon: "🌐", title: "Plataforma", desc: "Web — lançado em 1995 por Craig Newmark, em inglês como idioma principal." },
             { icon: "🇺🇸", title: "Público", desc: "Predominantemente estadunidense, jovens adultos e adultos em contextos de compra, venda e serviços." },
             { icon: "💰", title: "Modelo", desc: "Gratuito em sua maioria, com anúncios pagos em áreas de alta demanda." },
           ]},
+          { type: "image", image: "/assets/CraigslistFluxograma.jpg", caption: "Mapeamento do Sistema: Fluxograma Ação-Decisão do fluxo de publicação de anúncio" },
         ],
       },
       {
@@ -618,12 +621,14 @@ export const PROJECTS: Project[] = [
         subtitle: "Fluxogramas reformulados, protótipos de baixa e alta fidelidade da nova identidade e fluxos.",
         sections: [
           { type: "text", title: "Da Wireframe ao Hi-Fi", text: "A projeção começou pela reformulação dos fluxogramas — especialmente da área de Compras —, seguida por protótipos de baixa fidelidade que validaram a nova arquitetura de informação. Os protótipos de alta fidelidade abrangeram identidade visual completa, homepage, criação de conta e página de Compras, todos seguindo um sistema de design coerente." },
+          { type: "image", image: "/assets/CraigslistAntesDepois.png", caption: "Evolução da Interface: Comparativo Antes vs. Depois da Tela Inicial (Nova York / Nova Iorque)" },
           { type: "cards", title: "Telas Redesenhadas", cards: [
             { icon: "🏠", title: "Homepage", desc: "Categorias hierarquizadas com ícones explícitos, busca em destaque e seções organizadas por relevância." },
             { icon: "👤", title: "Criar Conta", desc: "Fluxo simplificado com feedback em cada etapa e validação imediata dos campos." },
             { icon: "🛒", title: "Página de Compras", desc: "Filtros visuais, cards de anúncio padronizados e indicadores de confiança do vendedor." },
             { icon: "🎨", title: "Identidade Visual", desc: "Sistema completo de cores, tipografia e componentes — base para a padronização entre páginas." },
           ]},
+          { type: "image", image: "/assets/CraigslistMockupCompras.jpg", caption: "Mockup da Nova Página de Compras: Nova hierarquia visual, categorização e busca rápida" },
         ],
       },
       {
@@ -638,6 +643,7 @@ export const PROJECTS: Project[] = [
             "Conexão mais explícita entre ícones da barra lateral e suas respectivas páginas",
             "Manutenção do site em português em todas as seções, eliminando alternância entre idiomas",
           ]},
+          { type: "image", image: "/assets/CraigslistMockupPerfil.jpg", caption: "Mockup da Nova Página de Perfil do Vendedor: Identidade, avaliações e anúncios ativos para aumentar a confiança do comprador" },
           { type: "cards", title: "Otimizações Futuras Mapeadas", cards: [
             { icon: "♿", title: "Acessibilidade ampliada", desc: "Modo escuro, ajuste de fonte e espaçamento, compatibilidade plena com leitores de tela." },
             { icon: "📊", title: "Dashboard para vendedores", desc: "Métricas de visualizações, cliques e mensagens recebidas por anúncio." },
