@@ -13,9 +13,12 @@ const Footer = () => (
         © 2025 — Feito com ♡ e muito café
       </p>
       <div style={{ display: "flex", gap: 24 }}>
-        {["LinkedIn", "Behance", "Email"].map((l) => (
-          <a key={l} href="#" className="font-body text-[0.78rem] tracking-wider no-underline transition-colors" style={{ color: "hsl(var(--muted-foreground) / 0.6)" }}>
-            {l}
+        {[
+          { label: "LinkedIn", href: "https://www.linkedin.com/in/ana-leticia-cavalcanti/" },
+          { label: "Email", href: "mailto:anacavalcanti.figueiredo@gmail.com" },
+        ].map((l) => (
+          <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer" className="font-body text-[0.78rem] tracking-wider no-underline transition-colors hover:text-foreground" style={{ color: "hsl(var(--muted-foreground) / 0.6)" }}>
+            {l.label}
           </a>
         ))}
       </div>

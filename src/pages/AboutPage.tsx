@@ -82,6 +82,11 @@ const AboutPage = () => {
               }}>
                 📄 &nbsp;Baixar Currículo
               </a>
+              <a href="/assets/Portfolio-Design-Grafico-Ana-Leticia.pdf" download target="_blank" rel="noopener noreferrer" className="font-body text-[0.82rem] font-semibold text-foreground no-underline inline-flex items-center gap-2" style={{
+                padding: "13px 28px", borderRadius: 50, border: "1.5px solid currentColor", background: "transparent",
+              }}>
+                🎨 &nbsp;Portfólio Design Gráfico
+              </a>
               <Link to="/contato" className="font-body text-[0.82rem] font-semibold text-primary no-underline inline-flex items-center gap-2" style={{
                 padding: "13px 28px", borderRadius: 50, border: "1.5px solid hsl(var(--primary))", background: "transparent",
               }}>
