@@ -525,6 +525,7 @@ export const PROJECTS: Project[] = [
     stakeholders: ["Usuários compradores e vendedores", "Profª. Laura Bezerra Martins (orientação)", "Equipe de pesquisa (3 designers)", "Comunidade Craigslist (Reddit, Twitter, YouTube)"],
     methodologies: ["Moraes & Mont'Alvão (1998)", "Critérios de Bastien & Scapin", "Heurísticas de Nielsen", "Lei de Jakob", "Análise Diacrônica", "Análise Sincrônica", "Checklist Ergonômico", "Testes de Usabilidade", "WCAG"],
     featuredImage: "/assets/CraigslistMockupCompras.jpg",
+    processImage: "/assets/CraigslistProcesso.jpg",
     gallery: ["/assets/CraigslistMockupCompras.jpg", "/assets/CraigslistMockupPerfil.jpg", "/assets/CraigslistAntesDepois.png"],
     research: "A pesquisa combinou observação direta do sistema, análise documental do histórico da plataforma (1998–2024) via Wayback Machine, pesquisa de campo virtual em comunidades online (Reddit, Twitter, YouTube) e dois ciclos de testes de usabilidade com usuários reais — antes e depois do redesign — para capturar evidências quantitativas e qualitativas das barreiras encontradas.",
     researchInsights: [
@@ -563,7 +564,6 @@ export const PROJECTS: Project[] = [
             "Minimalismo mal planejado — hierarquia visual fraca e organização pouco intuitiva",
             "Acessibilidade incompleta e baixa confiabilidade do sistema de login (apenas e-mail)",
           ]},
-          { type: "image", image: "/assets/CraigslistProcesso.jpg", caption: "Metodologia Projetual: Linha do tempo das 10 etapas do processo ergonômico, da apreciação inicial à entrega" },
           { type: "cards", title: "Ficha Técnica do Objeto", cards: [
             { icon: "🌐", title: "Plataforma", desc: "Web — lançado em 1995 por Craig Newmark, em inglês como idioma principal." },
             { icon: "🇺🇸", title: "Público", desc: "Predominantemente estadunidense, jovens adultos e adultos em contextos de compra, venda e serviços." },
