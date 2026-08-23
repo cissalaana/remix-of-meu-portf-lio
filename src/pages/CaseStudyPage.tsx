@@ -367,16 +367,16 @@ const CaseStudyPage = () => {
                     <div key={secIdx} className="reveal" style={{ borderRadius: 16, overflow: "hidden", cursor: "zoom-in" }} onClick={() => section.image && setZoomedImage(section.image)}>
                       <img
                         src={section.image}
-                        alt={section.imageCaption || `Sprint ${sprintIdx + 1} imagem`}
+                        alt={section.imageCaption || section.caption || `Sprint ${sprintIdx + 1} imagem`}
                         style={{
                           width: "100%", height: "auto",
                           objectFit: "contain", display: "block", borderRadius: 16,
                         }}
                         loading="lazy"
                       />
-                      {section.imageCaption && (
+                      {(section.imageCaption || section.caption) && (
                         <p className="font-body text-[0.78rem] font-light mt-3 text-center" style={{ color: "hsl(var(--muted-foreground))" }}>
-                          {section.imageCaption}
+                          {section.imageCaption || section.caption}
                         </p>
                       )}
                     </div>
