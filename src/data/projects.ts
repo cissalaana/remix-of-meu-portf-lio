@@ -1049,7 +1049,7 @@ export const PROJECTS: Project[] = [
     stakeholders: ["Donos de microempresas com CNPJ em Recife", "Vendedores, gerentes e lojistas", "Gestor de Mercado Digital e Analista do SEBRAE", "Clientes finais das microempresas", "Equipe de projeto (Equipe 6)"],
     methodologies: ["Desk Research", "Pesquisa de Campo (visitas e entrevistas)", "Benchmarking", "Blue Ocean Strategy (Matriz ERAC)", "Persona e Jornada do Usuário", "Business Lean Canvas", "Prototipagem de Fluxo (Fluxograma)"],
     featuredImage: "/assets/FocoMockup.png",
-    gallery: ["/assets/FocoMockup.png", "/assets/FocoLogo.png"],
+    gallery: ["/assets/FocoMockup.png", "/assets/FocoConsultorMockup.png"],
     research: "Combinamos desk research com pesquisa de campo para entender a realidade das microempresas de Recife. Na desk research, identificamos que o Indicador de Maturidade Digital (IMD) de pequenos negócios no Brasil está em média em 37 pontos (escala de 0 a 80) e que, segundo o blog iFood para Parceiros, não ser encontrado em buscas geográficas como \"perto de mim\" resulta em perda direta de fluxo de caixa. Já a pesquisa realizada pelo SEBRAE com a Fecomércio PE mostrou que o consumidor pernambucano jovem é fortemente influenciado por avaliações em redes sociais. Na pesquisa de campo, visitamos e entrevistamos 7 microempresas do Centro do Recife e um Gestor de Mercado Digital do SEBRAE para mapear dores, desejos, gambiarras e os produtos/serviços que os lojistas já utilizam no dia a dia.",
     researchInsights: [
       { title: "Baixa maturidade digital", detail: "O IMD médio de pequenos negócios no Brasil é de apenas 37 em uma escala de 0 a 80, evidenciando o tamanho da lacuna digital." },
@@ -1235,6 +1235,7 @@ export const PROJECTS: Project[] = [
             { icon: "📷", title: "Central Integrada de Gestão", desc: "Interface limpa e simples que integra os perfis de todo o perfil digital da empresa em um só lugar, evitando o uso excessivo de apps." },
           ]},
           { type: "text", title: "Fluxograma de Cadastro e Login", text: "O fluxo se inicia no app, passando por Configurações e Login. Caso o usuário já tenha conta, insere email e senha e é direcionado à busca de conta (encontrada ou em construção). Caso não tenha conta, segue para Cadastro, informando email, senha, nome e idade, localização da loja e quanto do estoque normalmente vende. Após o processamento das informações, o cadastro é finalizado e completo." },
+          { type: "image", image: "/assets/FocoConsultorMockup.png", caption: "Interface do MVP: Telas de identificação de consumidor e consultoria inteligente com IA orientada por dados" },
         ],
       },
       {
