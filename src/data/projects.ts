@@ -71,7 +71,6 @@ export interface Project {
   designPrinciples?: { title: string; desc: string }[];
   learnings?: string[];
   featuredImage?: string;
-  processImage?: string;
   sprints?: Sprint[];
 }
 
