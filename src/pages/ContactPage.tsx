@@ -27,7 +27,7 @@ const ContactPage = () => {
     if (Object.keys(e).length) { setErrors(e); return; }
     const subject = encodeURIComponent(form.subject || `[${form.type}] Contato via Portfólio`);
     const body = encodeURIComponent(`Nome: ${form.name}\nEmail: ${form.email}\nTipo: ${form.type}\n\n${form.message}`);
-    window.open(`mailto:anacavalcanti.figueiredo@gmail.com?subject=${subject}&body=${body}`, "_self");
+    window.location.href = `mailto:anacavalcanti.figueiredo@gmail.com?subject=${subject}&body=${body}`;
     setSent(true);
   };
 
