@@ -896,7 +896,7 @@ export const PROJECTS: Project[] = [
     methodologies: ["Biomimética", "Desk Research", "ODS 14 — Vida na Água", "Prototipagem 3D (CAD)", "Storytelling Ilustrado", "Design de Produto Modular"],
     featuredImage: "/assets/AqualisEstruturaGeral.jpg",
     processImage: "/assets/AqualisProcesso.jpg",
-    gallery: ["/assets/AqualisEstruturaGeral.jpg", "/assets/AqualisDestaque.png", "/assets/AqualisSistemaVedacao.jpg", "/assets/AqualisSistemaRetencaoValvula.jpg", "/assets/AqualisSistemaFixacao.jpg", "/assets/AqualisInspiracaoBiomimetica.jpg"],
+    gallery: ["/assets/AqualisEstruturaGeral.jpg", "/assets/AqualisSistemaVedacao.jpg", "/assets/AqualisSistemaRetencaoValvula.jpg", "/assets/AqualisSistemaFixacao.jpg", "/assets/AqualisInspiracaoBiomimetica.jpg"],
     research: "A pesquisa combinou desk research sobre a linha do tempo de degradação dos manguezais de Recife (2017-2024) — com dados do G1 e do Governo Federal sobre volume de lixo retirado, vazamentos de petróleo e contaminação por microplásticos — com um estudo biomimético direto sobre o mangue: observação microscópica do processo de degradação da planta por hidrocarbonetos e do processo de fixação de seus propágulos ao solo, que serviram de referência estrutural para o próprio design do filtro.",
     researchInsights: [
       { title: "Escalada da degradação (2017-2024)", detail: "Em sete anos, os registros saem de 137 toneladas de lixo retiradas dos manguezais de Recife (2017) para vazamentos de petróleo poluindo 7 rios (2019), acúmulo de plástico no Rio Capibaribe (2022) e novo mutirão de 17 toneladas em 2024 — evidenciando um problema recorrente, não pontual." },
@@ -966,7 +966,6 @@ export const PROJECTS: Project[] = [
           { type: "image", image: "/assets/AqualisEstruturaGeral.jpg", caption: "Estrutura Geral do Aqualis: Divisão em Fixação (saída da água e fixação no solo), Corpo (filtração e módulos reajustáveis) e Cabeça (recepção, filtração inicial, sinalização e puxadores)" },
           { type: "text", title: "Sistema de Sinalização e Fixação", text: "A cabeça do filtro conta com nylon retrorrefletivo (resistente à água e que reflete toda iluminação incidente), PVC fotoluminescente marítimo (absorve luz durante o dia e brilha levemente à noite), puxadores laterais para facilitar posicionamento e retirada, e entradas ovais que evitam a entrada excessiva de lixo marinho e da maioria dos animais." },
           { type: "image", image: "/assets/AqualisSistemaFixacao.jpg", caption: "Sistema de Fixação: Rosca helicoidal em Aço Inox AISI 316 — alta resistência à corrosão por água salgada, suporta peso e impacto com mínima oxidação" },
-          { type: "image", image: "/assets/AqualisDestaque.png", caption: "Modelo Tridimensional do Aqualis: Visão isométrica dos componentes montados" },
         ],
       },
       {
